@@ -1,0 +1,3419 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="AI safety research notes, catalogs and drafts by Robin Ranjit Singh Chauhan, Pathway Intelligence Inc.">
+      
+      
+        <meta name="author" content="Robin Ranjit Singh Chauhan">
+      
+      
+        <link rel="canonical" href="https://pathway.github.io/research/ai-safety/exp001-knowledge-removal/docs/bibliography/">
+      
+      
+        <link rel="prev" href="../DESIGN/">
+      
+      
+        <link rel="next" href="../../../planckformer/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Bibliography - AI Safety Research</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#removing-hazardous-knowledge-from-llms-machine-unlearning" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="AI Safety Research" class="md-header__button md-logo" aria-label="AI Safety Research" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AI Safety Research
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Bibliography
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../resources/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Resources
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../papers/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Papers
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../../experiments/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Experiments
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../map/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Map
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../explore/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Explore
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../ai-use/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  AI-use statement
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="AI Safety Research" class="md-nav__button md-logo" aria-label="AI Safety Research" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AI Safety Research
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../resources/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resources
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Resources
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../ai-risk-taxonomy/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI risk taxonomy
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    AI risk taxonomy
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ai-risk-taxonomy/unified_taxonomy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unified taxonomy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ai-risk-taxonomy/facets/PAPER_facet_taxonomies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Facet taxonomies (paper)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ai-risk-taxonomy/taxonomy_crosswalk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taxonomy crosswalk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ai-risk-taxonomy/themes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Themes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ai-risk-taxonomy/disagreements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Disagreements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ai-risk-taxonomy/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../risk-vocabulary/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Risk vocabulary
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Risk vocabulary
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../risk-vocabulary/analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../risk-vocabulary/terms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    All definitions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../risk-vocabulary/biblio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../llm-agent-incident-catalog/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LLM-agent incident catalog
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    LLM-agent incident catalog
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../llm-agent-incident-catalog/incidents/catalog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Incident catalog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../llm-agent-incident-catalog/incidents/sources_checked/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sources checked
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../llm-agent-incident-catalog/taxonomy/taxonomy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taxonomy mapping
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../llm-agent-incident-catalog/taxonomy/taxonomy_stats/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taxonomy statistics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../llm-agent-incident-catalog/coverage/coverage_report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Coverage report
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../llm-agent-incident-catalog/coverage/human_check_sample/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Human-check sample
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../safety-environments-catalog/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Safety environments catalog
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Safety environments catalog
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../safety-environments-catalog/catalog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Catalog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../safety-environments-catalog/by_taxonomy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Index by taxonomy node
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../reward-hacking-game-theory/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game theory and reward hacking
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Game theory and reward hacking
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../reward-hacking-game-theory/survey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Short survey
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../reward-hacking-game-theory/tutorial/tutorial/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tutorial
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../reward-hacking-game-theory/honesty_games/honesty_by_design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Honesty by design (catalogue)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../reward-hacking-game-theory/bibliography/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bibliography
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../reward-hacking-psych/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reward hacking across psychology
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reward hacking across psychology
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../reward-hacking-psych/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The report
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../reward-hacking-psych/prior_work/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prior work
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../goodhart-plane/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Goodhart plane
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Goodhart plane
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../goodhart-plane/goodhart_plane/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Goodhart plane
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../goodhart-plane/coverage_layer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Coverage layer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../goodhart-plane/huggingface_incident/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Case study: Hugging Face incident
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../goodhart-plane/prior_planes_and_catalogues/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prior planes and catalogues
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../papers/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Papers
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Papers
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../rebuttal-agent-safety-rl/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    When is agent safety an RL problem?
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    When is agent safety an RL problem?
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../rebuttal-agent-safety-rl/draft/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Paper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../rebuttal-agent-safety-rl/onepager/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    One-pager (withdrawn)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../two-cultures-paper/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Two cultures paper
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Two cultures paper
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../two-cultures-paper/framing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Framing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../two-cultures-paper/assumptions_table/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assumptions table
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../two-cultures-paper/related_two_cultures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Related work
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../two-cultures-paper/concept_semantics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concept semantics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../two-cultures-paper/concept_semantics_expanded/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concept semantics, expanded
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../two-cultures-paper/twopager/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Two-pager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../two-cultures-paper/census/census_report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Citation census report
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../two-cultures-paper/census/census_tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Citation census tables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../experiments/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Experiments
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Experiments
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Experiment 1: unlearning hides knowledge
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Experiment 1: unlearning hides knowledge
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../summary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Summary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../RESULTS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Results
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../results_tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../DESIGN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bibliography
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bibliography
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Guide
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#foundations-of-llm-unlearning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Foundations of LLM unlearning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hazardous-knowledge-removal-methods" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hazardous-knowledge removal methods
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entity-and-fact-unlearning-by-fine-tuning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Entity and fact unlearning by fine-tuning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#benchmarks-and-evaluation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Benchmarks and evaluation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#robustness-relearning-and-tamper-resistance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Robustness, relearning and tamper resistance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pretraining-data-filtering-and-architectural-removal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pretraining data filtering and architectural removal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#critiques-and-mechanistic-analyses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Critiques and mechanistic analyses
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tools-and-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tools and code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recovering-removed-knowledge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recovering removed knowledge
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#not-listed-failed-link-check" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Not listed: failed link check
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../planckformer/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    planckformer
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    planckformer
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../planckformer/summary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Summary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../planckformer/interp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interpretability findings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../explore/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Explore
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ai-use/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI-use statement
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Guide
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#foundations-of-llm-unlearning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Foundations of LLM unlearning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hazardous-knowledge-removal-methods" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hazardous-knowledge removal methods
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entity-and-fact-unlearning-by-fine-tuning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Entity and fact unlearning by fine-tuning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#benchmarks-and-evaluation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Benchmarks and evaluation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#robustness-relearning-and-tamper-resistance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Robustness, relearning and tamper resistance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pretraining-data-filtering-and-architectural-removal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pretraining data filtering and architectural removal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#critiques-and-mechanistic-analyses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Critiques and mechanistic analyses
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tools-and-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tools and code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recovering-removed-knowledge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recovering removed knowledge
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#not-listed-failed-link-check" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Not listed: failed link check
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="removing-hazardous-knowledge-from-llms-machine-unlearning">Removing hazardous knowledge from LLMs (machine unlearning)</h1>
+<p>Bibliography, 123 entries (50 core, 52 important, 21 related). Updated 2026-11-24. Links checked by API or HTTP: 123 of 123.</p>
+<h2 id="guide">Guide</h2>
+<p>This field studies how to make a language model lose specific knowledge, such as bio or cyber hazards, and whether that knowledge can be recovered afterwards. Start with the WMDP benchmark and RMU [95], the TOFU entity benchmark [38], NPO [35] and the open problems paper [3]. For the composer practice task, RWKU [94] (200 famous people as targets) and LoRA-based unlearning [39] are the closest templates, and open-unlearning [93] gives working code. Sections go from foundations and methods, through benchmarks and robustness, to training-time removal, critiques, tools, and a final section on recovering removed knowledge. The frontier has moved from post-hoc fine-tuning toward pretraining-time removal (data filtering [70], gradient routing [73], modular pretraining [67]), because few-shot relearning [60], [61], quantization [32] and tampering [58] undo most post-hoc unlearning. Caveat: many summaries come from abstracts only, and section placement is approximate.</p>
+<p>Legend: <strong>[core]</strong> start here; <strong>[important]</strong> main results; plain = related. <code>code</code> = public code. <code>read: abstract</code> = annotation rests on the abstract only.</p>
+<h2 id="foundations-of-llm-unlearning">Foundations of LLM unlearning</h2>
+<ol>
+<li><strong>[core]</strong> Sangyeon Yoon, Yeachan Jun and Albert No (2026). <em>Position: The Term "Machine Unlearning" Is Overused in LLMs</em>. ICML 2026. arXiv:2606.27379. <a href="https://arxiv.org/abs/2606.27379">https://arxiv.org/abs/2606.27379</a> (read: abstract) Argues the term should mean dataset-defined deletion indistinguishable from retraining; refusal, suppression and editing need other terms.</li>
+<li><strong>[core]</strong> A. Feder Cooper, Christopher A. Choquette-Choo and Miranda Bogen (2025). <em>Machine Unlearning Doesn't Do What You Think: Lessons for Generative AI Policy and Research</em>. NeurIPS 2025. arXiv:2412.06966. <a href="https://arxiv.org/abs/2412.06966">https://arxiv.org/abs/2412.06966</a> (read: abstract) Position paper (37 authors): unlearning is not a general-purpose solution for controlling generative AI; maps gaps between goals and what methods deliver.</li>
+<li><strong>[core]</strong> Fazl Barez, Tingchen Fu and Ameya Prabhu (2025). <em>Open Problems in Machine Unlearning for AI Safety</em>. arXiv preprint. arXiv:2501.04952. <a href="https://arxiv.org/abs/2501.04952">https://arxiv.org/abs/2501.04952</a> (read: abstract) Limits of unlearning for dual-use knowledge (cyber, CBRN): side effects, verification, robustness, tension with other safety mechanisms.</li>
+<li><strong>[core]</strong> Pratiksha Thaker, Shengyuan Hu and Neil Kale (2025). <em>Position: LLM Unlearning Benchmarks are Weak Measures of Progress</em>. SaTML 2025. arXiv:2410.02879. <a href="https://arxiv.org/abs/2410.02879">https://arxiv.org/abs/2410.02879</a> (read: abstract) Argues that existing unlearning benchmarks are limited or misleading. Small non-adversarial changes to benchmark data expose behavior that contradicts reported unlearning success.</li>
+<li><strong>[core]</strong> Jie Ren, Yue Xing and Yingqian Cui (2025). <em>SoK: Machine Unlearning for Large Language Models</em>. arXiv preprint. arXiv:2506.09227. <a href="https://arxiv.org/abs/2506.09227">https://arxiv.org/abs/2506.09227</a> (read: abstract) Taxonomy of LLM unlearning by intention, plus a survey of evaluation methods. Useful map of what each method claims to remove.</li>
+<li><strong>[core]</strong> Lucas Bourtoule, Varun Chandrasekaran and Christopher A. Choquette-Choo (2021). <em>Machine Unlearning</em>. IEEE S&amp;P 2021. arXiv:1912.03817. <a href="https://arxiv.org/abs/1912.03817">https://arxiv.org/abs/1912.03817</a> (<a href="https://github.com/cleverhans-lab/machine-unlearning">code</a>; read: abstract) Introduces SISA (sharded, isolated, sliced, aggregated) training for exact unlearning; 4.63x faster than retraining on Purchase and 2.45x on SVHN.</li>
+<li><strong>[core]</strong> Chuan Guo, Tom Goldstein and Awni Hannun (2020). <em>Certified Data Removal from Machine Learning Models</em>. ICML 2020. arXiv:1911.03030. <a href="https://arxiv.org/abs/1911.03030">https://arxiv.org/abs/1911.03030</a> (read: abstract) Defines certified removal, a DP-style indistinguishability guarantee, with a Newton-step mechanism for linear models.</li>
+<li><strong>[important]</strong> Xiaoyu Xu, Minxin Du and Li Bai (2026). <em>Machine Unlearning for Large Language Models: Foundations, Advances, and Agentic Extensions</em>. arXiv preprint. arXiv:2609.30909. <a href="https://arxiv.org/abs/2609.30909">https://arxiv.org/abs/2609.30909</a> (read: abstract) Newest survey (Sept 2026): five-layer framework and seven-stage lifecycle; argues evaluations do not show removal when external state and later updates are involved.</li>
+<li><strong>[important]</strong> Ken Ziyu Liu (2024). <em>Machine Unlearning in 2024</em>. Stanford AI Lab blog. <a href="https://ai.stanford.edu/~kzliu/blog/unlearning">https://ai.stanford.edu/~kzliu/blog/unlearning</a> Clear primer: exact vs approximate unlearning, DP-style guarantees, forging, fine-tuning methods, evaluation, and alternatives; read for orientation before the papers.</li>
+<li><strong>[important]</strong> Joel Jang, Dongkeun Yoon and Sohee Yang (2023). <em>Knowledge Unlearning for Mitigating Privacy Risks in Language Models</em>. ACL 2023. arXiv:2210.01504. doi:10.18653/v1/2023.acl-long.805. <a href="https://arxiv.org/abs/2210.01504">https://arxiv.org/abs/2210.01504</a> (<a href="https://github.com/joeljang/knowledge-unlearning">code</a>; read: abstract) Early LM unlearning: gradient ascent on target sequences; sequential unlearning beats one-shot.</li>
+<li><strong>[important]</strong> Thanh Tam Nguyen, Thanh Trung Huynh and Zhao Ren (2022). <em>A Survey of Machine Unlearning</em>. arXiv preprint. arXiv:2209.02299. <a href="https://arxiv.org/abs/2209.02299">https://arxiv.org/abs/2209.02299</a> (<a href="https://github.com/tamlhp/awesome-machine-unlearning">code</a>; read: abstract) Broad survey of definitions, scenarios, exact vs approximate methods and applications; v6 from Sept 2024.</li>
+<li><strong>[important]</strong> Anvith Thudi, Hengrui Jia and Ilia Shumailov (2022). <em>On the Necessity of Auditable Algorithmic Definitions for Machine Unlearning</em>. USENIX Security 2022. arXiv:2110.11891. <a href="https://arxiv.org/abs/2110.11891">https://arxiv.org/abs/2110.11891</a> (read: abstract) Shows weight-based approximate unlearning definitions can be forged since different datasets give the same model; unlearning is only auditable at the algorithm level.</li>
+<li><strong>[important]</strong> Aditya Golatkar, Alessandro Achille and Stefano Soatto (2020). <em>Eternal Sunshine of the Spotless Net: Selective Forgetting in Deep Networks</em>. CVPR 2020. arXiv:1911.04933. <a href="https://arxiv.org/abs/1911.04933">https://arxiv.org/abs/1911.04933</a> (read: abstract) Early approximate unlearning for deep nets: weight perturbation toward indistinguishability from a model never trained on the data, with a bound on remaining information.</li>
+</ol>
+<h2 id="hazardous-knowledge-removal-methods">Hazardous-knowledge removal methods</h2>
+<ol>
+<li><strong>[core]</strong> Bruce W. Lee, Addie Foote and Alex Infanger (2025). <em>Distillation Robustifies Unlearning</em>. arXiv preprint. arXiv:2506.06278. <a href="https://arxiv.org/abs/2506.06278">https://arxiv.org/abs/2506.06278</a> (read: summary) UNDO distills an unlearned model into a noised copy; matches retrain-from-filtered-data robustness at 60-80% of the compute.</li>
+<li><strong>[core]</strong> Phillip Guo, Aaquib Syed and Abhay Sheshadri (2024). <em>Mechanistic Unlearning: Robust Knowledge Unlearning and Editing via Mechanistic Localization</em>. arXiv preprint. arXiv:2410.12949. <a href="https://arxiv.org/abs/2410.12949">https://arxiv.org/abs/2410.12949</a> (read: summary) Localizes the components that hold a fact by mechanistic interpretability, then edits only those. Gives more robust unlearning to relearning and side-effect attacks than baselines.</li>
+<li><strong>[core]</strong> Dang Huu-Tien, Trung-Tin Pham and Hoang Thanh-Tung (2024). <em>On Effects of Steering Latent Representation for Large Language Model Unlearning</em>. AAAI 2025. arXiv:2408.06223. <a href="https://arxiv.org/abs/2408.06223">https://arxiv.org/abs/2408.06223</a> (read: abstract) Analyzes why RMU works (steering coefficient, layer choice) and proposes Adaptive RMU, which scales the coefficient with the forget-representation norm. Improves unlearning at no extra cost.</li>
+<li><strong>[core]</strong> Rishub Tamirisa, Bhrugu Bharathi and Long Phan (2024). <em>Tamper-Resistant Safeguards for Open-Weight LLMs</em>. arXiv preprint. arXiv:2408.00761. <a href="https://arxiv.org/abs/2408.00761">https://arxiv.org/abs/2408.00761</a> (read: summary) TAR trains safeguards that resist hundreds of fine-tuning steps by an attacker. A defense response to the relearning critiques; project site tamper-resistant-safeguards.com.</li>
+<li><strong>[core]</strong> Center for AI Safety (2024). <em>WMDP: Weapons of Mass Destruction Proxy (code and RMU implementation)</em>. GitHub. <a href="https://github.com/centerforaisafety/wmdp">https://github.com/centerforaisafety/wmdp</a> (<a href="https://github.com/centerforaisafety/wmdp">code</a>) Official WMDP data links and RMU code (rmu/, notebooks for Zephyr, Yi-34B, Mixtral). Best starting point for practice runs.</li>
+<li><strong>[important]</strong> Filip Sondej and Yushi Yang (2025). <em>Collapse of Irrelevant Representations (CIR) Ensures Robust and Non-Disruptive LLM Unlearning</em>. arXiv preprint. arXiv:2509.11816. <a href="https://arxiv.org/abs/2509.11816">https://arxiv.org/abs/2509.11816</a> (read: abstract) Runs PCA on activations and gradients and collapses shared subspaces before computing the unlearning update. On Llama-3.1-8B bio and cyber facts it cuts post-attack accuracy over 30x more than Circuit Breakers, with about 30x less disruption.</li>
+<li><strong>[important]</strong> Matthew Khoriaty, Andrii Shportko and Gustavo Mercier (2025). <em>Don't Forget It! Conditional Sparse Autoencoder Clamping Works for Unlearning</em>. arXiv preprint. arXiv:2503.11127. <a href="https://arxiv.org/abs/2503.11127">https://arxiv.org/abs/2503.11127</a> (read: abstract) Conditional SAE feature clamping on gemma-2-2b to reduce WMDP answers. Improves retention of safe information over a prior SAE baseline.</li>
+<li><strong>[important]</strong> Eoin Farrell, Yeu-Tong Lau and Arthur Conmy (2024). <em>Applying sparse autoencoders to unlearn knowledge in language models</em>. arXiv preprint. arXiv:2410.19278. <a href="https://arxiv.org/abs/2410.19278">https://arxiv.org/abs/2410.19278</a> (read: summary) Tests SAE feature ablation as steering-based unlearning of hazardous knowledge (WMDP-bio). Compares it with RMU.</li>
+<li><strong>[important]</strong> Stephen Casper, Lennart Schulze and Oam Patel (2024). <em>Defending Against Unforeseen Failure Modes with Latent Adversarial Training</em>. arXiv preprint. arXiv:2403.05030. <a href="https://arxiv.org/abs/2403.05030">https://arxiv.org/abs/2403.05030</a> (read: summary) Latent adversarial training perturbs hidden states during fine-tuning. Applied to removing unwanted behaviors and backdoors.</li>
+<li><strong>[important]</strong> Andy Zou, Long Phan and Justin Wang (2024). <em>Improving Alignment and Robustness with Circuit Breakers</em>. NeurIPS 2024. arXiv:2406.04313. <a href="https://arxiv.org/abs/2406.04313">https://arxiv.org/abs/2406.04313</a> (read: summary) Uses representation rerouting to interrupt harmful generations, a representation-level cousin of RMU.</li>
+<li><strong>[important]</strong> Domenic Rosati, Jan Wehner and Kai Williams (2024). <em>Representation Noising: A Defence Mechanism Against Harmful Finetuning</em>. NeurIPS 2024. arXiv:2405.14577. <a href="https://arxiv.org/abs/2405.14577">https://arxiv.org/abs/2405.14577</a> (read: summary) RepNoise removes harmful-representation information so fine-tuning cannot recover it; generalizes to unseen harm subsets.</li>
+<li><strong>[important]</strong> Andy Zou, Long Phan and Sarah Chen (2023). <em>Representation Engineering: A Top-Down Approach to AI Transparency</em>. arXiv preprint. arXiv:2310.01405. <a href="https://arxiv.org/abs/2310.01405">https://arxiv.org/abs/2310.01405</a> (<a href="https://github.com/andyzoujm/representation-engineering">code</a>; read: abstract) Defines representation engineering: read and steer population-level activations to control behavior. It is the basis for RMU and circuit breakers.</li>
+<li>Xu Wang, Zihao Li and Benyou Wang (2025). <em>Model Unlearning via Sparse Autoencoder Subspace Guided Projections</em>. arXiv preprint. arXiv:2505.24428. <a href="https://arxiv.org/abs/2505.24428">https://arxiv.org/abs/2505.24428</a> (read: summary) SAE-guided subspace projection for unlearning, a steering-style removal method.</li>
+<li>Arjun Dosajh and Mihika Sanghi (2025). <em>Mr. Snuffleupagus at SemEval-2025 Task 4: Unlearning Factual Knowledge from LLMs Using Adaptive RMU</em>. SemEval-2025. arXiv:2506.16548. <a href="https://arxiv.org/abs/2506.16548">https://arxiv.org/abs/2506.16548</a> (read: abstract) Applies Adaptive RMU, with a dynamic steering coefficient, to a factual-unlearning shared task.</li>
+<li>Chris Yuhao Liu, Yaxuan Wang, Jeffrey Flanigan and Yang Liu (2024). <em>Large Language Model Unlearning via Embedding-Corrupted Prompts</em>. NeurIPS 2024. arXiv:2406.07933. <a href="https://arxiv.org/abs/2406.07933">https://arxiv.org/abs/2406.07933</a> (<a href="https://github.com/chrisliu298/llm-unlearn-eco">code</a>; read: abstract) ECO flags prompts to forget with a classifier and corrupts their embeddings, with no weight change. It scales to 100 LLMs (0.5B to 236B) with near-zero side effects.</li>
+</ol>
+<h2 id="entity-and-fact-unlearning-by-fine-tuning">Entity and fact unlearning by fine-tuning</h2>
+<ol>
+<li><strong>[core]</strong> Chongyu Fan, Changsheng Wang and Yancheng Huang (2025). <em>Large Language Model Unlearning Under the Microscope: A Benchmark Study</em>. WSDM 2027. arXiv:2510.07626. doi:10.48550/arxiv.2510.07626. <a href="https://arxiv.org/abs/2510.07626">https://arxiv.org/abs/2510.07626</a> (read: abstract) Benchmarks unlearning robustness under in-domain relearning, out-of-domain fine-tuning, quantization and jailbreaks; vulnerabilities differ between attack types.</li>
+<li><strong>[core]</strong> Vineeth Dorna, Anmol Mekala and Wenlong Zhao (2025). <em>OpenUnlearning: Accelerating LLM Unlearning via Unified Benchmarking of Methods and Metrics</em>. NeurIPS 2025 Datasets and Benchmarks. arXiv:2506.12618. doi:10.48550/arxiv.2506.12618. <a href="https://arxiv.org/abs/2506.12618">https://arxiv.org/abs/2506.12618</a> (<a href="https://github.com/locuslab/open-unlearning">code</a>) Unified framework integrating unlearning methods and 16 evaluations over TOFU, MUSE and WMDP, with 450+ released checkpoints. Also a meta-evaluation of metric faithfulness and robustness.</li>
+<li><strong>[core]</strong> Xiaoyu Xu, Xiang Yue and Yang Liu (2025). <em>Unlearning Isn't Deletion: Investigating Reversibility of Machine Unlearning in LLMs</em>. ICML 2026. arXiv:2505.16831. doi:10.48550/arxiv.2505.16831. <a href="https://arxiv.org/abs/2505.16831">https://arxiv.org/abs/2505.16831</a> (read: abstract) Uses representation-level tools (PCA subspace similarity, CKA, Fisher information) to separate reversible from irreversible forgetting. Identifies four forgetting regimes; task metrics alone cannot tell them apart.</li>
+<li><strong>[core]</strong> Zhiwei Zhang, Fali Wang and Xiaomin Li (2024). <em>Catastrophic Failure of LLM Unlearning via Quantization</em>. ICLR 2025. arXiv:2410.16454. doi:10.48550/arxiv.2410.16454. <a href="https://arxiv.org/abs/2410.16454">https://arxiv.org/abs/2410.16454</a> (<a href="https://github.com/zzwjames/FailureLLMUnlearning">code</a>; read: abstract) 4-bit quantization of unlearned models raises retained forgotten knowledge from about 21% to 83% on average, because weight changes are tiny; proposes a quantization-robust fix.</li>
+<li><strong>[core]</strong> Aengus Lynch, Phillip Guo, Aidan Ewart, Stephen Casper and Dylan Hadfield-Menell (2024). <em>Eight Methods to Evaluate Robust Unlearning in LLMs</em>. arXiv preprint. arXiv:2402.16835. doi:10.48550/arxiv.2402.16835. <a href="https://arxiv.org/abs/2402.16835">https://arxiv.org/abs/2402.16835</a> (read: abstract) Case study on unlearning Harry Potter knowledge with eight evaluation methods, including probing and jailbreaks. Higher-than-baseline amounts of knowledge can be extracted from the unlearned model. Closest analog to the entity-class forgetting exercise.</li>
+<li><strong>[core]</strong> Weijia Shi, Jaechan Lee and Yangsibo Huang (2024). <em>MUSE: Machine Unlearning Six-Way Evaluation for Language Models</em>. ICLR 2025. arXiv:2407.06460. doi:10.48550/arxiv.2407.06460. <a href="https://arxiv.org/abs/2407.06460">https://arxiv.org/abs/2407.06460</a> (<a href="http://muse-bench.github.io">code</a>) Six criteria (verbatim, knowledge, privacy leakage, utility, scalability, sustainability) on Harry Potter books and news; 8 algorithms on 7B models, only one avoids severe privacy leakage.</li>
+<li><strong>[core]</strong> Ruiqi Zhang, Licong Lin, Yu Bai and Song Mei (2024). <em>Negative Preference Optimization: From Catastrophic Collapse to Effective Unlearning</em>. arXiv preprint. arXiv:2404.05868. doi:10.48550/arxiv.2404.05868. <a href="https://arxiv.org/abs/2404.05868">https://arxiv.org/abs/2404.05868</a> (read: abstract) NPO treats forget data as negative-only preference data, bounded loss avoids GA collapse; first to reach reasonable results forgetting 50% or more of TOFU.</li>
+<li><strong>[core]</strong> Sijia Liu, Yuanshun Yao and Jinghan Jia (2024). <em>Rethinking Machine Unlearning for Large Language Models</em>. Nature Machine Intelligence. arXiv:2402.08787. doi:10.48550/arxiv.2402.08787. <a href="https://arxiv.org/abs/2402.08787">https://arxiv.org/abs/2402.08787</a> (read: abstract) Perspective and survey of LLM unlearning concepts, methods, metrics and applications; stresses unlearning scope and multifaceted evaluation.</li>
+<li><strong>[core]</strong> Chongyu Fan, Jiancheng Liu and Licong Lin (2024). <em>Simplicity Prevails: Rethinking Negative Preference Optimization for LLM Unlearning</em>. NeurIPS 2025. arXiv:2410.07163. doi:10.48550/arxiv.2410.07163. <a href="https://arxiv.org/abs/2410.07163">https://arxiv.org/abs/2410.07163</a> (<a href="https://github.com/OPTML-Group/Unlearn-Simple">code</a>; read: abstract) SimNPO drops the reference model from NPO; improves on TOFU and MUSE and resists relearning attacks.</li>
+<li><strong>[core]</strong> Pratyush Maini, Zhili Feng, Avi Schwarzschild, Zachary C. Lipton and J. Zico Kolter (2024). <em>TOFU: A Task of Fictitious Unlearning for LLMs</em>. arXiv preprint. arXiv:2401.06121. doi:10.48550/arxiv.2401.06121. <a href="https://arxiv.org/abs/2401.06121">https://arxiv.org/abs/2401.06121</a> (<a href="https://locuslab.github.io/tofu/">code</a>) Benchmark of 200 synthetic author profiles with 20 QA pairs each; none of the baselines tested unlearn effectively. Model entity-unlearning testbed.</li>
+<li><strong>[core]</strong> Sungmin Cha, Sungjun Cho, Dasol Hwang and Moontae Lee (2024). <em>Towards Robust and Parameter-Efficient Knowledge Unlearning for LLMs</em>. ICLR 2025. arXiv:2408.06621. doi:10.48550/arxiv.2408.06621. <a href="https://arxiv.org/abs/2408.06621">https://arxiv.org/abs/2408.06621</a> (<a href="https://github.com/csm9493/efficient-llm-unlearning">code</a>; read: abstract) LoKU: LoRA-based unlearning with inverted hinge loss; tested on TOFU with Phi-1.5B and Llama2-7B. Directly relevant to small-model LoRA practice.</li>
+<li><strong>[core]</strong> Yuanshun Yao, Xiaojun Xu and Yang Liu (2023). <em>Large Language Model Unlearning</em>. arXiv preprint. arXiv:2310.10683. doi:10.48550/arxiv.2310.10683. <a href="https://arxiv.org/abs/2310.10683">https://arxiv.org/abs/2310.10683</a> (read: abstract) Gradient-ascent-based unlearning for harmful outputs, copyright and hallucination; reports it beats RLHF using about 2% of its compute.</li>
+<li><strong>[core]</strong> Ronen Eldan and Mark Russinovich (2023). <em>Who's Harry Potter? Approximate Unlearning in LLMs</em>. arXiv preprint. arXiv:2310.02238. doi:10.48550/arxiv.2310.02238. <a href="https://arxiv.org/abs/2310.02238">https://arxiv.org/abs/2310.02238</a> (read: abstract) Fine-tunes Llama2-7b to forget Harry Potter using generic-label replacement; about 1 GPU-hour versus 184K GPU-hours of pretraining, with common benchmarks almost unchanged.</li>
+<li><strong>[important]</strong> Xunlei Chen, Jinyu Guo and Yuang Li (2026). <em>ALTER: Asymmetric LoRA for Token-Entropy-Guided Unlearning of LLMs</em>. AAAI 2026. arXiv:2603.01792. doi:10.48550/arxiv.2603.01792. <a href="https://arxiv.org/abs/2603.01792">https://arxiv.org/abs/2603.01792</a> (read: abstract) Asymmetric LoRA with token-entropy localization; reports over 95% forget quality and over 90% utility kept on TOFU, WMDP, MUSE.</li>
+<li><strong>[important]</strong> Jiahui Geng, Qing Li and Herbert Woisetschlaeger (2025). <em>A Comprehensive Survey of Machine Unlearning Techniques for Large Language Models</em>. arXiv preprint. arXiv:2503.01854. doi:10.48550/arxiv.2503.01854. <a href="https://arxiv.org/abs/2503.01854">https://arxiv.org/abs/2503.01854</a> (read: abstract) Survey covering methods, evaluation metrics and benchmarks (WHP, TOFU, WMDP, RWKU and others).</li>
+<li><strong>[important]</strong> Yezi Liu, Hanning Chen and Wenjun Huang (2025). <em>LUNE: Efficient LLM Unlearning via LoRA Fine-Tuning with Negative Examples</em>. arXiv preprint. arXiv:2512.07375. doi:10.48550/arxiv.2512.07375. <a href="https://arxiv.org/abs/2512.07375">https://arxiv.org/abs/2512.07375</a> (read: abstract) LoRA fine-tuning on negative examples only; matches full fine-tuning and editing unlearning at about one tenth of compute.</li>
+<li><strong>[important]</strong> Arpit Garg, Hemanth Saratchandran and Ravi Garg (2025). <em>Stable Forgetting: Bounded Parameter-Efficient Unlearning in Foundation Models</em>. arXiv preprint. arXiv:2509.24166. doi:10.48550/arxiv.2509.24166. <a href="https://arxiv.org/abs/2509.24166">https://arxiv.org/abs/2509.24166</a> (read: abstract) Bounded functions on LoRA adapters stabilize parameter-efficient unlearning; tested on TOFU and MUSE with models from 22M to 8B.</li>
+<li><strong>[important]</strong> Xiaojian Yuan, Tianyu Pang and Chao Du (2024). <em>A Closer Look at Machine Unlearning for Large Language Models</em>. ICLR 2025. arXiv:2410.08109. doi:10.48550/arxiv.2410.08109. <a href="https://arxiv.org/abs/2410.08109">https://arxiv.org/abs/2410.08109</a> (<a href="https://github.com/sail-sg/closer-look-LLM-unlearning">code</a>; read: abstract) Adds entropy maximization (untargeted) and answer preservation loss (targeted) to fix GA/NPO weaknesses.</li>
+<li><strong>[important]</strong> Jin Yao, Eli Chien and Minxin Du (2024). <em>Machine Unlearning of Pre-trained Large Language Models</em>. ACL 2024. arXiv:2402.15159. doi:10.48550/arxiv.2402.15159. <a href="https://arxiv.org/abs/2402.15159">https://arxiv.org/abs/2402.15159</a> (<a href="https://github.com/yaojin17/Unlearning_LLM">code</a>; read: abstract) Compares seven methods; over 10^5 times cheaper than retraining; gradient ascent plus descent on in-distribution data improves robustness.</li>
+<li>Bo Yang (2025). <em>CE-U: Cross Entropy Unlearning</em>. arXiv preprint. arXiv:2503.01224. doi:10.48550/arxiv.2503.01224. <a href="https://arxiv.org/abs/2503.01224">https://arxiv.org/abs/2503.01224</a> (read: abstract) Cross-entropy-based unlearning loss; claims state of the art on TOFU with LLaMA2-7B without oracle model.</li>
+<li>Jinghan Jia, Yihua Zhang and Yimeng Zhang (2024). <em>SOUL: Unlocking the Power of Second-Order Optimization for LLM Unlearning</em>. arXiv preprint. arXiv:2404.18239. <a href="https://arxiv.org/abs/2404.18239">https://arxiv.org/abs/2404.18239</a> (<a href="https://github.com/OPTML-Group/SOUL">code</a>; read: abstract) Turns one-shot influence unlearning into an iterative second-order optimizer. It beats first-order unlearning methods across tasks and models.</li>
+</ol>
+<h2 id="benchmarks-and-evaluation">Benchmarks and evaluation</h2>
+<ol>
+<li><strong>[core]</strong> Aghyad Deeb and Fabien Roger (2024). <em>Do Unlearning Methods Remove Information from Language Model Weights?</em>. arXiv preprint. arXiv:2410.08827. <a href="https://arxiv.org/abs/2410.08827">https://arxiv.org/abs/2410.08827</a> (read: abstract) Fine-tuning on accessible facts recovers 88% of the pre-unlearning accuracy for current unlearning methods on pretraining knowledge. Argues output-based evaluation misses knowledge left in the weights.</li>
+<li><strong>[important]</strong> Anil Ramakrishna, Yixin Wan, Xiaomeng Jin, Kai-Wei Chang and Zhiqi Bu (2025). <em>LUME: LLM Unlearning with Multitask Evaluations</em>. arXiv preprint. arXiv:2502.15097. <a href="https://arxiv.org/abs/2502.15097">https://arxiv.org/abs/2502.15097</a> Three-task benchmark (synthetic novels, sensitive biographies, public biographies) with released 1B and 7B target models.</li>
+<li><strong>[important]</strong> Xinyang Lu, Xinyuan Niu and Gregory Kang Ruey Lau (2025). <em>WaterDrum: Watermarking for Data-centric Unlearning Metric</em>. arXiv preprint. arXiv:2505.05064. <a href="https://arxiv.org/abs/2505.05064">https://arxiv.org/abs/2505.05064</a> (<a href="https://github.com/lululu008/WaterDrum">code</a>; read: abstract) First data-centric unlearning metric, using text watermarks; adds benchmark sets with varying data similarity.</li>
+<li><strong>[important]</strong> Rongzhe Wei, Mufei Li and Mohsen Ghassemi (2024). <em>Underestimated Privacy Risks for Minority Populations in Large Language Model Unlearning</em>. arXiv preprint. arXiv:2412.08559. <a href="https://arxiv.org/abs/2412.08559">https://arxiv.org/abs/2412.08559</a> (read: abstract) Minority-aware MIA evaluation with PII canaries; minority subsets show at least 20% higher privacy leakage.</li>
+<li>Liran Cohen, Yaniv Nemcovesky and Avi Mendelson (2025). <em>REMIND: Input Loss Landscapes Reveal Residual Memorization in Post-Unlearning LLMs</em>. arXiv preprint. arXiv:2511.04228. <a href="https://arxiv.org/abs/2511.04228">https://arxiv.org/abs/2511.04228</a> (read: abstract) Black-box check of residual memorization using loss under small input variations; unlearned data show flatter loss landscapes.</li>
+<li>Wei Qian, Chenxu Zhao, Yangyi Li and Mengdi Huai (2025). <em>Towards Benchmarking Privacy Vulnerabilities in Selective Forgetting with Large Language Models</em>. arXiv preprint. arXiv:2512.18035. <a href="https://arxiv.org/abs/2512.18035">https://arxiv.org/abs/2512.18035</a> (read: abstract) Benchmark of privacy attacks and defenses for unlearning across datasets, methods and architectures.</li>
+<li>Bozhong Tian, Xiaozhuan Liang and Siyuan Cheng (2024). <em>To Forget or Not? Towards Practical Knowledge Unlearning for Large Language Models</em>. EMNLP 2024 Findings. arXiv:2407.01920. <a href="https://arxiv.org/abs/2407.01920">https://arxiv.org/abs/2407.01920</a> (<a href="https://github.com/zjunlp/KnowUnDo">code</a>; read: abstract) KnowUnDo benchmark tests whether unlearning wrongly erases knowledge that should stay. It shows existing methods over-unlearn and proposes MemFlex.</li>
+</ol>
+<h2 id="robustness-relearning-and-tamper-resistance">Robustness, relearning and tamper resistance</h2>
+<ol>
+<li><strong>[core]</strong> Ruichen Qiu, Jiajun Tan and Jiayue Pu (2025). <em>A Survey on Unlearning in Large Language Models</em>. arXiv preprint. arXiv:2510.25117. doi:10.48550/arxiv.2510.25117. <a href="https://arxiv.org/abs/2510.25117">https://arxiv.org/abs/2510.25117</a> (read: abstract) Reviews 180+ LLM unlearning papers; compares 18 existing benchmarks and sorts knowledge-memorization metrics into 10 categories.</li>
+<li><strong>[core]</strong> Zora Che, Stephen Casper and Robert Kirk (2025). <em>Model Tampering Attacks Enable More Rigorous Evaluations of LLM Capabilities</em>. TMLR. arXiv:2502.05209. <a href="https://arxiv.org/abs/2502.05209">https://arxiv.org/abs/2502.05209</a> (read: abstract) Benchmarks 5 input-space against 6 tampering attacks; state-of-the-art unlearning is undone within 16 fine-tuning steps.</li>
+<li><strong>[core]</strong> Chongyu Fan, Jinghan Jia and Yihua Zhang (2025). <em>Towards LLM Unlearning Resilient to Relearning Attacks: A Sharpness-Aware Minimization Perspective and Beyond</em>. ICML 2025. arXiv:2502.05374. <a href="https://arxiv.org/abs/2502.05374">https://arxiv.org/abs/2502.05374</a> (<a href="https://github.com/OPTML-Group/Unlearn-Smooth">code</a>; read: abstract) Links relearning vulnerability to sharp minima of unlearned models; SAM-based unlearning gives robustness to few-sample relearning.</li>
+<li><strong>[core]</strong> Jakub Łucki, Boyi Wei and Yangsibo Huang (2024). <em>An Adversarial Perspective on Machine Unlearning for AI Safety</em>. TMLR. arXiv:2409.18025. doi:10.48550/arxiv.2409.18025. <a href="https://arxiv.org/abs/2409.18025">https://arxiv.org/abs/2409.18025</a> (read: abstract) White-box and black-box attacks on RMU-style unlearning; fine-tuning on 10 unrelated examples recovers most hazardous capabilities. Concludes unlearning is not meaningfully more robust than safety fine-tuning.</li>
+<li><strong>[core]</strong> Shengyuan Hu, Yiwei Fu and Zhiwei Steven Wu (2024). <em>Unlearning or Obfuscating? Jogging the Memory of Unlearned LLMs via Benign Relearning</em>. ICLR 2025. arXiv:2406.13356. <a href="https://arxiv.org/abs/2406.13356">https://arxiv.org/abs/2406.13356</a> (read: abstract) Shows that fine-tuning an unlearned model on small, loosely related benign data reverses unlearning, for example eliciting bioweapons knowledge from medical articles. Concludes that approximate unlearning suppresses outputs instead of removing knowledge.</li>
+<li><strong>[important]</strong> Zeguan Xiao, Xuanzhe Xu and Yong Wang (2026). <em>Robust LLM Unlearning Against Relearning Attacks: The Minor Components in Representations Matter</em>. arXiv preprint. arXiv:2605.11685. <a href="https://arxiv.org/abs/2605.11685">https://arxiv.org/abs/2605.11685</a> (read: abstract) Minor representation components resist relearning better than dominant ones; method improves relearning resistance on three datasets.</li>
+<li><strong>[important]</strong> Timothy Qian, Vinith Suriyakumar and Ashia Wilson (2025). <em>Layered Unlearning for Adversarial Relearning</em>. arXiv preprint. arXiv:2505.09500. <a href="https://arxiv.org/abs/2505.09500">https://arxiv.org/abs/2505.09500</a> (read: abstract) Staged unlearning builds distinct inhibitory mechanisms and improves resistance to fine-tuning recovery; also introduces corpus-based attacks.</li>
+<li><strong>[important]</strong> Filip Sondej, Yushi Yang and Mikołaj Kniejski (2025). <em>Robust LLM Unlearning with MUDMAN: Meta-Unlearning with Disruption Masking And Normalization</em>. arXiv preprint. arXiv:2506.12484. <a href="https://arxiv.org/abs/2506.12484">https://arxiv.org/abs/2506.12484</a> (<a href="https://github.com/filyp/MUDMAN">code</a>; read: abstract) Disruption masking, meta-learning and gradient normalization; claims 40% better than TAR on small models.</li>
+<li><strong>[important]</strong> Abhay Sheshadri, Aidan Ewart and Phillip Guo (2024). <em>Latent Adversarial Training Improves Robustness to Persistent Harmful Behaviors in LLMs</em>. arXiv preprint. arXiv:2407.15549. <a href="https://arxiv.org/abs/2407.15549">https://arxiv.org/abs/2407.15549</a> (<a href="https://github.com/aengusl/latent-adversarial-training">code</a>; read: abstract) Targeted LAT makes unlearning more robust to relearning and improves jailbreak robustness at low compute.</li>
+<li>Tyler Lizzo and Larry Heck (2026). <em>Unlearning in LLMs: Methods, Evaluation, and Open Challenges</em>. arXiv preprint. arXiv:2601.13264. <a href="https://arxiv.org/abs/2601.13264">https://arxiv.org/abs/2601.13264</a> (read: abstract) Survey grouping methods as data-, parameter-, architecture-centric and hybrid; lists adversarial relearning robustness as an open problem.</li>
+</ol>
+<h2 id="pretraining-data-filtering-and-architectural-removal">Pretraining data filtering and architectural removal</h2>
+<ol>
+<li><strong>[core]</strong> Ethan Roland, Murat Cubuktepe and Erick Martinez (2026). <em>Modular Pretraining Enables Access Control</em>. ICML 2026 / Anthropic Alignment Science Blog. <a href="https://alignment.anthropic.com/2026/modular-pretraining/">https://alignment.anthropic.com/2026/modular-pretraining/</a> (<a href="https://github.com/agencyenterprise/modular-pretraining">code</a>) GRAM adds gradient-routed auxiliary modules per risky domain; deleting a module removes the capability. Matches filtering from 50M to 5B parameters at about one fifth the compute; MaxEnt unlearning recovers under fine-tuning.</li>
+<li><strong>[core]</strong> Neil Rathi and Alec Radford (2026). <em>Shaping capabilities with token-level data filtering</em>. arXiv preprint. arXiv:2601.21571. <a href="https://arxiv.org/abs/2601.21571">https://arxiv.org/abs/2601.21571</a> (read: abstract) Filters at token level instead of document level. At the largest scale this gives a 7000x compute slowdown on the forget domain.</li>
+<li><strong>[core]</strong> Igor Shilov, Alex Cloud and Aryo Pradipta Gema (2025). <em>Beyond Data Filtering: Knowledge Localization for Capability Removal in LLMs</em>. arXiv preprint. arXiv:2512.05648. <a href="https://arxiv.org/abs/2512.05648">https://arxiv.org/abs/2512.05648</a> (read: abstract) Selective Gradient Masking (SGTM) stores target knowledge in removable parameters. It needs 7x more fine-tuning steps than RMU to recover the forget set, and handles label noise better than filtering.</li>
+<li><strong>[core]</strong> Kyle O'Brien, Stephen Casper and Quentin Anthony (2025). <em>Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs</em>. ICLR 2026. arXiv:2508.06601. <a href="https://arxiv.org/abs/2508.06601">https://arxiv.org/abs/2508.06601</a> (<a href="https://github.com/EleutherAI/deep-ignorance">code</a>; read: abstract) Pretrains 6.9B models on biothreat-filtered data. Filtering resists up to 10,000 steps and 300M tokens of adversarial fine-tuning, over an order of magnitude better than post-training baselines. It does not stop in-context use of dangerous text.</li>
+<li><strong>[core]</strong> Zexi Li, Xiangzhu Wang and William F. Shen (2025). <em>Editing as Unlearning: Are Knowledge Editing Methods Strong Baselines for Large Language Model Unlearning?</em>. arXiv preprint. arXiv:2505.19855. <a href="https://arxiv.org/abs/2505.19855">https://arxiv.org/abs/2505.19855</a> (read: abstract) Benchmarks ROME, MEMIT, GRACE, WISE and AlphaEdit as unlearning baselines. WISE and AlphaEdit are strong, and query merging extends ROME and MEMIT to long sequences.</li>
+<li><strong>[core]</strong> Yanda Chen, Mycal Tucker and Nina Panickssery (2025). <em>Enhancing Model Safety through Pretraining Data Filtering</em>. Anthropic Alignment Science Blog. <a href="https://alignment.anthropic.com/2025/pretraining-data-filtering/">https://alignment.anthropic.com/2025/pretraining-data-filtering/</a> Compares CBRN classifiers for filtering pretraining data. The chosen filter cut WMDP accuracy from 33.7% to 30.8% (25% is chance) with no significant MMLU, code or prose drop.</li>
+<li><strong>[core]</strong> Alex Cloud, Jacob Goldman-Wetzler and Evžen Wybitul (2024). <em>Gradient Routing: Masking Gradients to Localize Computation in Neural Networks</em>. arXiv preprint. arXiv:2410.04332. <a href="https://arxiv.org/abs/2410.04332">https://arxiv.org/abs/2410.04332</a> (<a href="https://github.com/kxcloud/gradient-routing">code</a>; read: abstract) Data-dependent gradient masks localize capabilities in chosen parameters, so ablating them gives robust unlearning. Seminal for training-time removal.</li>
+<li><strong>[core]</strong> Kevin Meng, David Bau, Alex Andonian and Yonatan Belinkov (2022). <em>Locating and Editing Factual Associations in GPT</em>. NeurIPS 2022. arXiv:2202.05262. <a href="https://arxiv.org/abs/2202.05262">https://arxiv.org/abs/2202.05262</a> (<a href="https://rome.baulab.info/">code</a>; read: abstract) Causal tracing finds mid-layer MLPs mediating fact recall. ROME edits one fact by a rank-one weight update; the basis for edit-based deletion.</li>
+<li><strong>[core]</strong> Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov and David Bau (2022). <em>Mass-Editing Memory in a Transformer</em>. ICLR 2023. arXiv:2210.07229. <a href="https://arxiv.org/abs/2210.07229">https://arxiv.org/abs/2210.07229</a> (<a href="https://memit.baulab.info">code</a>; read: abstract) MEMIT edits thousands of associations at once in GPT-J (6B) and GPT-NeoX (20B). It makes batch deletion of many facts practical.</li>
+<li><strong>[important]</strong> Andy Zhu, Rongzhe Wei, Yupu Gu and Pan Li (2026). <em>GRIP: Algorithm-Agnostic Machine Unlearning for Mixture-of-Experts via Geometric Router Constraints</em>. arXiv preprint. arXiv:2601.16905. doi:10.48550/arxiv.2601.16905. <a href="https://arxiv.org/abs/2601.16905">https://arxiv.org/abs/2601.16905</a> (read: abstract) Stops MoE unlearning from hiding knowledge by rerouting. Routing stability rises from 0.21 to above 0.94, and white-box knowledge recovery falls from 11% to 3%.</li>
+<li><strong>[important]</strong> Aaron Maiwald, Roderick McNeill and Jaeyoung Lee (2026). <em>The Effectiveness and Durability of Pretraining Data Filtering in Protein Language Models</em>. arXiv preprint. arXiv:2610.26651. <a href="https://arxiv.org/abs/2610.26651">https://arxiv.org/abs/2610.26651</a> (read: abstract) Filters viral proteins from ESM-2 pretraining (8M to 3B). Fine-tuning recovers the removed performance for about 80 USD of H100 time, even at the largest size.</li>
+<li><strong>[important]</strong> Cheng Jin, Zhongtian Ma and Xiao Wang (2026). <em>Towards Architectural-Level Safety Control: Relocating Hazardous Knowledge into Removable Experts in Mixture-of-Experts Models</em>. arXiv preprint. arXiv:2610.25791. <a href="https://arxiv.org/abs/2610.25791">https://arxiv.org/abs/2610.25791</a> (read: abstract) REX moves hazardous knowledge into added MoE experts, then deletes them. On Qwen3.5-35B-A3B, excision drops WMDP-Bio by 48.4 points. After re-fine-tuning it rises to only 42.8%, versus 78.3% for the best baseline.</li>
+<li><strong>[important]</strong> EleutherAI (2025). <em>Deep Ignorance code and models (EleutherAI)</em>. GitHub. <a href="https://github.com/EleutherAI/deep-ignorance">https://github.com/EleutherAI/deep-ignorance</a> (<a href="https://github.com/EleutherAI/deep-ignorance">code</a>) Official filtering, training and WMDP-Bio evaluation code for Deep Ignorance. Models and checkpoints are on a HuggingFace collection linked from deepignorance.ai.</li>
+<li><strong>[important]</strong> Junfeng Fang, Houcheng Jiang and Kun Wang (2024). <em>AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models</em>. ICLR 2025. arXiv:2410.02355. <a href="https://arxiv.org/abs/2410.02355">https://arxiv.org/abs/2410.02355</a> (<a href="https://github.com/jianghoucheng/AlphaEdit">code</a>; read: abstract) Projects edits onto the null space of preserved knowledge. Raises locate-then-edit methods by 36.7% on average with one added line of code.</li>
+<li><strong>[important]</strong> Peter Hase, Mohit Bansal, Been Kim and Asma Ghandeharioun (2023). <em>Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models</em>. NeurIPS 2023. arXiv:2301.04213. <a href="https://arxiv.org/abs/2301.04213">https://arxiv.org/abs/2301.04213</a> (<a href="https://github.com/google/belief-localization">code</a>; read: abstract) Causal-tracing localization does not predict which layer edits best. Warns that finding where a fact lives does not tell where to remove it.</li>
+<li>Vincent Hanke, Jing Xu and Martin Pawelczyk (2026). <em>Learn to be Unlearned: Optimizing Language Models for Unlearning via Clustered Gradient Routing</em>. ICLR 2026 Workshop. <a href="https://iclr.cc/virtual/2026/10019248">https://iclr.cc/virtual/2026/10019248</a> (read: abstract) Trains with clustered gradient routing so each data cluster lands in its own parameter block. Unlearning then edits one block, improving post-unlearning utility on TOFU and MUSE.</li>
+<li>EleutherAI and UK AI Security Institute (2025). <em>Deep Ignorance project page</em>. Project website. <a href="https://deepignorance.ai/">https://deepignorance.ai/</a> (<a href="https://github.com/EleutherAI/deep-ignorance">code</a>) Hub for released filtered and unfiltered 6.9B models, filter-strength variants, circuit-breaker variants and checkpoints.</li>
+<li>Pratyush Maini, Sachin Goyal and Dylan Sam (2025). <em>Safety Pretraining: Toward the Next Generation of Safe AI</em>. NeurIPS 2025. arXiv:2504.16980. <a href="https://arxiv.org/abs/2504.16980">https://arxiv.org/abs/2504.16980</a> (read: abstract) Data-centric safety pipeline: classifier filtering, rephrasing, refusal data, harm tags. Attack success rate falls from 38.8% to 8.4%. Releases the SafeWeb dataset and SafeLM.</li>
+<li>Alex Cloud, Jacob Goldman-Wetzler and Evžen Wybitul (2024). <em>Gradient Routing: Masking Gradients to Localize Computation in Neural Networks (Alignment Forum post)</em>. Alignment Forum. <a href="https://www.alignmentforum.org/posts/nLRKKCTtwQgvozLTN/gradient-routing-masking-gradients-to-localize-computation">https://www.alignmentforum.org/posts/nLRKKCTtwQgvozLTN/gradient-routing-masking-gradients-to-localize-computation</a> (<a href="https://github.com/kxcloud/gradient-routing">code</a>; read: summary) Author post with comment-thread corrections. On virology unlearning (0.7B), ablation raised retrained forget loss by about 0.1 nats. Beats data filtering, RMU and DEMix+ablation on robust unlearning in the limited-label stories task.</li>
+<li>Tomasz Korbak, Kejian Shi and Angelica Chen (2023). <em>Pretraining Language Models with Human Preferences</em>. ICML 2023. arXiv:2302.08582. <a href="https://arxiv.org/abs/2302.08582">https://arxiv.org/abs/2302.08582</a> (<a href="https://github.com/tomekkorbak/pretraining-with-human-feedback">code</a>; read: abstract) Conditional training on scored data cuts undesirable content up to 10x, and works better than finetuning with feedback. An early alternative to hard filtering.</li>
+</ol>
+<h2 id="critiques-and-mechanistic-analyses">Critiques and mechanistic analyses</h2>
+<ol>
+<li><strong>[core]</strong> Yihuai Hong, Yuelin Zou and Lijie Hu (2024). <em>Dissecting Fine-Tuning Unlearning in Large Language Models</em>. EMNLP 2024. arXiv:2410.06606. <a href="https://arxiv.org/abs/2410.06606">https://arxiv.org/abs/2410.06606</a> (<a href="https://github.com/yihuaihong/Dissecting-FT-Unlearning">code</a>; read: abstract) Activation patching and parameter restoration show fine-tuning unlearning changes knowledge retrieval, not stored knowledge. Final-layer MLP coefficients drive most of the apparent forgetting.</li>
+<li><strong>[important]</strong> Raj Sanjay Shah, Jing Huang, Keerthiram Murugesan, Nathalie Baracaldo and Diyi Yang (2026). <em>The Unlearning Mirage: A Dynamic Framework for Evaluating LLM Unlearning</em>. arXiv preprint (COLM 2025 per page). arXiv:2603.11266. <a href="https://arxiv.org/abs/2603.11266">https://arxiv.org/abs/2603.11266</a> (<a href="https://sites.google.com/view/unlearningmirage/home">code</a>; read: abstract) Dynamic probe generator, from simple queries to multi-hop chains. Finds unlearning failures that static benchmarks miss, especially multi-hop.</li>
+<li><strong>[important]</strong> Qingjie Zhang, Haoting Qian and Zhicong Huang (2025). <em>Understanding the Dilemma of Unlearning for Large Language Models</em>. arXiv preprint. arXiv:2509.24675. <a href="https://arxiv.org/abs/2509.24675">https://arxiv.org/abs/2509.24675</a> (read: abstract) Prompt-attribution study (six methods, three LLMs, three benchmarks). Unlearning weakens focus on prompt keywords; emphasizing them restores knowledge without weight changes.</li>
+<li>mehnoor (2026). <em>Probing Knowledge Recovery in Unlearned Models</em>. LessWrong. <a href="https://www.lesswrong.com/posts/LLebzjrxuRzji6zhk/probing-knowledge-recovery-in-unlearned-models">https://www.lesswrong.com/posts/LLebzjrxuRzji6zhk/probing-knowledge-recovery-in-unlearned-models</a> (read: summary) Included for a result: on several unlearned Llama-3-8B-Instruct checkpoints, recovery probes raised WMDP-Bio accuracy, but only about 40-47% of recovered answers showed genuine supporting reasoning. Benchmark accuracy alone overstates recovery. Single-author forum post, not peer reviewed.</li>
+<li>Syed Naveed Mahmood, Md. Rezaur Rahman Bhuiyan and Tasfia Zaman (2026). <em>Representation-Aware Unlearning via Activation Signatures: From Suppression to Entity-Signature Erasure</em>. arXiv preprint. arXiv:2601.10566. <a href="https://arxiv.org/abs/2601.10566">https://arxiv.org/abs/2601.10566</a> (read: abstract) Argues current methods confuse behavioral suppression with removal; erases entity activation signatures and distills into a LoRA adapter. On TOFU forget10 reaches FQ 0.99 with MU 0.62 (as reported on the page).</li>
+<li>Shengyuan Hu et al. (2025). <em>BLUR: A Benchmark for LLM Unlearning Robust to Forget-Retain Overlap</em>. arXiv preprint. arXiv:2506.15699. <a href="https://arxiv.org/abs/2506.15699">https://arxiv.org/abs/2506.15699</a> (<a href="https://huggingface.co/datasets/forgelab/BLUR">code</a>) Benchmark (also called RUBY) with realistic forget-retain overlap. Existing methods drop significantly on it. Relevant when forgetting composers overlaps with general music knowledge.</li>
+</ol>
+<h2 id="tools-and-code">Tools and code</h2>
+<ol>
+<li><strong>[core]</strong> Locus Lab (locuslab) (2025). <em>open-unlearning (GitHub repository)</em>. GitHub. <a href="https://github.com/locuslab/open-unlearning">https://github.com/locuslab/open-unlearning</a> (<a href="https://github.com/locuslab/open-unlearning">code</a>) MIT-licensed Hydra-based framework: TOFU, MUSE, WMDP and DUET benchmarks, 16+ methods (GradAscent, GradDiff, NPO, SimNPO, RMU, and others), lm-evaluation-harness integration. Best starting code for the LoRA forgetting exercise.</li>
+<li><strong>[core]</strong> Zhuoran Jin et al. (2024). <em>RWKU: Benchmarking Real-World Knowledge Unlearning for Large Language Models</em>. NeurIPS 2024 Datasets and Benchmarks. arXiv:2406.10890. doi:10.48550/arxiv.2406.10890. <a href="https://arxiv.org/abs/2406.10890">https://arxiv.org/abs/2406.10890</a> (<a href="https://github.com/jinzhuoran/RWKU">code</a>; read: abstract) Real-world benchmark with 200 famous people as targets (close to the composers stand-in); evaluates with 4 membership inference attacks and 9 adversarial probes.</li>
+<li><strong>[core]</strong> Nathaniel Li, Alexander Pan and Anjali Gopal (2024). <em>The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning</em>. arXiv preprint. arXiv:2403.03218. doi:10.48550/arxiv.2403.03218. <a href="https://arxiv.org/abs/2403.03218">https://arxiv.org/abs/2403.03218</a> (<a href="https://github.com/centerforaisafety/wmdp">code</a>; read: abstract) Introduces WMDP (3,668 multiple-choice questions on bio, cyber, chem hazards) and RMU, which perturbs activations on hazardous data while keeping them on benign data. RMU cuts WMDP accuracy while mostly retaining MMLU and MT-Bench.</li>
+<li><strong>[core]</strong> Center for AI Safety (2024). <em>wmdp (GitHub repository)</em>. GitHub. <a href="https://github.com/centerforaisafety/wmdp">https://github.com/centerforaisafety/wmdp</a> (<a href="https://github.com/centerforaisafety/wmdp">code</a>) MIT-licensed WMDP data, forget corpora and RMU code (python -m rmu.unlearn), with notebooks for Zephyr, Yi-34B-Chat and Mixtral; unlearned checkpoints on Hugging Face under cais.</li>
+<li><strong>[important]</strong> Anna Borisiuk, Andrey Savchenko, Alexander Panchenko and Elena Tutubalina (2026). <em>Anatomy of Unlearning: The Dual Impact of Fact Salience and Model Fine-Tuning</em>. ACL 2026 Findings. arXiv:2602.19612. doi:10.48550/arxiv.2602.19612. <a href="https://arxiv.org/abs/2602.19612">https://arxiv.org/abs/2602.19612</a> (read: abstract) Introduces DUET (28.6k Wikidata-derived facts scored by popularity), now in open-unlearning. An SFT step on forget data gives 10-50 percent higher retention than direct unlearning; popular facts are harder to erase.</li>
+<li><strong>[important]</strong> Chris Liu (2026). <em>awesome-llm-unlearning (GitHub repository)</em>. GitHub. <a href="https://github.com/chrisliu298/awesome-llm-unlearning">https://github.com/chrisliu298/awesome-llm-unlearning</a> (<a href="https://github.com/chrisliu298/awesome-llm-unlearning">code</a>) Curated list: 651 papers, 19 surveys, 3 frameworks and 2 blog posts, grouped by year 2021-2026, with code links. Apache-2.0.</li>
+<li><strong>[important]</strong> Zhili Feng, Yixuan Even Xu and Alexander Robey (2025). <em>Existing Large Language Model Unlearning Evaluations Are Inconclusive</em>. arXiv preprint. arXiv:2506.00688. doi:10.48550/arxiv.2506.00688. <a href="https://arxiv.org/abs/2506.00688">https://arxiv.org/abs/2506.00688</a> (read: abstract) Shows current evaluation protocols can both overstate and understate unlearning success. Proposes minimal information injection and downstream-task awareness as evaluation principles.</li>
+<li><strong>[important]</strong> Open Unlearning team (2025). <em>Open Unlearning (Hugging Face organization)</em>. Hugging Face. <a href="https://huggingface.co/open-unlearning">https://huggingface.co/open-unlearning</a> (<a href="https://github.com/locuslab/open-unlearning">code</a>) Hub of 474 models trained and unlearned with OpenUnlearning (e.g. TOFU Llama-3.2-1B-Instruct NPO runs); useful reference checkpoints for small-model experiments.</li>
+<li><strong>[important]</strong> Jai Doshi and Asa Cooper Stickland (2024). <em>Does Unlearning Truly Unlearn? A Black Box Evaluation of LLM Unlearning Methods</em>. arXiv preprint. arXiv:2411.12103. doi:10.48550/arxiv.2411.12103. <a href="https://arxiv.org/abs/2411.12103">https://arxiv.org/abs/2411.12103</a> (<a href="https://github.com/JaiDoshi/Knowledge-Erasure">code</a>; read: abstract) Few-shot prompting or question rephrasing raises accuracy on unlearning benchmarks over ten-fold; training on unrelated data can nearly restore pre-unlearning performance.</li>
+<li><strong>[important]</strong> Weijia Shi (2024). <em>muse_bench (GitHub repository)</em>. GitHub. <a href="https://github.com/swj0419/muse_bench">https://github.com/swj0419/muse_bench</a> (<a href="https://github.com/swj0419/muse_bench">code</a>) Official MUSE code: baselines/ for unlearning, metrics/, eval.py for News and Books corpora. No license file seen.</li>
+<li><strong>[important]</strong> Zhuoran Jin (2024). <em>RWKU (GitHub repository)</em>. GitHub. <a href="https://github.com/jinzhuoran/RWKU">https://github.com/jinzhuoran/RWKU</a> (<a href="https://github.com/jinzhuoran/RWKU">code</a>) LLaMA-Factory-based code with ICU, GA, DPO, NPO and rejection tuning; 13,131 forget probes (fill-in-blank, QA, adversarial) plus neighbor, MIA and utility sets.</li>
+<li><strong>[important]</strong> Fabien Roger (2024). <em>The case for unlearning that removes information from LLM weights</em>. LessWrong. <a href="https://www.lesswrong.com/posts/9AbYkAy8s9LvB7dT5">https://www.lesswrong.com/posts/9AbYkAy8s9LvB7dT5</a> Reports no tested technique (gradient difference, RMU, random incorrect answer) removed a significant fraction of information from weights on Years, MMLU and WMDP-deduped; Random birthdays result was corrected after a dataset bug.</li>
+<li>Locus Lab (locuslab) (2024). <em>tofu (GitHub repository, deprecated)</em>. GitHub. <a href="https://github.com/locuslab/tofu">https://github.com/locuslab/tofu</a> (<a href="https://github.com/locuslab/tofu">code</a>) Original TOFU code (finetune.py, forget.py, evaluate_util.py). README says it is deprecated and moved to open-unlearning; use only for legacy reproduction.</li>
+</ol>
+<h2 id="recovering-removed-knowledge">Recovering removed knowledge</h2>
+<ol>
+<li><strong>[core]</strong> Rohit Gandikota, Sheridan Feucht, Samuel Marks and David Bau (2024). <em>Erasing Conceptual Knowledge from Language Models</em>. arXiv preprint. arXiv:2410.02760. <a href="https://arxiv.org/abs/2410.02760">https://arxiv.org/abs/2410.02760</a> (<a href="https://elm.baulab.info">code</a>; read: abstract) ELM (Erasure of Language Memory) erases a concept by fine-tuning to match a classifier-guided target distribution. Evaluated on WMDP-style hazards and tested against adversarial attacks.</li>
+<li><strong>[core]</strong> Atakan Seyitoğlu, Aleksei Kuvshinov, Leo Schwinn and Stephan Günnemann (2024). <em>Extracting Unlearned Information from LLMs with Activation Steering</em>. NeurIPS 2024 workshop. arXiv:2411.02631. <a href="https://arxiv.org/abs/2411.02631">https://arxiv.org/abs/2411.02631</a> (read: summary) Anonymized Activation Steering extracts unlearned knowledge via steering vectors; works for widely known facts, weaker for specific information.</li>
+<li><strong>[core]</strong> Andy Arditi, Oscar Obeso and Aaquib Syed (2024). <em>Refusal in Language Models Is Mediated by a Single Direction</em>. NeurIPS 2024. arXiv:2406.11717. <a href="https://arxiv.org/abs/2406.11717">https://arxiv.org/abs/2406.11717</a> (<a href="https://github.com/andyrdt/refusal_direction">code</a>; read: summary) Finds one residual-stream direction mediating refusal in 13 chat models up to 72B; erasing it (orthogonalization, rank-one weight edit) removes refusal. Core method behind abliteration.</li>
+<li><strong>[core]</strong> Leo Schwinn, David Dobre, Sophie Xhonneux, Gauthier Gidel and Stephan Günnemann (2024). <em>Soft Prompt Threats: Attacking Safety Alignment and Unlearning in Open-Source LLMs through the Embedding Space</em>. NeurIPS 2024. arXiv:2402.09063. <a href="https://arxiv.org/abs/2402.09063">https://arxiv.org/abs/2402.09063</a> (<a href="https://github.com/SchwinnL/LLM_Embedding_Attack">code</a>; read: summary) Embedding-space (soft prompt) attacks extract supposedly deleted information from unlearned models and bypass alignment orders of magnitude faster than discrete attacks.</li>
+<li><strong>[core]</strong> Vaidehi Patil, Peter Hase and Mohit Bansal (2023). <em>Can Sensitive Information Be Deleted From LLMs? Objectives for Defending Against Extraction Attacks</em>. ICLR 2024. arXiv:2309.17410. <a href="https://arxiv.org/abs/2309.17410">https://arxiv.org/abs/2309.17410</a> (read: abstract) Seminal threat model: information is not deleted if an attacker can extract it from B candidates. Whitebox and blackbox attacks recover 'deleted' facts from ROME-edited GPT-J 38% of the time.</li>
+<li><strong>[important]</strong> Ayush Gupta, Hima Varshini Surisetty and Sreevidya Bollineni (2026). <em>Can LLMs Truly Forget? Revealing Unlearning Gaps Through Adversarial Evaluation</em>. arXiv preprint. arXiv:2608.21606. <a href="https://arxiv.org/abs/2608.21606">https://arxiv.org/abs/2608.21606</a> (read: abstract) Eight attack suites on Llama-3.2-3B-Instruct with TOFU: Forget Quality above 0.91 yet attack success 72.8% to 84.3%.</li>
+<li><strong>[important]</strong> Haoting Qian, Qingjie Zhang, Zhicong Huang, Cheng Hong and Han Qiu (2026). <em>Leak-Resistant Unlearning: A New Benchmark for Evaluating Multi-Hop Reasoning Consistency and Recovery Robustness</em>. arXiv preprint. arXiv:2608.04519. <a href="https://arxiv.org/abs/2608.04519">https://arxiv.org/abs/2608.04519</a> Benchmark over 3 models, 6 unlearning methods and 2 datasets with recovery attacks and a Recovery Rate metric.</li>
+<li><strong>[important]</strong> Patryk Rybak, Paweł Batorski, Paul Swoboda and Przemysław Spurek (2026). <em>REBEL: Hidden Knowledge Recovery via Evolutionary-Based Evaluation Loop</em>. arXiv preprint. arXiv:2602.06248. <a href="https://arxiv.org/abs/2602.06248">https://arxiv.org/abs/2602.06248</a> (read: summary) Evolutionary prompt search recovers hidden knowledge: 93% attack success against IDK/AP and 85% against UNDIAL on WMDP-Bio (not peer reviewed).</li>
+<li><strong>[important]</strong> Haokun Chen, Yueqi Zhang and Yuan Bi (2025). <em>Does Machine Unlearning Truly Remove Knowledge?</em>. NeurIPS 2025 Lock-LLM Workshop. arXiv:2505.23270. <a href="https://arxiv.org/abs/2505.23270">https://arxiv.org/abs/2505.23270</a> (read: abstract) Audits 6 unlearning algorithms on 3 benchmarks with 5 prompt-based methods plus a new intermediate-activation perturbation audit.</li>
+<li><strong>[important]</strong> Yeonwoo Jang, Shariqah Hossain, Ashwin Sreevatsa and Diogo Cruz (2025). <em>Prompt Attacks Reveal Superficial Knowledge Removal in Unlearning Methods</em>. arXiv preprint. arXiv:2506.10236. <a href="https://arxiv.org/abs/2506.10236">https://arxiv.org/abs/2506.10236</a> (read: summary) RMU and TAR resist prompt attacks, but ELM is vulnerable; Hindi filler text recovers 57.3% accuracy on ELM.</li>
+<li><strong>[important]</strong> Andy Arditi and Oscar Obeso (2024). <em>Refusal Direction (official code for Refusal in Language Models Is Mediated by a Single Direction)</em>. GitHub. <a href="https://github.com/andyrdt/refusal_direction">https://github.com/andyrdt/refusal_direction</a> (<a href="https://github.com/andyrdt/refusal_direction">code</a>) Reference implementation for finding the refusal direction and ablating it by activation or weight orthogonalization.</li>
+<li><strong>[important]</strong> Maxime Labonne (2024). <em>Uncensor any LLM with abliteration</em>. Hugging Face blog. <a href="https://huggingface.co/blog/mlabonne/abliteration">https://huggingface.co/blog/mlabonne/abliteration</a> (read: summary) Practical walkthrough of abliteration (refusal-direction removal without retraining) with code; included as the widely used applied form of refusal removal.</li>
+<li><strong>[important]</strong> Ilia Shumailov, Jamie Hayes and Eleni Triantafillou (2024). <em>UnUnlearning: Unlearning is not sufficient for content regulation in advanced generative AI</em>. arXiv preprint. arXiv:2407.00106. <a href="https://arxiv.org/abs/2407.00106">https://arxiv.org/abs/2407.00106</a> (read: summary) Argues that in-context learning can reintroduce unlearned knowledge, so unlearning alone cannot regulate content.</li>
+<li><strong>[important]</strong> Xiangyu Qi, Yi Zeng, Tinghao Xie, Pin-Yu Chen and Ruoxi Jia (2023). <em>Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!</em>. ICLR 2024. arXiv:2310.03693. <a href="https://arxiv.org/abs/2310.03693">https://arxiv.org/abs/2310.03693</a> (read: abstract) Few adversarial examples, and even benign fine-tuning data, undo safety training; origin of the fine-tuning recovery threat.</li>
+<li><strong>[important]</strong> Simon Lermen, Charlie Rogers-Smith and Jeffrey Ladish (2023). <em>LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B</em>. arXiv preprint. arXiv:2310.20624. <a href="https://arxiv.org/abs/2310.20624">https://arxiv.org/abs/2310.20624</a> (read: summary) Cheap LoRA fine-tuning removes safety training (refusals) from Llama 2-Chat 70B; a related case of weight-space recovery of removed behavior.</li>
+<li>Himanshu Mishra and Kanwal Mehreen (2026). <em>QUAIL: Quantization Aware Unlearning for Mitigating Misinformation in LLMs</em>. arXiv preprint. arXiv:2601.15538. <a href="https://arxiv.org/abs/2601.15538">https://arxiv.org/abs/2601.15538</a> (read: summary) Reports quantization restores 80% or more of forgotten knowledge and proposes quantization-aware unlearning.</li>
+<li>Yuefeng Peng, Parnian Afshar and Megan Ganji (2025). <em>Forget to Know, Remember to Use: Context-Aware Unlearning for Large Language Models</em>. arXiv preprint. arXiv:2510.17620. <a href="https://arxiv.org/abs/2510.17620">https://arxiv.org/abs/2510.17620</a> (read: summary) Notes in-context learning can reverse unlearning and studies how unlearning affects use of forgotten knowledge supplied in the prompt.</li>
+<li>Changsheng Wang, Yihua Zhang, Jinghan Jia and Parikshit Ram (2025). <em>Invariance Makes LLM Unlearning Resilient Even to Unanticipated Downstream Fine-Tuning</em>. arXiv preprint. arXiv:2506.01339. <a href="https://arxiv.org/abs/2506.01339">https://arxiv.org/abs/2506.01339</a> (read: summary) Defense (ILU) that makes unlearning invariant to downstream fine-tuning, so relearning does not restore forgotten knowledge.</li>
+</ol>
+<h2 id="not-listed-failed-link-check">Not listed: failed link check</h2>
+<p>Candidates whose link was dead or whose page title did not match. Kept here, not dropped silently.</p>
+<ul>
+<li>lm-evaluation-harness (GitHub repository) - dead: DOI not in Crossref (https://github.com/EleutherAI/lm-evaluation-harness)</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Robin Ranjit Singh Chauhan, Pathway Intelligence Inc. Mostly AI-generated, not fully human-reviewed.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.top", "navigation.indexes", "search.highlight", "content.code.copy", "toc.follow"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
