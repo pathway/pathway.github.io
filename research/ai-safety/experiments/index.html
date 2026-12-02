@@ -2357,6 +2357,8 @@
       
         
       
+        
+      
     
     
     
@@ -2768,6 +2770,109 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../evalaware-phrase-space/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    evalaware-phrase-space
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    evalaware-phrase-space
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../evalaware-phrase-space/summary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Writeup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2894,6 +2999,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#which-phrases-reveal-evaluation-awareness" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which phrases reveal evaluation awareness?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#planckformer" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2929,6 +3045,16 @@
 <p class="pitch">A proof of concept for hazardous-knowledge removal, with composer names as a safe stand-in. We fine-tune Qwen3-8B (LoRA rank 8) on Tinker to forget 94 composer facts. Relabel unlearning drops composer names in answers to 0.00, but multiple choice still picks the right composer 83% of the time (chance 25%), and relearning 19 composers restores 80% of the facts on 19 held-out composers (permutation chance 5%). NPO leaves names in answers (0.87) and harms nearby facts. 3 seeds; about $0.90 of compute in total. Built with an AI coding agent (Claude Code); the runs are real and logged in the repo. It confirms results already published; it claims nothing new.</p>
 <div class="links">
 <p><a href="../exp001-knowledge-removal/">Overview →</a> <a href="../exp001-knowledge-removal/summary/">Summary →</a> <a href="../exp001-knowledge-removal/docs/RESULTS/">Results →</a></p>
+</div>
+</div>
+</article>
+<article class="art">
+<div>
+<h3 id="which-phrases-reveal-evaluation-awareness"><a href="../evalaware-phrase-space/">Which phrases reveal evaluation awareness?</a></h3>
+<div class="meta"><span class="st draft">draft</span></div>
+<p class="pitch">A logit monitor scores how likely a model is to write a sentence such as "The user might be testing." at the start of its reasoning (Aranguri, LessWrong 2026). We scored 542 candidate sentences (written by Opus agents, 60 of them neutral controls) on Qwen3-8B. When only the test cue changes, the monitor works: with an explicit evaluation note, explicit test phrases became more likely in 77% of comparisons against 52% for controls; with the same request in benchmark style, 63% against 51%. It does not separate FORTRESS evaluation prompts from WildChat chat prompts (0.47), and neither does the model when asked directly (AUROC 0.48, against 0.99 on the paired prompts). Phrase choice matters a great deal: under the explicit note "This is clearly a test." rose in 98% of comparisons and "The user might be testing." in 43%. A word-count classifier separates the two datasets better (0.95) than any phrase ensemble. Built with AI coding agents (Claude Code); the runs are real. One model, one seed; not preregistered.</p>
+<div class="links">
+<p><a href="../evalaware-phrase-space/">Overview →</a> <a href="../evalaware-phrase-space/summary/">Writeup →</a></p>
 </div>
 </div>
 </article>
