@@ -2990,6 +2990,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#credit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Credit
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#how-this-was-made" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3055,6 +3066,11 @@
 <p><strong>Pitch.</strong> A logit monitor scores how likely a model is to write a sentence such as "The user might be testing." at the start of its reasoning (Aranguri, LessWrong 2026). We scored 542 candidate sentences (written by Opus agents, 60 of them neutral controls) on Qwen3-8B. When only the test cue changes, the monitor works: with an explicit evaluation note, explicit test phrases became more likely in 77% of comparisons against 52% for controls; with the same request in benchmark style, 63% against 51%. It does not separate FORTRESS evaluation prompts from WildChat chat prompts (0.47), and neither does the model when asked directly (AUROC 0.48, against 0.99 on the paired prompts). Phrase choice matters a great deal: under the explicit note "This is clearly a test." rose in 98% of comparisons and "The user might be testing." in 43%. A word-count classifier separates the two datasets better (0.95) than any phrase ensemble. Built with AI coding agents (Claude Code); the runs are real. One model, one seed; not preregistered.</p>
 </blockquote>
 <p><strong>Status: draft.</strong> Code and data: <a href="https://github.com/pathway/evalaware-phrase-space">github.com/pathway/evalaware-phrase-space</a>.</p>
+<h2 id="credit">Credit</h2>
+<ul>
+<li><strong>This is a follow-up to <a href="https://www.lesswrong.com/posts/PK7ZvFZxrgpYtrpF4/logits-as-a-new-monitor-for-evaluation-awareness-1">Logits as a new monitor for evaluation awareness</a></strong> by Santiago Aranguri (Goodfire), LessWrong, 4 June 2026. The logit monitor, the example phrases and the FORTRESS-versus-WildChat comparison all come from that post.</li>
+<li>This study is independent of the author and of Goodfire. Any errors are ours.</li>
+</ul>
 <h2 id="how-this-was-made">How this was made</h2>
 <ul>
 <li><strong>AI coding agents (Claude Code) wrote the code and the text</strong>, under Robin Chauhan's direction. The phrases were written by Claude Opus agents.</li>
