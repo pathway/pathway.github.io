@@ -3628,10 +3628,12 @@
 <li><strong>The gallery form is a known teaching genre</strong> in statistical process control, training diagnostics, meta-analysis and forecast verification.</li>
 <li><strong>What remains distinctive:</strong> many failures and many mitigations on one shared proxy-versus-true plane, each with a distinguishing test and a "fails when". The report found no source that states this, but several key originals were not opened.</li>
 </ul>
-<p>Questions answered:
-- Q0. Is the Goodhart plane novel, and what is the closest prior art? Sections (a), (b).
-- Q1. Where else do proxy-versus-true planes appear, in any field? Section (c).
-- Q2. Does any equivalent catalogue of failure shapes and mitigations exist? Sections (d), (h).</p>
+<p>Questions answered:</p>
+<ul>
+<li>Q0. Is the Goodhart plane novel, and what is the closest prior art? Sections (a), (b).</li>
+<li>Q1. Where else do proxy-versus-true planes appear, in any field? Section (c).</li>
+<li>Q2. Does any equivalent catalogue of failure shapes and mitigations exist? Sections (d), (h).</li>
+</ul>
 <p>How to read the marks and where the sources came from: section (i), "How the sources were checked".</p>
 <hr />
 <h2 id="a-verdict-in-detail">(a) Verdict in detail</h2>
@@ -3806,7 +3808,7 @@ contract theory). They added 49 Q1 rows and 27 Q2 rows and re-checked about 50 f
 </tr>
 </tbody>
 </table>
-<h3 id="second-round-additions-to-the-closest-prior-art">Second-round additions to the closest prior art</h3>
+<details class="fold"><summary><h3 id="second-round-additions-to-the-closest-prior-art">Second-round additions to the closest prior art</h3><span class="fold-n">520 words</span></summary>
 <table>
 <thead>
 <tr>
@@ -3894,28 +3896,30 @@ contract theory). They added 49 Q1 rows and 27 Q2 rows and re-checked about 50 f
 </tr>
 </tbody>
 </table>
-<h3 id="which-elements-of-our-figure-are-new-and-which-are-not">Which elements of our figure are new, and which are not</h3>
-<p>Not new (first and second round):
-- Two axes, proxy against true value: [1] [3] [10] [11] [12]; ML evaluation [F1] [F2] [F3] [F4] [F7]; clinical [S3] [S5];
-  statistics [S6]; driving [A2].
-- Change axes from a reference policy at the origin, four quadrants: Wang et al. [A1]; Zhu et al. [A2]; clinical
-  surrogate plots with "no effect" lines through the control [S3].
-- The calibrated y = x diagonal: [F1] ("Ideal reproducibility"), [F2], [F3], [F4], Zhang et al. 2024 ("line of no
-  overfit"), [A1], [S6].
-- A named lower-right region: [A1] ("improvement reversal"); [S1] ("false positives": accepted but unsuccessful).
+</details><h3 id="which-elements-of-our-figure-are-new-and-which-are-not">Which elements of our figure are new, and which are not</h3>
+<p>Not new (first and second round):</p>
+<ul>
+<li>Two axes, proxy against true value: [1] [3] [10] [11] [12]; ML evaluation [F1] [F2] [F3] [F4] [F7]; clinical [S3] [S5];
+  statistics [S6]; driving [A2].</li>
+<li>Change axes from a reference policy at the origin, four quadrants: Wang et al. [A1]; Zhu et al. [A2]; clinical
+  surrogate plots with "no effect" lines through the control [S3].</li>
+<li>The calibrated y = x diagonal: [F1] ("Ideal reproducibility"), [F2], [F3], [F4], Zhang et al. 2024 ("line of no
+  overfit"), [A1], [S6].</li>
+<li>A named lower-right region: [A1] ("improvement reversal"); [S1] ("false positives": accepted but unsuccessful).
   A named upper-left region: [S1] ("false negatives"). Named regions next to the diagonal: [F2] ("effective
-  robustness"), [F3] ("OOD / ID discrepancy").
-- The push-right rule, in words, for overfitting: [F4].
-- The four Manheim–Garrabrant variants [15] [16], each on proxy-versus-value axes [1].
-- The regressional scatter with the top-proxy point below the top-value point: [1]; the selected points below the
-  diagonal: [S6].
-- Extremal outliers at high proxy [1]; a quantilizer cut on related axes ([1] on V/U axes; [10] on proxy and cost).
-- The overoptimization hump as a path in (proxy, true): [13]; with pessimistic and adaptive mitigations on the same
-  axes: [A3].
-- A mitigation drawn on the plane with the hack it removes: [3] [10] [F2] [A3]; a mitigation shown with its failure:
-  [10] [42].
-- A catalogue with one diagram per hazard and a failure condition and control per barrier: bow ties [C1] [C3]; one
-  panel per failure mode plus a reference panel: Fleming &amp; DeMets [33].</p>
+  robustness"), [F3] ("OOD / ID discrepancy").</li>
+<li>The push-right rule, in words, for overfitting: [F4].</li>
+<li>The four Manheim–Garrabrant variants [15] [16], each on proxy-versus-value axes [1].</li>
+<li>The regressional scatter with the top-proxy point below the top-value point: [1]; the selected points below the
+  diagonal: [S6].</li>
+<li>Extremal outliers at high proxy [1]; a quantilizer cut on related axes ([1] on V/U axes; [10] on proxy and cost).</li>
+<li>The overoptimization hump as a path in (proxy, true): [13]; with pessimistic and adaptive mitigations on the same
+  axes: [A3].</li>
+<li>A mitigation drawn on the plane with the hack it removes: [3] [10] [F2] [A3]; a mitigation shown with its failure:
+  [10] [42].</li>
+<li>A catalogue with one diagram per hazard and a failure condition and control per barrier: bow ties [C1] [C3]; one
+  panel per failure mode plus a reference panel: Fleming &amp; DeMets [33].</li>
+</ul>
 <p>Not new (third round, see (h)):</p>
 <ul>
 <li>The multi-panel gallery form: one plot type, one panel per diagnostic shape, with an interpretation per panel. It is
@@ -3928,14 +3932,16 @@ contract theory). They added 49 Q1 rows and 27 Q2 rows and re-checked about 50 f
 <li>Regions named by consequence: Clarke error grid 1987 [G16]; Koretz et al. 2001, "gains from inflation" (Venn form) [P3].</li>
 <li>A fix with its own failure as a catalogue entry: the "Fixes That Fail" system archetype [G3] [G4].</li>
 </ul>
-<p>What the document contributes:
-- Many failures and many mitigations (fifteen panels), each with a distinguishing test and a "fails when", on one
+<p>What the document contributes:</p>
+<ul>
+<li>Many failures and many mitigations (fifteen panels), each with a distinguishing test and a "fails when", on one
   proxy-versus-true plane with one set of conventions. No candidate found has all of F1–F5 with more than 4 entries
-  (see (h)). The gallery form itself is not claimed.
-- Each mitigation drawn next to the assumption under which it fails, on that plane. Small precedents: Armstrong [10]
-  (one mitigation); Deming's funnel [G1] (three failing fixes on a plane that is not proxy against true).
-- Cards with distinguishing tests, and one measured example.
-- The Baker map d ↦ (g·d, f·d), not found stated in opened sources; Baker 1992 and 2002 remain unopened.</p>
+  (see (h)). The gallery form itself is not claimed.</li>
+<li>Each mitigation drawn next to the assumption under which it fails, on that plane. Small precedents: Armstrong [10]
+  (one mitigation); Deming's funnel [G1] (three failing fixes on a plane that is not proxy against true).</li>
+<li>Cards with distinguishing tests, and one measured example.</li>
+<li>The Baker map d ↦ (g·d, f·d), not found stated in opened sources; Baker 1992 and 2002 remain unopened.</li>
+</ul>
 <p>These are synthesis and teaching contributions, not priority claims for any single visual element.</p>
 <hr />
 <h2 id="c-table-q1-proxy-versus-true-planes-and-quadrants-in-any-field">(c) Table Q1: proxy-versus-true planes and quadrants in any field</h2>
@@ -4346,14 +4352,16 @@ contract theory). They added 49 Q1 rows and 27 Q2 rows and re-checked about 50 f
 </tr>
 </tbody>
 </table>
-<p>Searched and not found, in any field:
-- A figure with named "rewarded harm / unrewarded value" (or "gaming vs improvement", "rewarded vs wanted") quadrants. Only generic consultancy 2×2s surfaced.
-- A 2×2 on LessWrong or the Alignment Forum for measure-versus-intent. The Goodhart tag page [98] (about 35 posts checked) has no such figure. Garrabrant's "Goodhart Taxonomy" [16] and Yudkowsky's "Goodhart's Curse" have no figures.
-- A Lucas-critique figure of policy versus outcome; a Campbell's-law axis diagram; a figure in Goodhart 1975 or Chrystal &amp; Mizen 2003 (no accessible PDF).
-- Hennessy &amp; Goodhart 2023 [67]: PDF text has no "Figure" string; appears figure-less. Not viewed.</p>
+<p>Searched and not found, in any field:</p>
+<ul>
+<li>A figure with named "rewarded harm / unrewarded value" (or "gaming vs improvement", "rewarded vs wanted") quadrants. Only generic consultancy 2×2s surfaced.</li>
+<li>A 2×2 on LessWrong or the Alignment Forum for measure-versus-intent. The Goodhart tag page [98] (about 35 posts checked) has no such figure. Garrabrant's "Goodhart Taxonomy" [16] and Yudkowsky's "Goodhart's Curse" have no figures.</li>
+<li>A Lucas-critique figure of policy versus outcome; a Campbell's-law axis diagram; a figure in Goodhart 1975 or Chrystal &amp; Mizen 2003 (no accessible PDF).</li>
+<li>Hennessy &amp; Goodhart 2023 [67]: PDF text has no "Figure" string; appears figure-less. Not viewed.</li>
+</ul>
 <p>Could not open: openai.com (403); Baker 1992/2002; Feltham &amp; Xie 1994; Datar, Kulp &amp; Lambert 2001; Bevan &amp; Hood 2006 (opened in the third round; see (h)); Hood 2006; Smith 1995; Courty &amp; Marschke 2004; Fleming &amp; DeMets 1996 original; VanderWeele 2013; Buyse et al. 2000 original; Zöllner &amp; Pritchard 2007; Capen et al. 1971; Harrison &amp; March 1984; Brown 1974.</p>
 <hr />
-<h3 id="second-round-rows">Second-round rows</h3>
+<details class="fold"><summary><h3 id="second-round-rows">Second-round rows</h3><span class="fold-n">3,609 words</span></summary>
 <table>
 <thead>
 <tr>
@@ -4900,7 +4908,7 @@ contract theory). They added 49 Q1 rows and 27 Q2 rows and re-checked about 50 f
 </tr>
 </tbody>
 </table>
-<h2 id="c2-upgrades-to-first-round-entries-second-round">(c2) Upgrades to first-round entries (second round)</h2>
+</details><details class="fold"><summary><h2 id="c2-upgrades-to-first-round-entries-second-round">(c2) Upgrades to first-round entries (second round)</h2><span class="fold-n">2,587 words</span></summary>
 <p>Each bullet records a later check of a first-round entry. It overrides the mark in the first-round row.</p>
 <p><strong>Verification of first-round sources</strong></p>
 <ul>
@@ -4964,7 +4972,7 @@ contract theory). They added 49 Q1 rows and 27 Q2 rows and re-checked about 50 f
 <li>Baker mapping, report §(e) item 6: status unchanged, now bounded by more sources. Sources that use the f and g vectors (or the same model) and do NOT draw or state the image d ↦ (g·d, f·d) on two scalar axes: Gibbons LN 2005 and 2010 [text]; Gibbons 1998 [text]; Holmström 2016 Nobel lecture [text] (vectors p and g, no figure); Prendergast 1999 [text]; Hennessy &amp; Goodhart 2023 [text]; Baker, Gibbons &amp; Murphy 1994 QJE [text] (two comparative-statics figures of the piece rate only; http://faculty.washington.edu/mfan/is582/articles/Baker1994.pdf); Budde 2006 discussion paper and Budde 2008 [S14] [text] (only a timeline figure). Baker 1992, 2000, 2002, Feltham &amp; Xie 1994, Datar et al. 2001 and the Gibbons &amp; Roberts chapter remain [not opened]. The closest verbal statement is Holmström's: an action that raises the measure x but not the value B is paid for as "worthless performance".</li>
 </ul>
 <hr />
-<h2 id="d-table-q2-catalogues-of-failure-modes-and-mitigations">(d) Table Q2: catalogues of failure modes and mitigations</h2>
+</details><h2 id="d-table-q2-catalogues-of-failure-modes-and-mitigations">(d) Table Q2: catalogues of failure modes and mitigations</h2>
 <table>
 <thead>
 <tr>
@@ -5244,7 +5252,7 @@ contract theory). They added 49 Q1 rows and 27 Q2 rows and re-checked about 50 f
 <p>Also checked, no catalogue figure: Ngo, Chan &amp; Mindermann [86] (two flowcharts); Hendrycks et al. 2021 [87] (icon cards; problem × risk table); Ji et al. 2023 (literature trees); AI Safety Atlas ch. 6 [78] (screenshots; wireheading tree; images not inspected); Bowman et al. 2022; Anthropic "Inoculation prompting" (two behaviours); Manheim 2018 "Multiparty dynamics" [89] (no figures); MIRI "State of reward hacking, September 2026" [82] (bar charts only); Wang &amp; Huang 2026 "Reward hacking as equilibrium under finite evaluation" (already cited in the document).</p>
 <p>Searched and not found: anything titled "reward hacking atlas" or "zoo of reward hacks"; a per-variant figure for regressional, extremal or adversarial Goodhart in Manheim &amp; Garrabrant; a per-mitigation figure drawn with its own failure mode (nearest: Everitt et al. [47] with a Discussion paragraph per solution; Armstrong [10] with three quantilizer failure cases; third round: Deming's funnel [G1], see (h)).</p>
 <hr />
-<h3 id="second-round-rows_1">Second-round rows</h3>
+<details class="fold"><summary><h3 id="second-round-rows_1">Second-round rows</h3><span class="fold-n">1,660 words</span></summary>
 <table>
 <thead>
 <tr>
@@ -5552,7 +5560,7 @@ contract theory). They added 49 Q1 rows and 27 Q2 rows and re-checked about 50 f
 </tbody>
 </table>
 <hr />
-<h2 id="e-what-is-still-distinctive-about-our-figure">(e) What is still distinctive about our figure</h2>
+</details><h2 id="e-what-is-still-distinctive-about-our-figure">(e) What is still distinctive about our figure</h2>
 <p>Stated carefully. Each claim is bounded by what the search covered (English-language web; arXiv; LW/AF; the fields listed in (c)).</p>
 <ol>
 <li><strong>Expanded synthesis.</strong> Fifteen panels use a consistent visual vocabulary, drawing on prior panels and mitigation figures. The shared canvas itself is not a novelty claim.</li>
@@ -5562,18 +5570,22 @@ contract theory). They added 49 Q1 rows and 27 Q2 rows and re-checked about 50 f
 <li><strong>Explanations and investigations.</strong> Cards describe mechanisms and the tables suggest investigations, without treating observed shapes as sufficient diagnoses.</li>
 <li><strong>The Baker mapping.</strong> In a linear effort model, a feasible change d maps to (g·d, f·d). This describes differences, and its interpretation depends on feasible directions. The search did not establish novelty of this elementary map.</li>
 </ol>
-<p>Do not claim:
-- "First proxy-versus-true plane": false ([12] 1939; [1] 2018).
-- "First to draw the four variants on proxy-versus-value axes": false ([1]).
-- "First to draw a mitigation on the plane": false ([3] [10]; [1] quantilizer).
-- "First Goodhart taxonomy with per-entry figures": false ([47] has one CID per entry; [45] has three sketches).</p>
-<p>Second-round additions to "Do not claim":
-- "First to use a calibrated diagonal": false ([F1] 2019 and the ML-evaluation literature; [S6] 2011).
-- "First to name the lower-right region" or "first named quadrants": false ([A1] 2026; [S1]).
-- "First to plot changes from a reference policy": false ([A1]; [S3]).
-- "First to state the push-right rule": false in words ([F4] 2019); the arrow form for all variants was not found.
-- "First catalogue with a failure condition per mitigation": false outside AI (bow-tie degradation factors [C1] [C3];
-  LOPA [C6]; attack–defense trees [C11]).</p>
+<p>Do not claim:</p>
+<ul>
+<li>"First proxy-versus-true plane": false ([12] 1939; [1] 2018).</li>
+<li>"First to draw the four variants on proxy-versus-value axes": false ([1]).</li>
+<li>"First to draw a mitigation on the plane": false ([3] [10]; [1] quantilizer).</li>
+<li>"First Goodhart taxonomy with per-entry figures": false ([47] has one CID per entry; [45] has three sketches).</li>
+</ul>
+<p>Second-round additions to "Do not claim":</p>
+<ul>
+<li>"First to use a calibrated diagonal": false ([F1] 2019 and the ML-evaluation literature; [S6] 2011).</li>
+<li>"First to name the lower-right region" or "first named quadrants": false ([A1] 2026; [S1]).</li>
+<li>"First to plot changes from a reference policy": false ([A1]; [S3]).</li>
+<li>"First to state the push-right rule": false in words ([F4] 2019); the arrow form for all variants was not found.</li>
+<li>"First catalogue with a failure condition per mitigation": false outside AI (bow-tie degradation factors [C1] [C3];
+  LOPA [C6]; attack–defense trees [C11]).</li>
+</ul>
 <p>Third-round additions to "Do not claim" (see (h)):</p>
 <ul>
 <li>"First multi-panel gallery of diagnostic shapes on one plot type": false. It is a known teaching genre (Nelson rules
@@ -5595,21 +5607,23 @@ contract theory). They added 49 Q1 rows and 27 Q2 rows and re-checked about 50 f
 <blockquote>
 <p>This document builds on existing proxy-versus-value figures and catalogues. It assembles an expanded teaching synthesis of mechanisms, mitigation assumptions and a measured example. Neither the axes, shared layout nor rightward optimization pressure is claimed as a new result. The comparisons and source-verification limitations are recorded here.</p>
 </blockquote>
-<p>Per-panel citation additions:
-- Panel A (the plane): add Taylor &amp; Russell [12] for the quadrant plot and Laidlaw et al. [3] Fig. 1 for the same axes with the hack lower-right. Use Skalse [14] with its policy-set and nontriviality assumptions, not as an unconditional impossibility claim.
-- Panel B (regressional): add [1] "Regressional Goodhart" figure; "Why the tails come apart" [25]; Smith &amp; Winkler [31].
-- Panel C (extremal): add [1] "Extremal Goodhart" figure; Krakovna 2019 sketch [45].
-- Panel D (causal): add [1] "Causal Goodhart" (the "Causal intervention" panel is our flat arrow as a cloud).
-- Panel E (adversarial): add [1] "Adversarial Goodhart" (box moved right).
-- Panel F (tampering): keep Everitt et al. [47]; note that [1] draws the adversarial move horizontally and that the downward arrow follows Laidlaw's empirical drop [3] Fig. 2 and Pan's collapse [8].
-- Panel G (heavy-tailed): keep [18] [19]; add El-Mhamdi &amp; Hoang [20] for weak/strong wording.
-- Panel H (hump): keep Gao [7]; add Moskovitz [13] Fig. 3.2 as the same hump drawn in (proxy, true) coordinates; Stiennon [39] Fig. 5.
-- Panel I (evaluator manipulation): add Leike et al. [46] Fig. 5 for learned-vs-true scatter; keep Wen, Sharma.
-- Panel J (multitask): keep Holmström &amp; Milgrom [24]; add Budde [23] for congruity in action space.
-- Panel K (learning grader): keep Rudoler; add Zhuang &amp; Hadfield-Menell [21] (update the proxy interactively).
-- Panel M (leash): cite Laidlaw [3] Fig. 1 as the prior drawing of this mitigation on the plane.
-- Panel N (quantilization): cite [1] quantilizer figure and Armstrong [10] Figs. I, Ia, Ib, Ic and II for the same drawing with its failures.
-- Diagnosis table: cite Morampudi et al. [54] and Shihab et al. [55] as prior detection-signal tables.</p>
+<p>Per-panel citation additions:</p>
+<ul>
+<li>Panel A (the plane): add Taylor &amp; Russell [12] for the quadrant plot and Laidlaw et al. [3] Fig. 1 for the same axes with the hack lower-right. Use Skalse [14] with its policy-set and nontriviality assumptions, not as an unconditional impossibility claim.</li>
+<li>Panel B (regressional): add [1] "Regressional Goodhart" figure; "Why the tails come apart" [25]; Smith &amp; Winkler [31].</li>
+<li>Panel C (extremal): add [1] "Extremal Goodhart" figure; Krakovna 2019 sketch [45].</li>
+<li>Panel D (causal): add [1] "Causal Goodhart" (the "Causal intervention" panel is our flat arrow as a cloud).</li>
+<li>Panel E (adversarial): add [1] "Adversarial Goodhart" (box moved right).</li>
+<li>Panel F (tampering): keep Everitt et al. [47]; note that [1] draws the adversarial move horizontally and that the downward arrow follows Laidlaw's empirical drop [3] Fig. 2 and Pan's collapse [8].</li>
+<li>Panel G (heavy-tailed): keep [18] [19]; add El-Mhamdi &amp; Hoang [20] for weak/strong wording.</li>
+<li>Panel H (hump): keep Gao [7]; add Moskovitz [13] Fig. 3.2 as the same hump drawn in (proxy, true) coordinates; Stiennon [39] Fig. 5.</li>
+<li>Panel I (evaluator manipulation): add Leike et al. [46] Fig. 5 for learned-vs-true scatter; keep Wen, Sharma.</li>
+<li>Panel J (multitask): keep Holmström &amp; Milgrom [24]; add Budde [23] for congruity in action space.</li>
+<li>Panel K (learning grader): keep Rudoler; add Zhuang &amp; Hadfield-Menell [21] (update the proxy interactively).</li>
+<li>Panel M (leash): cite Laidlaw [3] Fig. 1 as the prior drawing of this mitigation on the plane.</li>
+<li>Panel N (quantilization): cite [1] quantilizer figure and Armstrong [10] Figs. I, Ia, Ib, Ic and II for the same drawing with its failures.</li>
+<li>Diagnosis table: cite Morampudi et al. [54] and Shihab et al. [55] as prior detection-signal tables.</li>
+</ul>
 <p>Wording for the limits section: "The plane shows one shape per panel. Everitt et al. [47] show that tampering alone has at least two problem types and four solution types with distinct causal structure; our panel F compresses them to one arrow."</p>
 <p>Second-round wording, suggested for the document's prior-art paragraph:</p>
 <blockquote>
@@ -5621,17 +5635,19 @@ condition, is standard in process and aviation safety [C1] [C3]. What this docum
 and mitigation drawn on one proxy-versus-true plane with shared conventions, each mitigation shown with the
 assumption under which it fails, and a measured example.</p>
 </blockquote>
-<p>Second-round per-panel additions:
-- Panel A: cite Wang et al. [A1] Fig. 1 first; add Zhu et al. [A2] Fig. 9; Mendoza [S1] for named regions.
-- Panel B: add Efron [S6] Fig. 2 (selected points below the diagonal); ML-evaluation scatters [F1] [F4].
-- Panel D: add Roelofs et al. [F4] for the "moves on x, stagnates on y" statement.
-- Panel H: add Hsu et al. [A3] Fig. 2 (prior art for panels H and O only, not a catalogue); Kleinberg, Mullainathan &amp; Raghavan [F13] Fig. 1 (engagement vs utility hump).
-- Panel O: add Hsu et al. [A3] and Yu et al. [A4] (pessimism on the plane; a quadrant named "reward hacking" on
-  reward-versus-pessimism axes).
-- Panel K: add Koretz [C16] (alignment "not sufficient"; audit tests as the remedy).
-- Mitigation table: cite bow-tie degradation factors [C1] [C3] as the established form of "fails when".
-- Limits: add the NHS four-hour target as a counterexample: bunching at a target does not by itself place a point in
-  the lower-right quadrant.</p>
+<p>Second-round per-panel additions:</p>
+<ul>
+<li>Panel A: cite Wang et al. [A1] Fig. 1 first; add Zhu et al. [A2] Fig. 9; Mendoza [S1] for named regions.</li>
+<li>Panel B: add Efron [S6] Fig. 2 (selected points below the diagonal); ML-evaluation scatters [F1] [F4].</li>
+<li>Panel D: add Roelofs et al. [F4] for the "moves on x, stagnates on y" statement.</li>
+<li>Panel H: add Hsu et al. [A3] Fig. 2 (prior art for panels H and O only, not a catalogue); Kleinberg, Mullainathan &amp; Raghavan [F13] Fig. 1 (engagement vs utility hump).</li>
+<li>Panel O: add Hsu et al. [A3] and Yu et al. [A4] (pessimism on the plane; a quadrant named "reward hacking" on
+  reward-versus-pessimism axes).</li>
+<li>Panel K: add Koretz [C16] (alignment "not sufficient"; audit tests as the remedy).</li>
+<li>Mitigation table: cite bow-tie degradation factors [C1] [C3] as the established form of "fails when".</li>
+<li>Limits: add the NHS four-hour target as a counterexample: bunching at a target does not by itself place a point in
+  the lower-right quadrant.</li>
+</ul>
 <hr />
 <h2 id="h-third-pass-is-there-any-similar-catalogue-of-panels">(h) Third pass: is there any similar catalogue of panels?</h2>
 <p>Date: 30 October 2026. Four assistants: a re-check of the works this report listed as closest; AI safety and ML
@@ -6181,18 +6197,20 @@ partly / ? (not known), as the assistants saw them. Marks follow the legend in (
   when", on one proxy-versus-true plane.</li>
 </ul>
 <hr />
-<h2 id="i-how-the-sources-were-checked">(i) How the sources were checked</h2>
+<details class="fold"><summary><h2 id="i-how-the-sources-were-checked">(i) How the sources were checked</h2><span class="fold-n">243 words</span></summary>
 <p>Searches ran in three rounds: 29 October 2026 (first and second rounds) and 30 October (third). Each round used web search with assistants (AI agents) working on separate topics: ML figures; economics and management; statistics and optimisation theory; LessWrong and Alignment Forum; catalogues. PDFs and arXiv HTML figure files were downloaded and viewed where they could be opened. The third round asked one question: is there any similar catalogue of panels? (section (h)).</p>
 <p>References added in later rounds carry letter prefixes: [N] verification, [F] fields, [A] AI safety, [C] catalogues, [S] statistics and economics, [G] galleries and other fields, [I] AI safety, [P] policy and economics. Where a mark in a first-round row disagrees with section (c2), section (c2) is the later check.</p>
-<p>Marks in the "seen" column:
-- <strong>[seen]</strong>: the author viewed the figure image.
-- <strong>[seen†]</strong>: a search assistant viewed the figure image; the author did not.
-- <strong>[text]</strong>: only the text, caption or extracted PDF text was read.
-- <strong>[snippet]</strong>: search-result text only.
-- <strong>[not opened]</strong>: paywalled or blocked; nothing read.</p>
+<p>Marks in the "seen" column:</p>
+<ul>
+<li><strong>[seen]</strong>: the author viewed the figure image.</li>
+<li><strong>[seen†]</strong>: a search assistant viewed the figure image; the author did not.</li>
+<li><strong>[text]</strong>: only the text, caption or extracted PDF text was read.</li>
+<li><strong>[snippet]</strong>: search-result text only.</li>
+<li><strong>[not opened]</strong>: paywalled or blocked; nothing read.</li>
+</ul>
 <p>In rows copied from assistant reports (the later-round rows of (c) and (d) and the bullets of (c2)), [seen] means that the assistant viewed the figure; read it as [seen†] unless the entry says the author viewed it. In the later rounds the author viewed only Wang et al. [A1] Fig. 1, the Deming funnel panels [G1] and Theil Chart 1 / Mincer &amp; Zarnowitz Fig. 1-1 [G17] [G18].</p>
 <hr />
-<h2 id="g-bibliography">(g) Bibliography</h2>
+</details><details class="fold"><summary><h2 id="g-bibliography">(g) Bibliography</h2><span class="fold-n">7,418 words</span></summary>
 <ol>
 <li>Demski, A., &amp; Garrabrant, S. (2019). <em>Embedded Agency</em>. arXiv:1902.09469 (v3, 2020), §4.2. https://arxiv.org/abs/1902.09469 ; HTML with figure files: https://arxiv.org/html/1902.09469v3</li>
 <li>Demski, A., &amp; Garrabrant, S. (2018, Nov 4). Robust delegation (Embedded Agency, part 4). MIRI / LessWrong. https://intelligence.org/2018/11/04/embedded-delegation/ ; https://www.lesswrong.com/s/Rm6oQRJJmhGCcLvxh/p/iTpLAaPamcKyjmbFC</li>
@@ -6393,9 +6411,13 @@ partly / ? (not known), as the assistants saw them. Marks follow the legend in (
 <li>[C34] Weidinger, L., Uesato, J., Rauh, M., Griffin, C., Huang, P.-S., Mellor, J., et al. (2022). Taxonomy of risks posed by language models. <em>FAccT '22</em>. https://doi.org/10.1145/3531146.3533088</li>
 <li>[C35] Pittaras, N., &amp; McGregor, S. (2022). A taxonomic system for failure cause analysis of open source AI incidents. arXiv:2211.07280. https://arxiv.org/abs/2211.07280 ; taxonomy: https://incidentdatabase.ai/taxonomies/gmf</li>
 <li>Goddard, M., Mannion, R., &amp; Smith, P. C. (1998). <em>The NHS performance framework: Taking account of economic behaviour</em> (CHE Discussion Paper 158). University of York. https://york.ac.uk/media/che/documents/papers/discussionpapers/CHE%20Discussion%20Paper%20158.pdf</li>
-<li>DeMets, D. L. (n.d.). <em>Surrogate endpoints</em> [slides], slides 5–6 (reprint of Fleming &amp; DeMets 1996, Fig. 1). https://depts.washington.edu/ssbiost/PRESENTATIONS/DeMets.pdf
-Notes on uncertainty:</li>
-<li>The CAA's 7 bow-tie models were not downloaded or viewed. Only the CAA element graphic and the CCPS/EI-standard Fig. 1 in [C2] were seen.</li>
+<li>
+<p>DeMets, D. L. (n.d.). <em>Surrogate endpoints</em> [slides], slides 5–6 (reprint of Fleming &amp; DeMets 1996, Fig. 1). https://depts.washington.edu/ssbiost/PRESENTATIONS/DeMets.pdf
+Notes on uncertainty:</p>
+</li>
+<li>
+<p>The CAA's 7 bow-tie models were not downloaded or viewed. Only the CAA element graphic and the CCPS/EI-standard Fig. 1 in [C2] were seen.</p>
+</li>
 <li>The STPA Handbook PDF was blocked (Cloudflare); its content is from search snippets.</li>
 <li>ATLAS counts come from the deprecated <code>dist/ATLAS.yaml</code> (v5.6.0). The live data may hold more entries.</li>
 <li>Mylius [C10]: the arXiv listing showed an odd date; the year is taken from the arXiv ID (2506 = June 2025).</li>
@@ -6478,11 +6500,13 @@ Notes on uncertainty:</li>
 <li><strong>An identity reference line with the selected points below it already exists.</strong> Efron 2011 Fig. 2 [S6] [seen] plots observed z against the shrunk estimate of the true effect, marks the 100 largest (selected) values, and shows a faint dotted line that appears to be μ̂ = z. Weaken the report's novelty claim for "a dotted perfect-proxy diagonal as a reference" to: not found in AI-safety figures; found in empirical-Bayes selection figures. My reading of the faint line as the identity is from the image only; the caption does not name it.</li>
 <li><strong>Baker mapping: still not found stated.</strong> Eight more sources checked (list above) use effort-space vectors or text only. The claim in §(e) item 6 can stay, with the list of sources not opened.</li>
 </ul>
-<p>Notes on uncertainty:
-- Items marked [seen†] were viewed by an assistant, not by the author. The author viewed: all seven Embedded Agency figures [1] (arXiv HTML v3 files); Gibbons Fig. 3 [6]; Gao Fig. 1 and schematic [7]; Pan Fig. 1 and the steps plot [8]; Karwowski cartoon, random-MDP plot and polytope [9]; Armstrong Figs. I, Ia [10]; both Hubinger plots [11]; Taylor &amp; Russell Chart I [12]; Moskovitz Figs. 3.1–3.2 [13]; Skalse Fig. 1 [14]; the tails-come-apart ellipse [25]; Neyman's scatter [26]; titotal's scatter [27]; the Buyse ARMD slide [28]; Laidlaw Figs. 1–2 [3]; Krakovna 2019 table and two sketches [45]; Leike Fig. 5 [46].
-- Author lists for [73] and [74] were not captured; the arXiv identifiers are as reported by the assistant and were not opened by the author.
-- The surrogacy plot in [28] was seen in Molenberghs's 2022 slides, not in the 2000 paper.
-- <code>novelty_check.md</code> (same day) reported [1] as "seen" from an earlier session; this report re-verified all seven figures from the arXiv HTML v3 files. Third-round correction: the MIRI 2020 page has 17 Goodhart-section figures, and the quoted labels in the (b) row ("best point by proxy", "loss from approximation", "proxy can't distinguish…", "Joint probability P(x,y)", "before / after we decide on proxy") exist only in the LW 2018 comic (pp. 27, 37, 55, 60), not in the arXiv or MIRI image files.</p>
+<p>Notes on uncertainty:</p>
+<ul>
+<li>Items marked [seen†] were viewed by an assistant, not by the author. The author viewed: all seven Embedded Agency figures [1] (arXiv HTML v3 files); Gibbons Fig. 3 [6]; Gao Fig. 1 and schematic [7]; Pan Fig. 1 and the steps plot [8]; Karwowski cartoon, random-MDP plot and polytope [9]; Armstrong Figs. I, Ia [10]; both Hubinger plots [11]; Taylor &amp; Russell Chart I [12]; Moskovitz Figs. 3.1–3.2 [13]; Skalse Fig. 1 [14]; the tails-come-apart ellipse [25]; Neyman's scatter [26]; titotal's scatter [27]; the Buyse ARMD slide [28]; Laidlaw Figs. 1–2 [3]; Krakovna 2019 table and two sketches [45]; Leike Fig. 5 [46].</li>
+<li>Author lists for [73] and [74] were not captured; the arXiv identifiers are as reported by the assistant and were not opened by the author.</li>
+<li>The surrogacy plot in [28] was seen in Molenberghs's 2022 slides, not in the 2000 paper.</li>
+<li><code>novelty_check.md</code> (same day) reported [1] as "seen" from an earlier session; this report re-verified all seven figures from the arXiv HTML v3 files. Third-round correction: the MIRI 2020 page has 17 Goodhart-section figures, and the quoted labels in the (b) row ("best point by proxy", "loss from approximation", "proxy can't distinguish…", "Joint probability P(x,y)", "before / after we decide on proxy") exist only in the LW 2018 comic (pp. 27, 37, 55, 60), not in the arXiv or MIRI image files.</li>
+</ul>
 <h3 id="third-round-bibliography">Third-round bibliography</h3>
 <p><strong>Galleries of diagnostic shapes and other fields</strong></p>
 <ul>
@@ -6517,7 +6541,7 @@ Notes on uncertainty:</li>
 <li>[P2] Kleven, H. J. (2016). Bunching. <em>Annual Review of Economics</em>, 8, 435–464. https://eml.berkeley.edu/~saez/course/kleven_annualreview.pdf</li>
 <li>[P3] Koretz, D. M., McCaffrey, D. F., &amp; Hamilton, L. S. (2001). <em>Toward a framework for validating gains under high-stakes conditions</em> (CSE Technical Report 551). CRESST, UCLA. https://cresst.org/wp-content/uploads/TR551.pdf</li>
 <li>[P4] Austin, R. D. (1996). <em>Measuring and Managing Performance in Organizations</em>. Dorset House. Publisher sample (front matter and index only): https://ptgmedia.pearsoncmg.com/images/9780133492071/samplepages/0133492079.pdf</li>
-</ul>
+</ul></details>
 
 
 
