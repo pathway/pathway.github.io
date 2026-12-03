@@ -47,6 +47,12 @@
     
     
       
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
     
     
       <link rel="stylesheet" href="../stylesheets/extra.css">
@@ -3062,7 +3068,7 @@
 <div>
 <h3 id="planckformer"><a href="../planckformer/">planckformer</a></h3>
 <div class="meta"><span class="st started">started</span></div>
-<p class="pitch">A five-letter transformer written three times, in NumPy, PyTorch and JAX, with interpretability methods. All three read the same params dict. Sizes are settings: context, residual width, heads, blocks, MLP width, and LayerNorm on or off; the default is the smallest (context 2, width 3, one single-head block, no LayerNorm). The caller picks the head (pool none, last or mean, then a linear layer). One shared Adam trains every backend; NumPy uses hand-written backprop, PyTorch and JAX use autograd. Six tasks, every input listed, each with a suggested model size: next letter at the same step mod 5, pair comparison, copy, reverse, parity, and induction (held-out sequences). Written by Claude as a study tool; it makes no new research claim.</p>
+<p class="pitch">A five-letter transformer written three times, in NumPy, PyTorch and JAX, with interpretability methods. All three read the same params dict, and one shared Adam trains every backend. Six tasks (next letter mod 5, pair comparison, copy, reverse, parity, induction) each have a suggested model size. Written by Claude as a study tool; it makes no new research claim.</p>
 <div class="links">
 <p><a href="../planckformer/">Overview →</a> <a href="../planckformer/summary/">Summary →</a> <a href="../planckformer/interp/">Interpretability findings →</a></p>
 </div>

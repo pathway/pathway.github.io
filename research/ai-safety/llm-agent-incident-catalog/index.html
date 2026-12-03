@@ -47,6 +47,12 @@
     
     
       
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
     
     
       <link rel="stylesheet" href="../stylesheets/extra.css">
@@ -2990,6 +2996,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pages" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3044,7 +3061,10 @@
 <p><strong>Pitch.</strong> 70 LLM-agent incidents coded against the unified taxonomy and labelled for whether a rule written in advance could have blocked them. Version 1 is a start: the cases are hand-picked, labelled by two models and checked against 656 AI Incident Database records <a class="cite" href="#ref-1">[1]</a>. It matches only 21 of the 140 agentic records there, so coverage is the open work.</p>
 </blockquote>
 <p><strong>Status: draft.</strong> Compiled 2026-11-20. Labels are model output and not human-verified.</p>
-<p>70 real incidents where an LLM took actions (tool calls, code, browser, email, files, infrastructure) and caused or nearly caused harm; each row was checked against at least one source according to its own documentation (not re-checked here). A unified risk codebook with LLM-assigned labels, and a coverage analysis of how many AI Incident Database incidents a rule written before the data would catch.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>Each row was checked against at least one source according to that source's own documentation; not re-checked here.</li>
+</ul>
 <p><strong>Explore:</strong> <a href="../explore/incidents/">Incident explorer →</a> · <a href="../explore/taxonomy/">Taxonomy explorer →</a></p>
 <h2 id="pages">Pages</h2>
 <ul>

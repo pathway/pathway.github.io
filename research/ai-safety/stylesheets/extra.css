@@ -151,3 +151,13 @@ svg.map a:hover .map-node rect { stroke: var(--rs-accent); stroke-width: 3; }
 svg.map .map-node.done rect { stroke: #2f7d4f; } svg.map .map-node.draft rect { stroke: #b7791f; } svg.map .map-node.started rect { stroke: #6b7280; }
 .md-typeset .art-grid .art:has(.st.done), .md-typeset .art-grid .art:has(.st.draft), .md-typeset .art-grid .art:has(.st.started) { border-top: 1px solid var(--md-default-fg-color--lightest); }
 .md-typeset .art-grid .art:hover:has(.st) { border-color: var(--rs-accent); }
+
+/* type */
+.md-typeset { font-feature-settings: "cv11", "ss03"; letter-spacing: -.003em; }
+.md-typeset h1, .md-typeset h2, .md-typeset h3 { letter-spacing: -.02em; }
+.md-typeset h1 { font-weight: 700; font-size: 2rem; }
+.md-typeset h2 { font-weight: 650; }
+.md-typeset code, .md-typeset kbd { font-size: .82em; background: var(--rs-soft); color: var(--md-default-fg-color); border-radius: .25rem; padding: .05em .3em; }
+.md-typeset pre > code { font-size: .78rem; line-height: 1.55; }
+.md-typeset .src-tags { font-size: .74rem; }
+.md-typeset .tag { font-size: .7rem; font-weight: 600; }
