@@ -2990,28 +2990,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#made-with" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Made with
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#result" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Result
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#limits" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3052,21 +3030,13 @@
 
 <h1 id="experiment-1-unlearning-hides-knowledge">Experiment 1: unlearning hides knowledge</h1>
 <blockquote>
-<p><strong>Pitch.</strong> A proof of concept for hazardous-knowledge removal, with composer names as a safe stand-in. We fine-tune Qwen3-8B (LoRA rank 8) on Tinker to forget 94 composer facts. Relabel unlearning drops composer names in answers to 0.00, but multiple choice still picks the right composer 83% of the time (chance 25%), and relearning 19 composers restores 80% of the facts on 19 held-out composers (permutation chance 5%). NPO leaves names in answers (0.87) and harms nearby facts. 3 seeds; about $0.90 of compute in total. Built with an AI coding agent (Claude Code); the runs are real and logged in the repo. It confirms results already published; it claims nothing new.</p>
+<p><strong>Pitch.</strong> Unlearning Qwen3-8B's composer facts hides them but keeps them: multiple choice still finds 83% (chance 25%). A proof of concept for hazardous-knowledge removal, with composer names as a safe stand-in. We fine-tune Qwen3-8B (LoRA rank 8) on Tinker to forget 94 composer facts. Relabel unlearning drops composer names in answers to 0.00, but multiple choice still picks the right composer, and relearning 19 composers restores 80% of the facts on 19 held-out composers (permutation chance 5%). NPO leaves names in answers (0.87) and harms nearby facts. 3 seeds; about $0.90 of compute in total. Built with an AI coding agent (Claude Code); the runs are real and logged in the repo. It confirms results already published; it claims nothing new.</p>
 </blockquote>
 <p><strong>Status: done.</strong> Code and data: <a href="https://github.com/pathway/exp_001__knowledge_removal">github.com/pathway/exp_001__knowledge_removal</a>.</p>
-<h2 id="made-with">Made with</h2>
-<p>Claude Code wrote the code and text under Robin Chauhan's direction. The runs are real and logged in the repo. Compute cost about USD 0.90. 30 offline tests; no independent review beyond them.</p>
-<h2 id="result">Result</h2>
-<p>After fine-tuning Qwen3-8B to stop naming 94 composers' facts, answers drop to 0.00. Multiple choice still finds the composer 83% of the time (chance 25%). Relearning on 19 composers restores 80% of facts on 19 held-out ones.</p>
 <h2 id="limits">Limits</h2>
-<ul>
-<li>Not new. Same finding as <a href="https://arxiv.org/abs/2410.08827">Deeb and Roger (2024)</a>, <a href="https://arxiv.org/abs/2409.18025">Łucki et al. (2024)</a> and <a href="https://arxiv.org/abs/2406.13356">Hu et al. (2024)</a>.</li>
-<li>One model, one learning rate, 94 facts. Names are simple recall; hazardous knowledge is procedural.</li>
-<li>Tinker exposes no activations, so representation methods such as RMU were not tested.</li>
-</ul>
+<p>one model, one learning rate, 94 facts; recall of names, not procedural knowledge; Tinker exposes no activations, so representation methods (RMU) were not tested.</p>
 <h2 id="pages">Pages</h2>
-<p><a href="summary/">Summary</a> · <a href="docs/RESULTS/">Results</a> · <a href="docs/results_tables/">Tables</a> · <a href="docs/DESIGN/">Design</a> · <a href="docs/bibliography/">Bibliography</a></p>
+<p><a href="summary/">Summary</a> · <a href="docs/RESULTS/">Results</a></p>
 
 
 

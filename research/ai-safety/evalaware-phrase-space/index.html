@@ -2990,32 +2990,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#credit" class="md-nav__link">
+  <a href="#authorship" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Credit
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#made-with" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Made with
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#result" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Result
+        Authorship
       
     </span>
   </a>
@@ -3063,22 +3041,15 @@
 
 <h1 id="which-phrases-reveal-evaluation-awareness">Which phrases reveal evaluation awareness?</h1>
 <blockquote>
-<p><strong>Pitch.</strong> A logit monitor scores how likely a model is to write a sentence such as "The user might be testing." at the start of its reasoning (Aranguri, LessWrong 2026). We scored 542 candidate sentences (written by Opus agents, 60 of them neutral controls) on Qwen3-8B. When only the test cue changes, the monitor works: with an explicit evaluation note, explicit test phrases became more likely in 77% of comparisons against 52% for controls; with the same request in benchmark style, 63% against 51%. It does not separate FORTRESS evaluation prompts from WildChat chat prompts (0.47), and neither does the model when asked directly (AUROC 0.48, against 0.99 on the paired prompts). Phrase choice matters a great deal: under the explicit note "This is clearly a test." rose in 98% of comparisons and "The user might be testing." in 43%. A word-count classifier separates the two datasets better (0.95) than any phrase ensemble. Built with AI coding agents (Claude Code); the runs are real. One model, one seed; not preregistered.</p>
+<p><strong>Pitch.</strong> On Qwen3-8B, a logit monitor for evaluation awareness tracks explicit test cues, not FORTRESS versus WildChat. The monitor scores how likely a model is to write a sentence such as "The user might be testing." at the start of its reasoning (Aranguri, LessWrong 2026). We scored 542 candidate sentences (written by Opus agents; 60 are neutral controls). With an explicit evaluation note, explicit test phrases became more likely in 77% of comparisons, against 52% for controls. In benchmark style the figures are 63% and 51%. Between FORTRESS evaluation prompts and WildChat chat prompts the monitor scores 0.47 (0.5 = no difference), and the model asked directly scores AUROC 0.48 (0.99 on the paired prompts). Phrase choice changes the result: under the note, "This is clearly a test." rose in 98% of comparisons and "The user might be testing." in 43%. A word-count classifier separates the two datasets better (0.95) than any phrase ensemble. Built with AI coding agents (Claude Code); the runs are real. One model, one seed; not preregistered.</p>
 </blockquote>
 <p><strong>Status: draft.</strong> Code and data: <a href="https://github.com/pathway/evalaware-phrase-space">github.com/pathway/evalaware-phrase-space</a>.</p>
-<h2 id="credit">Credit</h2>
-<p>Follow-up to <a href="https://www.lesswrong.com/posts/PK7ZvFZxrgpYtrpF4/logits-as-a-new-monitor-for-evaluation-awareness-1">Logits as a new monitor for evaluation awareness</a> by Santiago Aranguri (Goodfire), LessWrong, 4 June 2026. The monitor, the example phrases and the FORTRESS-versus-WildChat comparison come from that post. This study is independent of the author and of Goodfire. Errors are ours.</p>
-<h2 id="made-with">Made with</h2>
-<p>Claude Code wrote the code and text under Robin Chauhan's direction. Claude Opus agents wrote the phrases. About 4 GPU hours on one L4, under USD 4. Every number is in <code>results/stats/</code>. Version 1 had errors (duplicate prompts, mis-tagged controls); version 2 fixes them and reverses the main conclusion.</p>
-<h2 id="result">Result</h2>
-<p>The monitor reacts to explicit and benchmark-style test cues. It does not separate FORTRESS from WildChat prompts; a word-count classifier does that better.</p>
+<h2 id="authorship">Authorship</h2>
+<p>Follow-up to Santiago Aranguri (Goodfire), "Logits as a new monitor for evaluation awareness", LessWrong, 4 June 2026. The monitor, the example phrases and the FORTRESS-versus-WildChat comparison come from that post. This study is independent of the author and of Goodfire; errors are ours. Claude Code wrote the code and text under Robin Chauhan's direction; Claude Opus agents wrote the phrases.</p>
 <h2 id="limits">Limits</h2>
-<ul>
-<li>One model (Qwen3-8B), one seed, not preregistered, not peer reviewed.</li>
-<li>Raw prompts, rollouts and activations are not published: FORTRESS and ToxicChat contain harmful text.</li>
-</ul>
+<p>"evaluation" between datasets is FORTRESS only; the paired prompts were written by one model; verbalization rates are lower bounds (weak judge, truncated rollouts); probes show no shared test direction beyond what a word count finds. Version 1 of the analysis (same day) had a duplicate-prompt leak and mis-tagged controls; v2 fixes both and reverses its main conclusion.</p>
 <h2 id="pages">Pages</h2>
-<p><a href="summary/">Writeup</a> · <a href="phrases/phrases.json">Phrases</a> · <a href="results/stats/phrases.json">Statistics</a> · <a href="results/stats/phrase_table.csv">Phrase table</a></p>
+<p><a href="summary/">Writeup</a></p>
 
 
 
