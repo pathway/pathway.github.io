@@ -91,3 +91,15 @@ svg.map .map-node.draft rect { stroke: #d99a1e; }
 svg.map .map-node.started rect { stroke: #7c7cdc; }
 svg.map a:hover .map-node rect { stroke: var(--rs-accent); stroke-width: 3; }
 .map-note { font-size: .8rem; color: var(--md-default-fg-color--light); }
+
+/* home page: compact card grid */
+.md-typeset .art-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1rem; margin: .4rem 0 1.2rem; }
+.md-typeset .art-grid .art { border: 1px solid var(--md-default-fg-color--lightest); border-radius: .7rem; padding: 1rem 1.1rem; background: var(--md-default-bg-color); }
+.md-typeset .art-grid .art:last-of-type { border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset .art-grid .art:hover { border-color: var(--rs-accent); box-shadow: 0 2px 10px var(--rs-soft); }
+.md-typeset .art-grid .art h3 { font-size: 1.05rem; margin-bottom: .3rem; }
+.md-typeset .art-grid .art .pitch { font-size: .8rem; line-height: 1.55; margin: .4rem 0 .6rem; color: var(--md-default-fg-color--light); }
+.md-typeset .art-grid .art .links { gap: .8rem; font-size: .78rem; margin-top: .4rem; }
+.md-typeset .art-grid .art > div { display: flex; flex-direction: column; height: 100%; }
+.md-typeset .art-grid .art .links { margin-top: auto; }
+.md-typeset .status-key { font-size: .74rem; color: var(--md-default-fg-color--light); }
