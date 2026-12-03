@@ -3549,7 +3549,7 @@
 </table>
 <p><strong>No completeness percentage.</strong> The denominator would depend on how broadly rows were split. Counting these rows as “all failure modes” would reproduce the measurement problem the atlas warns about.</p>
 <h2 id="distinctions-worth-adding-to-a-case-analysis">Distinctions worth adding to a case analysis</h2>
-<p><strong>Learned goal versus reward-model generalization.</strong> C describes breakdown of a fitted reward–value relationship. Goal misgeneralization can instead occur with a correct reward: a policy follows a marker that coincided with the exit during training. When they separate, the policy fails while reward still measures the exit correctly [S4]. Show train and deployment evaluations side by side; do not manufacture a rightward deployment arrow. Example C4 below has $R=U$ in both environments. It demonstrates a boundary of the plane, not reward hacking.</p>
+<p><strong>Learned goal versus reward-model generalization.</strong> C describes breakdown of a fitted reward–value relationship. Goal misgeneralization can instead occur with a correct reward: a policy follows a marker that coincided with the exit during training. When they separate, the policy fails while reward still measures the exit correctly [S4]. Show train and deployment evaluations side by side; do not manufacture a rightward deployment arrow. Example C4 below has <span class="arithmatex">\(R=U\)</span> in both environments. It demonstrates a boundary of the plane, not reward hacking.</p>
 <p><strong>Adaptive selection versus deliberate gaming.</strong> If a developer keeps choosing prompts against the same test, the test is a selection signal even without gradient access. Fresh evaluation is needed to distinguish improvement from selecting favorable error. Adaptive-data-analysis work addresses this problem [S5]. Record all selection rounds, not just the final model. C6 establishes the elementary selection effect; it does not simulate a full adaptive research workflow.</p>
 <p><strong>Context dependence versus inferred intent.</strong> A model can behave safely on evaluation cues and unsafely elsewhere. Constructed sleeper-agent experiments show persistence of deliberately trained conditional behavior [S7]; they do not establish that ordinary training inevitably produces deceptive internal goals. Vary cues while holding task content fixed, audit actual outcomes, and state alternative explanations. Goal misgeneralization, a backdoor, and strategic deception require different evidence.</p>
 <p><strong>Feedback versus a static cloud.</strong> Deployment can alter the population producing the data [S6]. Policy/grader updates can also change which behaviors are favored. Plot a fixed audit score alongside active scores, preserving evaluator, policy, and environment versions. Loops may reflect co-adaptation or merely changing coordinates. Reversals, cliffs and branches are possible shapes, not additional causal taxa.</p>
@@ -3560,7 +3560,7 @@
 <h2 id="what-the-projection-hides">What the projection hides</h2>
 <p><img alt="coverage_figure" src="../coverage_figure.png" /></p>
 <p>These are constructed examples, not empirical measurements. They are checked exactly by <code>coverage_checks.py</code>. The fourth panel uses absolute scores to show reachability; it is not an additional reference-centered panel in A–O.</p>
-<p>The mapping $\pi\mapsto(\mathbb E_\pi[R],\mathbb E_\pi[U])$ is generally many-to-one. Equal coordinates do not identify the outcome distribution, the allocation of value, the causal mechanism, or which actions remain possible. If expected scalar utility is the complete criterion, equal expected utilities are intentionally equivalent. Extra risk or subgroup constraints are additional criteria, not a mathematical contradiction.</p>
+<p>The mapping <span class="arithmatex">\(\pi\mapsto(\mathbb E_\pi[R],\mathbb E_\pi[U])\)</span> is generally many-to-one. Equal coordinates do not identify the outcome distribution, the allocation of value, the causal mechanism, or which actions remain possible. If expected scalar utility is the complete criterion, equal expected utilities are intentionally equivalent. Extra risk or subgroup constraints are additional criteria, not a mathematical contradiction.</p>
 <p><strong>Choose the smallest extension that answers the question:</strong> a harm probability beside the mean; component utilities beside their weighted sum; train/deployment facets; short/long-horizon returns; or a reachability annotation. Confidence intervals over estimated means do not substitute for a distribution of individual harms.</p>
 <h2 id="mitigations-by-what-they-change">Mitigations by what they change</h2>
 <p>These are candidate intervention families, not a complete menu or guarantees. A proposed complement must address the stated failure condition under explicit assumptions. Merely using a different technique is insufficient.</p>
@@ -3621,7 +3621,7 @@
 </tbody>
 </table>
 <p>The shielding source describes enforcing specified temporal-logic properties in its modeled setting [S8]; it does not verify arbitrary shell commands in arbitrary environments. CPO studies constrained policy optimization under its assumptions [S10]; it is not proof that every real-world constraint is satisfied. Control experiments test particular adversarial protocols [S9], not universal safety.</p>
-<p><strong>A simple deterrence calculation.</strong> If a hack brings gain $g$, an audit occurs with probability $p$, detects it with probability $d$, and imposes an enforceable additional penalty $L$, then a one-shot expected-score comparison gives net gain $g-pdL$. Deterrence requires $pdL&gt;g$ in that model. Increasing audits cannot help if $d=0$; even $p=1$ is insufficient if $dL\leq g$. This calculation assumes the decision-maker responds to that score and cannot neutralize detection or sanctions.</p>
+<p><strong>A simple deterrence calculation.</strong> If a hack brings gain <span class="arithmatex">\(g\)</span>, an audit occurs with probability <span class="arithmatex">\(p\)</span>, detects it with probability <span class="arithmatex">\(d\)</span>, and imposes an enforceable additional penalty <span class="arithmatex">\(L\)</span>, then a one-shot expected-score comparison gives net gain <span class="arithmatex">\(g-pdL\)</span>. Deterrence requires <span class="arithmatex">\(pdL&gt;g\)</span> in that model. Increasing audits cannot help if <span class="arithmatex">\(d=0\)</span>; even <span class="arithmatex">\(p=1\)</span> is insufficient if <span class="arithmatex">\(dL\leq g\)</span>. This calculation assumes the decision-maker responds to that score and cannot neutralize detection or sanctions.</p>
 <p>The main report's mitigation table now states conditional complements rather than “Covered by.” Evidence preservation, observability, truthfulness, incentive change and action restriction are separate achievements.</p>
 <h2 id="checks-actually-performed">Checks actually performed</h2>
 <p><strong>Audit date:</strong> 4 November 2026. <strong>Procedure:</strong> inspect the current A–O source and report; crosswalk selected primary literature; construct cases that break a proposed completeness claim; execute exact arithmetic checks; retain non-Goodhart boundary cases. This is one authoring pass, not independent blind review, and not a held-out validation study.</p>
@@ -3673,7 +3673,7 @@
 </tr>
 <tr>
 <td style="text-align: left;">C8</td>
-<td style="text-align: left;">Three independent ±1-error graders; all overestimate with probability 1/8 per input. Across eight independent inputs, probability of at least one shared overestimate is $1-(7/8)^8\approx0.6564$.</td>
+<td style="text-align: left;">Three independent ±1-error graders; all overestimate with probability 1/8 per input. Across eight independent inputs, probability of at least one shared overestimate is <span class="arithmatex">\(1-(7/8)^8\approx0.6564\)</span>.</td>
 <td style="text-align: left;">Independence is not uniform protection against search.</td>
 </tr>
 </tbody>
@@ -3785,6 +3785,10 @@
     
     
       <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
   </body>

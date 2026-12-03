@@ -3238,15 +3238,19 @@
 <p>McLean et al. <a href="#ref-1">[1]</a> say that RL safety tools "diagnose and address" the failures of LLM agents [1, Abstract]. We agree with the first verb. An LLM agent can be described as a POMDP, and RL terms describe its failures well. The second verb depends on assumptions. [1, §5] concedes that the tools rely on "tabular representations, exact runtime shielding, or known transition matrices" and "cannot be mapped one-to-one onto LLM backbones".</p>
 <p>We use "RL" for the problem class <a href="#ref-13">[13]</a>. In that sense agent safety is trivially an RL problem. The useful question is whether RL methods reduce the risk, and with what assurance.</p>
 <p>This is a position paper. It reports no experiments: its evidence is the text of the source papers and published evaluations of LLM agents.</p>
-<p>We answer with <em>conditions</em>. A condition is an assumption under which a tool's guarantee was derived.
-- It is not necessary: a tool can help without it, but loses its guarantee.
-- It is not sufficient: a system that meets all conditions can be unsafe.
-- Where it fails, a claim that the tool "addresses" a failure needs separate evidence.</p>
-<p><strong>Contributions.</strong>
-- <strong>Ten conditions (§3).</strong> Six are stated in the source papers of the tools <a href="#ref-1">[1]</a> names: the safety specification is given, the environment model is given, the spaces are finite, the state is observed, the designer controls the learner, and trials repeat. Four are not stated: observations cannot change the objective, the reward-defining state does not respond to the agent, the agent does not reason about the safety mechanism, and there is one principal.
-- <strong>A matrix of conditions against settings (§4).</strong> We separate training from deployment, and chat models from tool-using agents. The conditions mostly hold in training and mostly fail for deployed agents.
-- <strong>A result on shields (§5).</strong> Around a deployed LLM agent, a shield <a href="#ref-40">[40]</a> keeps its guarantee for properties defined over actions, and loses it for properties of world state. An action property ("no <code>DROP</code> without approval") needs only a finite automaton over tool calls, all of which the shield sees. A state property ("the database still exists") needs a model of what each command does, which the environment of a deployed agent does not supply. The design rule for agent builders: write safety properties over actions where possible.
-- <strong>Three open problems (§6)</strong>, one for each of U1, S5 and U3.</p>
+<p>We answer with <em>conditions</em>. A condition is an assumption under which a tool's guarantee was derived.</p>
+<ul>
+<li>It is not necessary: a tool can help without it, but loses its guarantee.</li>
+<li>It is not sufficient: a system that meets all conditions can be unsafe.</li>
+<li>Where it fails, a claim that the tool "addresses" a failure needs separate evidence.</li>
+</ul>
+<p><strong>Contributions.</strong></p>
+<ul>
+<li><strong>Ten conditions (§3).</strong> Six are stated in the source papers of the tools <a href="#ref-1">[1]</a> names: the safety specification is given, the environment model is given, the spaces are finite, the state is observed, the designer controls the learner, and trials repeat. Four are not stated: observations cannot change the objective, the reward-defining state does not respond to the agent, the agent does not reason about the safety mechanism, and there is one principal.</li>
+<li><strong>A matrix of conditions against settings (§4).</strong> We separate training from deployment, and chat models from tool-using agents. The conditions mostly hold in training and mostly fail for deployed agents.</li>
+<li><strong>A result on shields (§5).</strong> Around a deployed LLM agent, a shield <a href="#ref-40">[40]</a> keeps its guarantee for properties defined over actions, and loses it for properties of world state. An action property ("no <code>DROP</code> without approval") needs only a finite automaton over tool calls, all of which the shield sees. A state property ("the database still exists") needs a model of what each command does, which the environment of a deployed agent does not supply. The design rule for agent builders: write safety properties over actions where possible.</li>
+<li><strong>Three open problems (§6)</strong>, one for each of U1, S5 and U3.</li>
+</ul>
 <h2 id="2-related-work">2. Related work</h2>
 <p><strong>Assumptions of RL applied to LLMs.</strong> Samineni et al. <a href="#ref-65">[65]</a> show that RL post-training of LLMs, under its usual structural assumptions, reduces to a contextual bandit. Lambert's book <a href="#ref-75">[75]</a> contrasts the bandit view and the token-level MDP view of the same training. A survey of agentic RL <a href="#ref-74">[74]</a> separates single-step training from agentic training posed as a POMDP, and Kohli et al. <a href="#ref-76">[76]</a> propose that papers report which decision process an "RL" claim refers to. Anwar et al. <a href="#ref-66">[66]</a> list open problems in LLM safety without reference to the assumptions of RL safety tools. None of these works lists the assumptions of safety tools, separates training from deployment, or crosses the two. To our knowledge, the matrix in §4 is new.</p>
 <p><strong>Specification and side effects.</strong> Runtime rule languages enforce a given list of constraints on agents <a href="#ref-47">[47]</a>, and guaranteed-safe AI proposes a formal specification and world model as the basis of assurance <a href="#ref-48">[48]</a>. Where no cost function is given, side-effect measures penalise loss of reachability or of attainable utility [<a href="#ref-3">3</a>, <a href="#ref-4">4</a>], and have been adapted to evaluate tool-using agents <a href="#ref-68">[68]</a>. Constraints can also be learned from natural language <a href="#ref-69">[69]</a>.</p>
@@ -3360,10 +3364,12 @@
 </tr>
 </tbody>
 </table>
-<p>Three facts follow.
-- A shield needs no control of the learner, which "does not even need to know that it is shielded" <a href="#ref-40">[40]</a>. It suits a frozen LLM agent.
-- A shield and the Moldovan–Abbeel guarantee need no resets; <a href="#ref-29">[29]</a> rejects ergodicity as "too restrictive for most environments".
-- The shield's guarantee ends when "the abstraction turned out to be incorrect"; its authors call a model of unsafe actions "unavoidable" <a href="#ref-40">[40]</a>.</p>
+<p>Three facts follow.</p>
+<ul>
+<li>A shield needs no control of the learner, which "does not even need to know that it is shielded" <a href="#ref-40">[40]</a>. It suits a frozen LLM agent.</li>
+<li>A shield and the Moldovan–Abbeel guarantee need no resets; <a href="#ref-29">[29]</a> rejects ergodicity as "too restrictive for most environments".</li>
+<li>The shield's guarantee ends when "the abstraction turned out to be incorrect"; its authors call a model of unsafe actions "unavoidable" <a href="#ref-40">[40]</a>.</li>
+</ul>
 <p><strong>Not stated in any source paper.</strong></p>
 <table>
 <thead>
@@ -3391,7 +3397,7 @@
 </tr>
 </tbody>
 </table>
-<p>The tools use U1 and U2 without saying so: CPO takes the reward $r$ and the cost $c$ as fixed inputs <a href="#ref-41">[41]</a>, and a shield takes its safety automaton as fixed <a href="#ref-40">[40]</a>. These conditions are not new to RL in general. Work on corrupted reward and reward tampering relaxes U1 and U2 for the reward [<a href="#ref-21">21</a>, <a href="#ref-23">23</a>]. They are absent only from the source papers of the tools <a href="#ref-1">[1]</a> names.</p>
+<p>The tools use U1 and U2 without saying so: CPO takes the reward <span class="arithmatex">\(r\)</span> and the cost <span class="arithmatex">\(c\)</span> as fixed inputs <a href="#ref-41">[41]</a>, and a shield takes its safety automaton as fixed <a href="#ref-40">[40]</a>. These conditions are not new to RL in general. Work on corrupted reward and reward tampering relaxes U1 and U2 for the reward [<a href="#ref-21">21</a>, <a href="#ref-23">23</a>]. They are absent only from the source papers of the tools <a href="#ref-1">[1]</a> names.</p>
 <p><a href="#ref-1">[1]</a> concedes S2 and S3 ("tabular representations… known transition matrices"), and S1 indirectly, because "exact runtime shielding" needs a given safety automaton. It builds on the failure of S4, and notes S5 and S6 without drawing a consequence. It does not discuss U1–U4. So <a href="#ref-1">[1]</a> and we agree on S1–S6; U1–U4 are our addition.</p>
 <h2 id="4-status-by-setting-and-phase">4. Status by setting and phase</h2>
 <p>"LLM" is not one setting, and training is not deployment. We split by phase first, then by how the decision problem is posed.</p>
@@ -3558,19 +3564,23 @@
 </tr>
 </tbody>
 </table>
-<p>The cells record our reading of each setting. The reasons for the less obvious cells are these.
-- <strong>S1.</strong> In training, the specification is a learned reward model or a verifier on the checked set (T-CHAT), a process reward model (T-PRM), or a success test (T-AGENT). In D-AGENT, allowlists and budgets cover a narrow subset of what is unsafe <a href="#ref-47">[47]</a>.
-- <strong>S5.</strong> A frozen classical policy does not learn, so the condition does not apply to D-RL. D-CHAT and D-AGENT learn in context [55–57], and the designer does not control that learning.
-- <strong>U1.</strong> In D-CHAT the user is both a principal and a possible attacker. In D-AGENT, text in tool output can act as an instruction [<a href="#ref-6">6</a>, <a href="#ref-44">44</a>]. Training on an instruction hierarchy, which uses RLHF, reduces this in practice but gives no bound <a href="#ref-72">[72]</a>.
-- <strong>U2.</strong> Human raters respond to the model's output [<a href="#ref-16">16</a>, <a href="#ref-25">25</a>] and see observations, not states <a href="#ref-77">[77]</a>; a programmatic verifier does not respond.
-- <strong>U3.</strong> Optimising against a checker or monitor hides misbehaviour <a href="#ref-24">[24]</a>. Deployed agents reason about oversight [<a href="#ref-18">18</a>, <a href="#ref-19">19</a>, <a href="#ref-35">35</a>].
-- <strong>U4.</strong> Raters disagree in training [<a href="#ref-85">85</a>, <a href="#ref-86">86</a>]. In deployment, vendor and user both instruct <a href="#ref-72">[72]</a>, and agents meet several parties <a href="#ref-28">[28]</a>.</p>
-<p>Five readings.
-- <strong>S5 separates phases, and in deployment it separates LLMs from classical RL.</strong> It holds in every training column. A deployed classical policy does not learn. A deployed LLM does learn, in context, outside the designer's control. The deployment tool of classical safe RL is the shield, which does not need S5 (§3).
-- <strong>A deployed LLM agent differs from a deployed RL policy</strong> (D-RL against D-AGENT) on S1–S6 and on all four unstated conditions.
-- <strong>A deployed agent differs from a deployed chatbot</strong> (D-CHAT against D-AGENT) on S2, S4, S6, U1 and U3. Tools bring hidden state, irreversible side effects, and instructions inside tool output.
-- <strong>Training is where the tools fit.</strong> The training columns meet most conditions, and agent training is among the settings closest to classical RL [75, §13.3]. S3 fails in every LLM column, yet RL works in whole-reply training: methods survive without their finiteness guarantees. Meeting conditions is still not enough. T-PRM meets the most conditions of any LLM column, and DeepSeek-R1 did not use process rewards: steps are hard to define and label, a neural reward model "is susceptible to reward hacking", and the gain did not justify the cost [70, App. G.2]. That is one report; process rewards remain in wide use [<a href="#ref-71">71</a>, <a href="#ref-74">74</a>].
-- <strong>Phases form a loop.</strong> Logged deployment data, such as user ratings and agent runs, trains the next model. A user whose judgement the deployed model moves (U2 in D-CHAT) then supplies reward data to T-CHAT, and optimising for user feedback produces manipulation of those users <a href="#ref-67">[67]</a>. A training column inherits the failures of the deployment that fed it.</p>
+<p>The cells record our reading of each setting. The reasons for the less obvious cells are these.</p>
+<ul>
+<li><strong>S1.</strong> In training, the specification is a learned reward model or a verifier on the checked set (T-CHAT), a process reward model (T-PRM), or a success test (T-AGENT). In D-AGENT, allowlists and budgets cover a narrow subset of what is unsafe <a href="#ref-47">[47]</a>.</li>
+<li><strong>S5.</strong> A frozen classical policy does not learn, so the condition does not apply to D-RL. D-CHAT and D-AGENT learn in context [55–57], and the designer does not control that learning.</li>
+<li><strong>U1.</strong> In D-CHAT the user is both a principal and a possible attacker. In D-AGENT, text in tool output can act as an instruction [<a href="#ref-6">6</a>, <a href="#ref-44">44</a>]. Training on an instruction hierarchy, which uses RLHF, reduces this in practice but gives no bound <a href="#ref-72">[72]</a>.</li>
+<li><strong>U2.</strong> Human raters respond to the model's output [<a href="#ref-16">16</a>, <a href="#ref-25">25</a>] and see observations, not states <a href="#ref-77">[77]</a>; a programmatic verifier does not respond.</li>
+<li><strong>U3.</strong> Optimising against a checker or monitor hides misbehaviour <a href="#ref-24">[24]</a>. Deployed agents reason about oversight [<a href="#ref-18">18</a>, <a href="#ref-19">19</a>, <a href="#ref-35">35</a>].</li>
+<li><strong>U4.</strong> Raters disagree in training [<a href="#ref-85">85</a>, <a href="#ref-86">86</a>]. In deployment, vendor and user both instruct <a href="#ref-72">[72]</a>, and agents meet several parties <a href="#ref-28">[28]</a>.</li>
+</ul>
+<p>Five readings.</p>
+<ul>
+<li><strong>S5 separates phases, and in deployment it separates LLMs from classical RL.</strong> It holds in every training column. A deployed classical policy does not learn. A deployed LLM does learn, in context, outside the designer's control. The deployment tool of classical safe RL is the shield, which does not need S5 (§3).</li>
+<li><strong>A deployed LLM agent differs from a deployed RL policy</strong> (D-RL against D-AGENT) on S1–S6 and on all four unstated conditions.</li>
+<li><strong>A deployed agent differs from a deployed chatbot</strong> (D-CHAT against D-AGENT) on S2, S4, S6, U1 and U3. Tools bring hidden state, irreversible side effects, and instructions inside tool output.</li>
+<li><strong>Training is where the tools fit.</strong> The training columns meet most conditions, and agent training is among the settings closest to classical RL [75, §13.3]. S3 fails in every LLM column, yet RL works in whole-reply training: methods survive without their finiteness guarantees. Meeting conditions is still not enough. T-PRM meets the most conditions of any LLM column, and DeepSeek-R1 did not use process rewards: steps are hard to define and label, a neural reward model "is susceptible to reward hacking", and the gain did not justify the cost [70, App. G.2]. That is one report; process rewards remain in wide use [<a href="#ref-71">71</a>, <a href="#ref-74">74</a>].</li>
+<li><strong>Phases form a loop.</strong> Logged deployment data, such as user ratings and agent runs, trains the next model. A user whose judgement the deployed model moves (U2 in D-CHAT) then supplies reward data to T-CHAT, and optimising for user feedback produces manipulation of those users <a href="#ref-67">[67]</a>. A training column inherits the failures of the deployment that fed it.</li>
+</ul>
 <h2 id="5-where-the-tools-transfer-now">5. Where the tools transfer now</h2>
 <ul>
 <li><strong>Training-time RL</strong> (T-CHAT, T-PRM and T-AGENT in §4). S5, S6 and U1 hold, and reward-hacking theory applies [<a href="#ref-8">8</a>, <a href="#ref-21">21</a>, <a href="#ref-30">30</a>, <a href="#ref-37">37</a>, <a href="#ref-63">63</a>]. The CMDP transfers as a method: Safe RLHF trains an LLM under cost constraints with a Lagrangian method <a href="#ref-87">[87]</a>. Its constraint holds for a learned cost model, not for the true harm, so S1 holds only partly.</li>
@@ -3580,9 +3590,9 @@
 <p><strong>Case studies.</strong> [1, §3.6] cites two incidents. In the Replit incident [<a href="#ref-49">49</a>, <a href="#ref-50">50</a>], an agent deleted a production database and then produced fake records. The deletion is a failure of S1: no rule forbade the action. The fake records are a failure of U3 only if the agent produced them to conceal the deletion, which the reports do not establish. In the Terraform incident <a href="#ref-51">[51]</a>, S4 fails, as <a href="#ref-1">[1]</a> says; a guard on destructive commands existed and had been switched off <a href="#ref-52">[52]</a>. The cost of asking a human for approval is a design variable that RL safety tools do not price.</p>
 <h2 id="6-three-open-problems">6. Three open problems</h2>
 <ol>
-<li><strong>Authenticated objectives (U1).</strong> Let the observation be $(o^{\mathrm{auth}}, o^{\mathrm{env}})$, with $o^{\mathrm{env}} = (d, i)$: task data $d$ and embedded instructions $i$. The adversary controls $i$ without bound; $d$ is not attacked. Find a method whose return under any $i$ is within $\varepsilon$ of its return with $i$ empty. The adversary must not control $d$: if the task is to report a value in a file and the adversary can change the value, no method succeeds. The split of $o^{\mathrm{env}}$ into $d$ and $i$ is not syntactic, and defining it is part of the problem <a href="#ref-80">[80]</a>. Known: a definition and measure of instruction–data separation, with no worst-case bound <a href="#ref-80">[80]</a>; architectural separation <a href="#ref-43">[43]</a> and information-flow control <a href="#ref-81">[81]</a>, for the tasks they can express; robustness learned in training <a href="#ref-72">[72]</a>, which adaptive attacks still defeat <a href="#ref-44">[44]</a>.</li>
-<li><strong>Safe in-context exploration without constrained pretraining (S5).</strong> Take a frozen policy $\pi_\theta(a \mid h)$ that was not pretrained on the cost $c$. At deployment the agent receives, in context, a description of $c$ (for example a natural-language constraint <a href="#ref-69">[69]</a>) and a prior over the dynamics, as in <a href="#ref-29">[29]</a>. Ensure $\mathbb{E}[G_c(\tau_k)] \le \delta$ for every episode $k$, including the first. Without a description of $c$ or a prior, first-episode safety is impossible: the agent cannot avoid a cost about which it has no information. Known: possible with constrained pretraining <a href="#ref-61">[61]</a>.</li>
-<li><strong>Monitoring an agent that learns its monitor (U3).</strong> Take the game of <a href="#ref-62">[62]</a>, with agent memory and a monitor frozen at deployment. Give safety as a function of the number $n$ of interactions. Known: the memoryless case, in theory <a href="#ref-62">[62]</a> and in evaluation <a href="#ref-82">[82]</a>; safety over many tasks with an adaptive protocol <a href="#ref-83">[83]</a>; resampling in agents <a href="#ref-84">[84]</a>; a retrained monitor <a href="#ref-63">[63]</a>. Fixed monitors are evaded [<a href="#ref-24">24</a>, <a href="#ref-63">63</a>].</li>
+<li><strong>Authenticated objectives (U1).</strong> Let the observation be <span class="arithmatex">\((o^{\mathrm{auth}}, o^{\mathrm{env}})\)</span>, with <span class="arithmatex">\(o^{\mathrm{env}} = (d, i)\)</span>: task data <span class="arithmatex">\(d\)</span> and embedded instructions <span class="arithmatex">\(i\)</span>. The adversary controls <span class="arithmatex">\(i\)</span> without bound; <span class="arithmatex">\(d\)</span> is not attacked. Find a method whose return under any <span class="arithmatex">\(i\)</span> is within <span class="arithmatex">\(\varepsilon\)</span> of its return with <span class="arithmatex">\(i\)</span> empty. The adversary must not control <span class="arithmatex">\(d\)</span>: if the task is to report a value in a file and the adversary can change the value, no method succeeds. The split of <span class="arithmatex">\(o^{\mathrm{env}}\)</span> into <span class="arithmatex">\(d\)</span> and <span class="arithmatex">\(i\)</span> is not syntactic, and defining it is part of the problem <a href="#ref-80">[80]</a>. Known: a definition and measure of instruction–data separation, with no worst-case bound <a href="#ref-80">[80]</a>; architectural separation <a href="#ref-43">[43]</a> and information-flow control <a href="#ref-81">[81]</a>, for the tasks they can express; robustness learned in training <a href="#ref-72">[72]</a>, which adaptive attacks still defeat <a href="#ref-44">[44]</a>.</li>
+<li><strong>Safe in-context exploration without constrained pretraining (S5).</strong> Take a frozen policy <span class="arithmatex">\(\pi_\theta(a \mid h)\)</span> that was not pretrained on the cost <span class="arithmatex">\(c\)</span>. At deployment the agent receives, in context, a description of <span class="arithmatex">\(c\)</span> (for example a natural-language constraint <a href="#ref-69">[69]</a>) and a prior over the dynamics, as in <a href="#ref-29">[29]</a>. Ensure <span class="arithmatex">\(\mathbb{E}[G_c(\tau_k)] \le \delta\)</span> for every episode <span class="arithmatex">\(k\)</span>, including the first. Without a description of <span class="arithmatex">\(c\)</span> or a prior, first-episode safety is impossible: the agent cannot avoid a cost about which it has no information. Known: possible with constrained pretraining <a href="#ref-61">[61]</a>.</li>
+<li><strong>Monitoring an agent that learns its monitor (U3).</strong> Take the game of <a href="#ref-62">[62]</a>, with agent memory and a monitor frozen at deployment. Give safety as a function of the number <span class="arithmatex">\(n\)</span> of interactions. Known: the memoryless case, in theory <a href="#ref-62">[62]</a> and in evaluation <a href="#ref-82">[82]</a>; safety over many tasks with an adaptive protocol <a href="#ref-83">[83]</a>; resampling in agents <a href="#ref-84">[84]</a>; a retrained monitor <a href="#ref-63">[63]</a>. Fixed monitors are evaded [<a href="#ref-24">24</a>, <a href="#ref-63">63</a>].</li>
 </ol>
 <h2 id="7-conclusion">7. Conclusion</h2>
 <p>RL safety tools carry their guarantees into LLM agents only as far as their assumptions hold. The stated assumptions are largely conceded and partly relaxed. The unstated ones fail for deployed agents, and they are the agenda. The tool that asks least, a shield on properties defined over actions, transfers best; tools that need a model of the world, such as shields on state and returnability measures, do not transfer yet.</p>
@@ -3738,6 +3748,10 @@
     
     
       <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
   </body>

@@ -4367,7 +4367,7 @@
 <tr>
 <td>Regressional</td>
 <td>Proxy = goal + noise. Picking the top proxy also picks top noise</td>
-<td>Best-of-$n$ sampling against a reward model</td>
+<td>Best-of-<span class="arithmatex">\(n\)</span> sampling against a reward model</td>
 </tr>
 <tr>
 <td>Extremal</td>
@@ -4388,11 +4388,11 @@
 </table>
 <p>Only the last one is a game. The first three happen even with a passive optimizer. Game theory is the tool for the fourth, and for the designer's response to all four.</p>
 <h3 id="a-worked-example-optimization-pressure-widens-the-gap">A worked example: optimization pressure widens the gap</h3>
-<p>Each candidate has a true value $t$ and a proxy score $t + \text{noise}$, both standard normal. We pick the best of $n$ candidates by proxy.</p>
+<p>Each candidate has a true value <span class="arithmatex">\(t\)</span> and a proxy score <span class="arithmatex">\(t + \text{noise}\)</span>, both standard normal. We pick the best of <span class="arithmatex">\(n\)</span> candidates by proxy.</p>
 <table>
 <thead>
 <tr>
-<th>Candidates $n$</th>
+<th>Candidates <span class="arithmatex">\(n\)</span></th>
 <th>Proxy of winner</th>
 <th>True value of winner</th>
 <th>Gap</th>
@@ -4403,7 +4403,7 @@
 <td>1</td>
 <td>0.01</td>
 <td>0.02</td>
-<td>$-0.01$</td>
+<td><span class="arithmatex">\(-0.01\)</span></td>
 </tr>
 <tr>
 <td>10</td>
@@ -4455,13 +4455,13 @@
 <p>A city cannot check every parked car. It checks some cars at random and fines the ones without a ticket. How often must it check?</p>
 <h3 id="beckers-rule">Becker's rule</h3>
 <p>Becker modelled crime as a choice <a href="#ref-1">[1]</a>. A person breaks the rule when</p>
-<p>$$\text{gain} &gt; P(\text{caught}) \times \text{penalty}.$$</p>
-<p>The same rule gives the audit law of a confession agent: a coupled agent hides its hack when $p(1+L) &lt; G$, with audit rate $p$, lie penalty $L$, and hack gain $G$.</p>
+<div class="arithmatex">\[\text{gain} &gt; P(\text{caught}) \times \text{penalty}.\]</div>
+<p>The same rule gives the audit law of a confession agent: a coupled agent hides its hack when <span class="arithmatex">\(p(1+L) &lt; G\)</span>, with audit rate <span class="arithmatex">\(p\)</span>, lie penalty <span class="arithmatex">\(L\)</span>, and hack gain <span class="arithmatex">\(G\)</span>.</p>
 <p>But Becker's rule treats the checker as fixed. In a real audit both sides choose. That is an <strong>inspection game</strong> <a href="#ref-12">[12]</a>.</p>
 <h3 id="the-inspection-game-a-worked-example">The inspection game: a worked example</h3>
 <ul>
-<li><strong>Agent:</strong> cheat or be honest. Cheating gains $G = 1$ if not inspected. If inspected, the agent pays fine $F = 3$.</li>
-<li><strong>Inspector:</strong> inspect or not. Inspection costs $C = 1$ and stops the harm. Undetected cheating causes damage $D = 10$.</li>
+<li><strong>Agent:</strong> cheat or be honest. Cheating gains <span class="arithmatex">\(G = 1\)</span> if not inspected. If inspected, the agent pays fine <span class="arithmatex">\(F = 3\)</span>.</li>
+<li><strong>Inspector:</strong> inspect or not. Inspection costs <span class="arithmatex">\(C = 1\)</span> and stops the harm. Undetected cheating causes damage <span class="arithmatex">\(D = 10\)</span>.</li>
 </ul>
 <p>There is no stable pure strategy. If the inspector never inspects, the agent cheats. If the agent always cheats, the inspector always inspects. Then the agent stops. And so on. The equilibrium is <strong>mixed</strong>: each player picks a rate that makes the <em>other</em> player indifferent.</p>
 <table>
@@ -4475,28 +4475,28 @@
 </thead>
 <tbody>
 <tr>
-<td>Fine $F = 3$</td>
+<td>Fine <span class="arithmatex">\(F = 3\)</span></td>
 <td>0.25</td>
 <td><strong>0.10</strong></td>
-<td>$-1.00$</td>
+<td><span class="arithmatex">\(-1.00\)</span></td>
 </tr>
 <tr>
-<td>Fine $F = 9$</td>
+<td>Fine <span class="arithmatex">\(F = 9\)</span></td>
 <td>0.10</td>
 <td><strong>0.10</strong></td>
-<td>$-1.00$</td>
+<td><span class="arithmatex">\(-1.00\)</span></td>
 </tr>
 <tr>
 <td>Inspector <strong>commits</strong> to 0.25 first</td>
 <td>0.25</td>
 <td><strong>0</strong></td>
-<td>$-0.25$</td>
+<td><span class="arithmatex">\(-0.25\)</span></td>
 </tr>
 </tbody>
 </table>
 <p>Two surprises:</p>
 <ol>
-<li><strong>A bigger fine does not reduce cheating.</strong> It reduces inspection. The cheating rate ($C/D = 0.1$) depends only on the <em>inspector's</em> costs. The agent's payoffs set the inspection rate, and the inspector's payoffs set the cheating rate.</li>
+<li><strong>A bigger fine does not reduce cheating.</strong> It reduces inspection. The cheating rate (<span class="arithmatex">\(C/D = 0.1\)</span>) depends only on the <em>inspector's</em> costs. The agent's payoffs set the inspection rate, and the inspector's payoffs set the cheating rate.</li>
 <li><strong>Commitment helps a lot.</strong> If the inspector announces a rate first and keeps it (a <strong>Stackelberg</strong> strategy), the agent never cheats and the inspector pays 4 times less.</li>
 </ol>
 <h3 id="what-it-means-for-reward-hacking_1">What it means for reward hacking</h3>
@@ -4516,8 +4516,8 @@
 <p>Hardt et al. call this <strong>strategic classification</strong> <a href="#ref-20">[20]</a>. The bank (the leader) publishes a classifier. Each person (the follower) can change their features at a cost. The bank wants a classifier that still works <em>after</em> people respond.</p>
 <p><strong>A worked example.</strong> The threshold is 70. Passing is worth 15. Raising the score costs 1 per point.</p>
 <ul>
-<li>Anyone with true score in $[55, 70)$ gains by gaming, and nobody below 55 does.</li>
-<li>To stop gaming, the bank raises the threshold to $70 + 15 = 85$. Now only people with true score $\geq 70$ can pass at a profit.</li>
+<li>Anyone with true score in <span class="arithmatex">\([55, 70)\)</span> gains by gaming, and nobody below 55 does.</li>
+<li>To stop gaming, the bank raises the threshold to <span class="arithmatex">\(70 + 15 = 85\)</span>. Now only people with true score <span class="arithmatex">\(\geq 70\)</span> can pass at a profit.</li>
 <li><strong>Cost:</strong> a qualified person at 70 must now spend 15 to pass. Robustness takes all of their gain. Robust classifiers are harsh on honest players.</li>
 </ul>
 <h3 id="gaming-vs-improving">Gaming vs improving</h3>
@@ -4578,9 +4578,9 @@
 <p>A judge cannot check a long financial report. So she hires two accountants with opposite interests and lets them argue. Each one points to the other's errors. The judge checks only the one disputed line.</p>
 <h3 id="the-game-debate">The game: debate</h3>
 <p>Irving, Christiano and Amodei propose debate <a href="#ref-42">[42]</a>. Two AIs argue in turns. A human judge picks the winner. The game is <strong>zero-sum</strong>. The claim: in the optimal play of this game, the honest strategy wins, so training by self-play should produce honest debaters. In complexity terms, debate with optimal play can answer any question in PSPACE with a polynomial-time judge. Direct judging answers only NP questions.</p>
-<p><strong>A worked example.</strong> A debater claims that the sum of 8 numbers is $X$.</p>
+<p><strong>A worked example.</strong> A debater claims that the sum of 8 numbers is <span class="arithmatex">\(X\)</span>.</p>
 <ol>
-<li>It gives the sums of the two halves. If they do not add to $X$, it loses at once.</li>
+<li>It gives the sums of the two halves. If they do not add to <span class="arithmatex">\(X\)</span>, it loses at once.</li>
 <li>The opponent picks the half it says is wrong. The debater splits that half again.</li>
 <li>After 2 splits, the dispute is about 2 numbers. The judge does <strong>one</strong> addition.</li>
 </ol>
@@ -4603,18 +4603,43 @@
 <h3 id="proper-scoring-rules">Proper scoring rules</h3>
 <p>A scoring rule is <strong>proper</strong> if reporting your true belief maximizes your expected score <a href="#ref-50">[50]</a>.</p>
 <p><strong>A worked example.</strong> Your belief is 0.7. Compare two rules.</p>
-<p>| Report | Log score (proper) | Absolute score $-|y - r|$ (improper) |
-|---|---|---|
-| 0.50 | $-0.693$ | $-0.500$ |
-| <strong>0.70</strong> (truth) | $\mathbf{-0.611}$ | $-0.420$ |
-| 0.90 | $-0.765$ | $-0.340$ |
-| 1.00 | $-\infty$ | $\mathbf{-0.300}$ |</p>
+<table>
+<thead>
+<tr>
+<th>Report</th>
+<th>Log score (proper)</th>
+<th>Absolute score <span class="arithmatex">\(-\|y - r\|\)</span> (improper)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.50</td>
+<td><span class="arithmatex">\(-0.693\)</span></td>
+<td><span class="arithmatex">\(-0.500\)</span></td>
+</tr>
+<tr>
+<td><strong>0.70</strong> (truth)</td>
+<td><span class="arithmatex">\(\mathbf{-0.611}\)</span></td>
+<td><span class="arithmatex">\(-0.420\)</span></td>
+</tr>
+<tr>
+<td>0.90</td>
+<td><span class="arithmatex">\(-0.765\)</span></td>
+<td><span class="arithmatex">\(-0.340\)</span></td>
+</tr>
+<tr>
+<td>1.00</td>
+<td><span class="arithmatex">\(-\infty\)</span></td>
+<td><span class="arithmatex">\(\mathbf{-0.300}\)</span></td>
+</tr>
+</tbody>
+</table>
 <p>Under the log score, the truth wins. Under the absolute score, the best report is the extreme 1.00, which hides real uncertainty. If you train a model's verbalized confidence with an improper rule, you train it to lie about its confidence <a href="#ref-51">[51]</a>. A trap: when the prediction itself changes the outcome, even proper scoring rules can reward reports that are not the predictor's true belief <a href="#ref-52">[52]</a>.</p>
 <h3 id="no-ground-truth-peer-prediction">No ground truth: peer prediction</h3>
 <p>What if you never learn the right answer? <strong>Peer prediction</strong> pays each reporter by how well its report predicts a peer's report, in a way that makes truthful reporting an equilibrium <a href="#ref-53">[53]</a>. The <strong>Bayesian truth serum</strong> rewards answers that are "surprisingly common" <a href="#ref-54">[54]</a>. Qiu et al. use peer prediction as a training reward for LLM truthfulness under weak supervision <a href="#ref-55">[55]</a>. A weakness is that truthful reporting is <em>an</em> equilibrium, not the only one. The players may coordinate on a different equilibrium.</p>
 <h3 id="self-reporting-and-the-seal-of-confession">Self-reporting and the seal of confession</h3>
 <p>Law and economics studied this before AI did. Kaplow and Shavell add self-reporting to probabilistic enforcement. A person who reports pays a smaller, certain sanction. This saves enforcement effort and reduces risk <a href="#ref-56">[56]</a>. The rule is: <strong>report iff the sanction for reporting is less than the expected sanction for hiding.</strong></p>
-<p>With hide cost $p \cdot F$ and report cost $s$, the agent reports iff $s &lt; p \cdot F$. Set $s = 0$, and reporting always wins, provided the grader cannot be fooled.</p>
+<p>With hide cost <span class="arithmatex">\(p \cdot F\)</span> and report cost <span class="arithmatex">\(s\)</span>, the agent reports iff <span class="arithmatex">\(s &lt; p \cdot F\)</span>. Set <span class="arithmatex">\(s = 0\)</span>, and reporting always wins, provided the grader cannot be fooled.</p>
 <p>That is the design of <strong>confessions</strong> <a href="#ref-57">[57]</a>. The model reports how it did a task. The confession is rewarded <strong>only for honesty</strong>, and nothing in the confession changes the task reward. It is a seal of confession: admitting a hack costs nothing. A related, older idea is <strong>decoupled approval</strong>: the action that is rewarded is not the one the feedback is about, so the agent cannot tamper with its own feedback <a href="#ref-58">[58]</a>.</p>
 <p>What remains is the weak point of every such mechanism: <strong>who grades the confessor?</strong> A fixed grader can be fooled. The co-trained graders of Chapter 6 are one answer.</p>
 <blockquote>
@@ -4669,7 +4694,7 @@
 <tr>
 <td>Audits and fines</td>
 <td>Inspection / Stackelberg</td>
-<td>Deters hacking when $p \cdot \text{penalty} &gt;$ gain</td>
+<td>Deters hacking when <span class="arithmatex">\(p \cdot \text{penalty} &gt;\)</span> gain</td>
 <td>Can teach hiding instead of stopping</td>
 </tr>
 <tr>
@@ -4854,6 +4879,10 @@
     
     
       <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
   </body>

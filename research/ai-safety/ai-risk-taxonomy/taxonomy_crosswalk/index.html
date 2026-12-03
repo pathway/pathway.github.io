@@ -3563,11 +3563,13 @@
 
 <h1 id="taxonomy-crosswalk-17-ai-safety-taxonomies-and-51-surveyagenda-papers">Taxonomy crosswalk: 17 AI-safety taxonomies and 51 survey/agenda papers</h1>
 <p>Phase 2 analysis. Inputs: <code>taxonomies/*.md</code> (17 node trees), <code>papers/*.md</code> (section 5), the author's private reading-list indexes (not included), <code>0110_research_papers__survey_taxonomy/00_INDEX.md</code>, the author's private legend file (not included).</p>
-<p>Key
-- <code>*</code> = node marked [from-note] in the taxonomy file (not fetched from source).
-- Master codes like <code>3.1</code> = my synthesis (section 2). Not from any source.
-- Only node names present in the taxonomy files are used. Master area and sub-area names are mine.
-- Bracket tags such as <a href="https://arxiv.org/abs/2306.12001">hc23</a> link to the bibliography.</p>
+<p>Key</p>
+<ul>
+<li><code>*</code> = node marked [from-note] in the taxonomy file (not fetched from source).</li>
+<li>Master codes like <code>3.1</code> = my synthesis (section 2). Not from any source.</li>
+<li>Only node names present in the taxonomy files are used. Master area and sub-area names are mine.</li>
+<li>Bracket tags such as <a href="https://arxiv.org/abs/2306.12001">hc23</a> link to the bibliography.</li>
+</ul>
 <hr />
 <h2 id="1-table-of-taxonomies">1. Table of taxonomies</h2>
 <table>
@@ -4221,30 +4223,91 @@ Widest taxonomies: Shallow 2025 (12 of 12 areas), Singapore 2025 (10), Ji 2023 (
 </table>
 <hr />
 <h2 id="5-cuts-differ-same-idea-different-slice">5. Cuts differ: same idea, different slice</h2>
-<p>Cut types and examples
-| Cut | Question it answers | Example taxonomies |
-|---|---|---|
-| Risk source | Who or what causes harm? | Hendrycks 2023 (misuse, race, organisation, rogue AI); GDM 2025 (misuse, misalignment, mistakes, structural); IASR 2026 (malicious use, malfunction, systemic); MIT causal |
-| Harm type | Who is hurt, how? | Weidinger 2021; MIT domain |
-| Mechanism | Why does it arise? | Goodhart 2018; Carlsmith 2023; Omohundro 2008 |
-| Problem list | What is unsolved? | Amodei 2016; Anwar 2024; Hendrycks 2021 |
-| Approach | What does the researcher do? | Shallow 2025; Anthropic 2025; AISI 2025 (by discipline) |
-| Lifecycle | When in the system's life? | Ji 2023 (forward/backward); Singapore 2025 (assess, develop, control) |</p>
-<p>Worked examples (same idea, where each source puts it)
-| Idea | Where placed, by source |
-|---|---|
-| Reward hacking (3.1) | Risk source: Hendrycks 2023 "Proxy Gaming" under Rogue AIs. Mechanism: Goodhart 2018 (4 variants). Problem list: Amodei 2016 "Avoiding Reward Hacking" under "wrong objective function"; Hendrycks 2021 "Objective Proxies Can Be Brittle". Approach: Shallow 2025 "Goal robustness: RL safety, Mild optimisation"; Singapore "Avoiding reward hacking and unintended consequences" under Specification. Lifecycle: Ji 2023 as a cause of misalignment (1.1.2) |
-| Deception / scheming (5.1) | Risk source: Hendrycks 2023 "Deception". Mechanism: Carlsmith "Schemers". Approach: Shallow 2025 split into "AI scheming evals", "Lie and deception detectors", "Chain of thought monitoring" in three different areas; Anthropic "Evaluating alignment". Harm: MIT 7.1. Malfunction: IASR "Loss of control" |
-| Scalable oversight (9.2) | Problem: Amodei "Objective too expensive to evaluate". Method in a lifecycle phase: Ji 2.4 (forward alignment). Own approach: Anthropic, Shallow "Make AI solve it". Part of control: Singapore 3.1.3. Model-level defence: GDM "Amplified oversight" |
-| Interpretability (8) | A tool inside monitoring: Hendrycks 2021 (Hidden Model Functionality), DeepMind 2018 (Assurance). A pillar of assurance: Ji 4.2. An area: Shallow "White-box safety". A discipline: AISI. A method of verification: Singapore 2.3.3. An enabler: GDM "Enabling stronger defenses". A gap: Anwar "Tools ... Absent or Lack Faithfulness" |
-| Distribution shift (4.1) | Problem: Amodei, DeepMind 2018 Robustness. Pillar: Ji "Learning under Distribution Shift". Mechanism-like: Carlsmith "Misgeneralized non-training-gamers". Absent in Shallow as a name; spread into Goal robustness |
-| Power concentration (2.7) | Misuse: Hendrycks 2023 "Concentration of Power" under Malicious Use. Harm: MIT 6.1. Race: Hendrycks "AI Race". Each puts it under a different cause |</p>
-<p>How cuts interact
-- Risk and harm cuts name the problem but not the fix. Approach cuts name the fix but hide the problem. Master areas 1-6 vs 7-12 keep both.
-- One approach node serves many problems. Shallow "Evals" holds scheming (5.1), sandbagging (5.1), WMD (1.1), deception (5.1) as sub-nodes. The risk is the leaf label, the approach is the parent.
-- A mechanism node is narrower than a problem node. Carlsmith splits one GDM node ("Misalignment") into 5 classes and 3 prerequisites.
-- The same word names different levels. "Robustness" is a problem group in Amodei/DeepMind/Hendrycks, one RICE goal in Ji, and a design step (2.2.2) in Singapore.
-- Lifecycle cuts reorder approach nodes by time, not topic. Ji puts "Safety Evaluations" in backward alignment; Singapore puts "Audit techniques and benchmarks" in risk assessment; Shallow puts both under Evals.</p>
+<p>Cut types and examples</p>
+<table>
+<thead>
+<tr>
+<th>Cut</th>
+<th>Question it answers</th>
+<th>Example taxonomies</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Risk source</td>
+<td>Who or what causes harm?</td>
+<td>Hendrycks 2023 (misuse, race, organisation, rogue AI); GDM 2025 (misuse, misalignment, mistakes, structural); IASR 2026 (malicious use, malfunction, systemic); MIT causal</td>
+</tr>
+<tr>
+<td>Harm type</td>
+<td>Who is hurt, how?</td>
+<td>Weidinger 2021; MIT domain</td>
+</tr>
+<tr>
+<td>Mechanism</td>
+<td>Why does it arise?</td>
+<td>Goodhart 2018; Carlsmith 2023; Omohundro 2008</td>
+</tr>
+<tr>
+<td>Problem list</td>
+<td>What is unsolved?</td>
+<td>Amodei 2016; Anwar 2024; Hendrycks 2021</td>
+</tr>
+<tr>
+<td>Approach</td>
+<td>What does the researcher do?</td>
+<td>Shallow 2025; Anthropic 2025; AISI 2025 (by discipline)</td>
+</tr>
+<tr>
+<td>Lifecycle</td>
+<td>When in the system's life?</td>
+<td>Ji 2023 (forward/backward); Singapore 2025 (assess, develop, control)</td>
+</tr>
+</tbody>
+</table>
+<p>Worked examples (same idea, where each source puts it)</p>
+<table>
+<thead>
+<tr>
+<th>Idea</th>
+<th>Where placed, by source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reward hacking (3.1)</td>
+<td>Risk source: Hendrycks 2023 "Proxy Gaming" under Rogue AIs. Mechanism: Goodhart 2018 (4 variants). Problem list: Amodei 2016 "Avoiding Reward Hacking" under "wrong objective function"; Hendrycks 2021 "Objective Proxies Can Be Brittle". Approach: Shallow 2025 "Goal robustness: RL safety, Mild optimisation"; Singapore "Avoiding reward hacking and unintended consequences" under Specification. Lifecycle: Ji 2023 as a cause of misalignment (1.1.2)</td>
+</tr>
+<tr>
+<td>Deception / scheming (5.1)</td>
+<td>Risk source: Hendrycks 2023 "Deception". Mechanism: Carlsmith "Schemers". Approach: Shallow 2025 split into "AI scheming evals", "Lie and deception detectors", "Chain of thought monitoring" in three different areas; Anthropic "Evaluating alignment". Harm: MIT 7.1. Malfunction: IASR "Loss of control"</td>
+</tr>
+<tr>
+<td>Scalable oversight (9.2)</td>
+<td>Problem: Amodei "Objective too expensive to evaluate". Method in a lifecycle phase: Ji 2.4 (forward alignment). Own approach: Anthropic, Shallow "Make AI solve it". Part of control: Singapore 3.1.3. Model-level defence: GDM "Amplified oversight"</td>
+</tr>
+<tr>
+<td>Interpretability (8)</td>
+<td>A tool inside monitoring: Hendrycks 2021 (Hidden Model Functionality), DeepMind 2018 (Assurance). A pillar of assurance: Ji 4.2. An area: Shallow "White-box safety". A discipline: AISI. A method of verification: Singapore 2.3.3. An enabler: GDM "Enabling stronger defenses". A gap: Anwar "Tools ... Absent or Lack Faithfulness"</td>
+</tr>
+<tr>
+<td>Distribution shift (4.1)</td>
+<td>Problem: Amodei, DeepMind 2018 Robustness. Pillar: Ji "Learning under Distribution Shift". Mechanism-like: Carlsmith "Misgeneralized non-training-gamers". Absent in Shallow as a name; spread into Goal robustness</td>
+</tr>
+<tr>
+<td>Power concentration (2.7)</td>
+<td>Misuse: Hendrycks 2023 "Concentration of Power" under Malicious Use. Harm: MIT 6.1. Race: Hendrycks "AI Race". Each puts it under a different cause</td>
+</tr>
+</tbody>
+</table>
+<p>How cuts interact</p>
+<ul>
+<li>Risk and harm cuts name the problem but not the fix. Approach cuts name the fix but hide the problem. Master areas 1-6 vs 7-12 keep both.</li>
+<li>One approach node serves many problems. Shallow "Evals" holds scheming (5.1), sandbagging (5.1), WMD (1.1), deception (5.1) as sub-nodes. The risk is the leaf label, the approach is the parent.</li>
+<li>A mechanism node is narrower than a problem node. Carlsmith splits one GDM node ("Misalignment") into 5 classes and 3 prerequisites.</li>
+<li>The same word names different levels. "Robustness" is a problem group in Amodei/DeepMind/Hendrycks, one RICE goal in Ji, and a design step (2.2.2) in Singapore.</li>
+<li>Lifecycle cuts reorder approach nodes by time, not topic. Ji puts "Safety Evaluations" in backward alignment; Singapore puts "Audit techniques and benchmarks" in risk assessment; Shallow puts both under Evals.</li>
+</ul>
 <hr />
 <h2 id="6-ambiguous-mappings-and-reasoning">6. Ambiguous mappings and reasoning</h2>
 <table>
@@ -4666,7 +4729,7 @@ Widest taxonomies: Shallow 2025 (12 of 12 areas), Singapore 2025 (10), Ji 2023 (
 <p><strong>UK AISI 2025.</strong> 11.4: Information Theory and Cryptography; Computational Complexity Theory; Probabilistic Methods; Cognitive Science. 6.3: Economic Theory and Game Theory (also 11.4). 11.3: Learning Theory. 3.1: Evaluation and Guarantees in RL. 8: Interpretability. 7.1: Benchmark Design and Evaluation. 9.1: Methods for Post-training and Elicitation. 10.2/7.4: Empirical Investigations Into AI Monitoring and Red Teaming.</p>
 <p><strong>IASR 2026.</strong> X: Chapter 1; Chapter 2; Chapter 3. 1: Malicious Use. 1.3: AI-generated content and criminal activity; Influence and manipulation. 1.2: Cyberattacks. 1.1: Biological and chemical risks. 4: Malfunctions. 4.5: Reliability challenges. 5.5: Loss of control. 2: Systemic Risks. 2.5: Labour market impacts. 2.4: Risks to human autonomy.</p>
 <hr />
-</details><details class="fold"><summary><h2 id="appendix-b-the-51-papers-taxonomy-offered-section-5-mapped-to-master">Appendix B. The 51 papers: taxonomy offered (section 5) mapped to master</h2><span class="fold-n">774 words</span></summary>
+</details><details class="fold"><summary><h2 id="appendix-b-the-51-papers-taxonomy-offered-section-5-mapped-to-master">Appendix B. The 51 papers: taxonomy offered (section 5) mapped to master</h2><span class="fold-n">770 words</span></summary>
 <p>"none" = paper offers no taxonomy. Papers that match a taxonomy file are listed once there.</p>
 <table>
 <thead>
@@ -4934,11 +4997,13 @@ Widest taxonomies: Shallow 2025 (12 of 12 areas), Singapore 2025 (10), Ji 2023 (
 </tr>
 </tbody>
 </table>
-<p>Paper-level notes
-- Twelve paper taxonomies are the same trees as the taxonomy files (Amodei, Manheim, Hendrycks 2021, Weidinger, Hendrycks 2023, Ji, Carlsmith, Anwar, Slattery, Shah, Leech 2025, Bengio 2026); the paper table confirms the node set.
-- Papers add nodes the files lack: Hubinger (mesa-optimiser classes), Everitt 2019 (tampering), Critch (Tier 1 and 2 risks), Bostrom (control methods). All map into 3-5 or 10-11.
-- Several papers have no taxonomy: Krakovna 2018, Gao 2022. Skalse 2022 is formal relations only.
-- Copyright infringements (Bengio 2025 report) has no good home; placed at 2.5.</p>
+<p>Paper-level notes</p>
+<ul>
+<li>Twelve paper taxonomies are the same trees as the taxonomy files (Amodei, Manheim, Hendrycks 2021, Weidinger, Hendrycks 2023, Ji, Carlsmith, Anwar, Slattery, Shah, Leech 2025, Bengio 2026); the paper table confirms the node set.</li>
+<li>Papers add nodes the files lack: Hubinger (mesa-optimiser classes), Everitt 2019 (tampering), Critch (Tier 1 and 2 risks), Bostrom (control methods). All map into 3-5 or 10-11.</li>
+<li>Several papers have no taxonomy: Krakovna 2018, Gao 2022. Skalse 2022 is formal relations only.</li>
+<li>Copyright infringements (Bengio 2025 report) has no good home; placed at 2.5.</li>
+</ul>
 <hr />
 </details><details class="fold"><summary><h2 id="bibliography">Bibliography</h2><span class="fold-n">235 words</span></summary>
 <ol>
@@ -5024,6 +5089,10 @@ Widest taxonomies: Shallow 2025 (12 of 12 areas), Singapore 2025 (10), Ji 2023 (
     
     
       <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
   </body>

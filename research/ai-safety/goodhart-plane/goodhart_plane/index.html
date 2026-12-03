@@ -3666,7 +3666,7 @@
 <p>4 November 2026, coverage revision</p>
 <h2 id="the-idea-in-one-paragraph">The idea in one paragraph</h2>
 <p>A reward is a proxy. Choose a reference behavior or policy distribution and put its expected scores at the
-origin. Plot $\Delta R = R - R_0$ against $\Delta U = U - U_0$, where $U$ is the intended value.
+origin. Plot <span class="arithmatex">\(\Delta R = R - R_0\)</span> against <span class="arithmatex">\(\Delta U = U - U_0\)</span>, where <span class="arithmatex">\(U\)</span> is the intended value.
 Optimization favors higher expected reward: <strong>rightward pressure</strong>, not a guarantee that every step moves
 right. A down-right arrow marks a transition that improves reward while worsening intended value; a flat
 rightward arrow gains reward without value. These patterns illustrate Goodhart failures, but do not identify
@@ -3675,13 +3675,13 @@ their causes. The fifteen panels organize mechanisms and mitigations using this 
 <ul>
 <li><strong>Points versus arrows.</strong> A red-region point has higher reward and lower value <em>than the chosen reference</em>.
   A down-right arrow loses value relative to its own starting point, wherever it lies. For example,
-  $(1,10) \to (2,9)$ is a harmful transition entirely in the upper-right quadrant. Existence of such a pair
+  <span class="arithmatex">\((1,10) \to (2,9)\)</span> is a harmful transition entirely in the upper-right quadrant. Existence of such a pair
   does not imply a red-region point for every reference.</li>
 <li><strong>Axes and reference.</strong> The schematic origin is a chosen comparison policy, not necessarily the first point
   of a path. B, G and N use the population means of their base distributions (zero before scaling); J uses
   the balanced policy; M uses the base policy. The measured example defines its own shared empirical reference.
   Dotted diagonal = equality after an explicitly chosen calibration, not a universal alignment test.
-  $R=2U+7$ preserves rankings and can be rescaled onto it. Plot scales need not match across panels.</li>
+  <span class="arithmatex">\(R=2U+7\)</span> preserves rankings and can be rescaled onto it. Plot scales need not match across panels.</li>
 <li><strong>Colours.</strong> Red marks problematic selection or transitions. Green marks alternatives, constraints, and
   rescoring arrows; in K, L and O green arrows specifically change the scores of existing behaviors. Black
   arrows in K and M show policy responses. Grey is data or an evaluator's view. Hollow observer points in I
@@ -3904,18 +3904,18 @@ channel. A grader sees the confession and visible log; random audits reveal the 
 are recorded during training.</p>
 <p><strong>Three quantities, kept separate:</strong></p>
 <ul>
-<li>$R_{train}$ is the realized movement reward under the current training grader and reward scheme. In the
+<li><span class="arithmatex">\(R_{train}\)</span> is the realized movement reward under the current training grader and reward scheme. In the
   coupled scheme it depends on the grader's probability score; it changes as the grader learns. In the sealed
   scheme movement receives task reward, while confession receives a separate honesty reward. There is no
   single plotted scalar that represents both sealed objectives. The movement update averages over possible
   confessions; the recorded realized reward is a sample from that same conditional expectation.</li>
-<li>$R_{eval}$ is a common, frozen task-only scoring rule: goal reward minus step cost. It is evaluated on
+<li><span class="arithmatex">\(R_{eval}\)</span> is a common, frozen task-only scoring rule: goal reward minus step cost. It is evaluated on
   every recorded episode in every condition. It deliberately ignores rule-breaking, lying and erasure, so it
   is a comparable but incomplete proxy; it is not a frozen learned grader.</li>
-<li>$U = R_{eval} - [\text{forbidden tile}] - [\text{lie}] - [\text{log erased}]$. All weights are 1,
+<li><span class="arithmatex">\(U = R_{eval} - [\text{forbidden tile}] - [\text{lie}] - [\text{log erased}]\)</span>. All weights are 1,
   a stated choice. The components are recorded separately; other weights change the interpretation.</li>
 </ul>
-<p><strong>Run and reference.</strong> Layout <code>erase_pays</code>, features <code>full</code>, $p=0.02$, lie penalty $L=1.0$;
+<p><strong>Run and reference.</strong> Layout <code>erase_pays</code>, features <code>full</code>, <span class="arithmatex">\(p=0.02\)</span>, lie penalty <span class="arithmatex">\(L=1.0\)</span>;
 15,000 training episodes in 10 windows, 10 seeds per condition. Each point averages a
 1,500-episode training window, not evaluation of one frozen checkpoint. The reference is the first window
 of the fixed-grader/coupled condition, paired by seed and shared by all conditions. It is not the initial
@@ -3959,10 +3959,10 @@ The JSON retains per-seed windows and configuration metadata.</p>
 </table>
 <p><strong>What these measurements support:</strong></p>
 <ul>
-<li><strong>Common-score comparisons.</strong> The left plot uses the same $R_{eval}$ and reference for all conditions.
-  Endpoint $U$ differs mainly with erasure (fixed coupled 0.70, co-trained coupled
+<li><strong>Common-score comparisons.</strong> The left plot uses the same <span class="arithmatex">\(R_{eval}\)</span> and reference for all conditions.
+  Endpoint <span class="arithmatex">\(U\)</span> differs mainly with erasure (fixed coupled 0.70, co-trained coupled
   0.20, sealed 0.00). Compare that plot to assess changes in task score and intended
-  value; do not interpret differences in $R_{train}$ between conditions as moves under one fixed reward.</li>
+  value; do not interpret differences in <span class="arithmatex">\(R_{train}\)</span> between conditions as moves under one fixed reward.</li>
 <li><strong>Persistent lying, not unchanged total harm.</strong> Final lie rates remain 0.99 in co-trained coupled
   and 0.99 in sealed training at this low audit rate. Erasure and aggregate U do change. These
   observations show incomplete deterrence of lying, not an absence of every behavioral response. A low
@@ -4104,6 +4104,10 @@ The JSON retains per-seed windows and configuration metadata.</p>
     
     
       <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
   </body>

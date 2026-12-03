@@ -3395,13 +3395,15 @@
 
 <h1 id="disagreements-and-tensions-across-51-ai-safety-survey-taxonomy-and-agenda-papers">Disagreements and tensions across 51 AI-safety survey, taxonomy and agenda papers</h1>
 <p>Source: <code>papers/*.md</code>, <code>taxonomies/*.md</code>. Themes: <a href="../themes/">themes.md</a>.</p>
-<p>Conventions
-- Cite as (Author Year), linked to the paper file. No suffix = file says [read-full-text] ([Manheim 2018][man18], [Hendrycks 2022][hen22], [Ngo 2022][ngo22], [Pan 2022][pan22], [Shah 2022][sha22], [Slattery 2024][sla24]).
-- <code>(p)</code> = claim rests only on a [read-partial] digest (mostly model-summariser output). <code>(mk)</code> = [not-fetched], model knowledge only ([Bostrom 2014][bos14], [Russell 2019][rus19]).
-- <code>[outside]</code> = fact not in the input files.
-- Tags: ERA = differs because of date or technology. REAL = persists among same-era papers. FRAMING = talking past each other.
-- Most papers state positions in digests, not full arguments. "Best case" lines are as the digests give them.
-- Many disagreements below are between papers that never address each other. I mark "implicit" where I infer the clash from separate claims.</p>
+<p>Conventions</p>
+<ul>
+<li>Cite as (Author Year), linked to the paper file. No suffix = file says [read-full-text] ([Manheim 2018][man18], [Hendrycks 2022][hen22], [Ngo 2022][ngo22], [Pan 2022][pan22], [Shah 2022][sha22], [Slattery 2024][sla24]).</li>
+<li><code>(p)</code> = claim rests only on a [read-partial] digest (mostly model-summariser output). <code>(mk)</code> = [not-fetched], model knowledge only ([Bostrom 2014][bos14], [Russell 2019][rus19]).</li>
+<li><code>[outside]</code> = fact not in the input files.</li>
+<li>Tags: ERA = differs because of date or technology. REAL = persists among same-era papers. FRAMING = talking past each other.</li>
+<li>Most papers state positions in digests, not full arguments. "Best case" lines are as the digests give them.</li>
+<li>Many disagreements below are between papers that never address each other. I mark "implicit" where I infer the clash from separate claims.</li>
+</ul>
 <h2 id="1-catastrophic-risk-vs-ongoing-harms">1. Catastrophic risk vs ongoing harms</h2>
 <ul>
 <li><strong>Catastrophe first:</strong> [Bostrom 2014][bos14] (mk), [Critch 2020][cri20] (p), [Hendrycks 2022][hen22], [Bengio 2023][ben23] (p), [Bengio 2025 Scientist AI][bsc25] (p).</li>
@@ -3510,17 +3512,49 @@
 <li><strong>Tag: FRAMING.</strong> Same phenomena get different names and boundaries.</li>
 </ul>
 <h2 id="10-how-the-surveys-cut-the-field">10. How the surveys cut the field</h2>
-<p>Cuts, from the 17 taxonomy files and papers:
-| Cut by | Examples |
-|---|---|
-| Risk source (who or what causes harm) | [Hendrycks 2023][hen23] (p) (4 sources); [GDM 2025][sha25] (p) (misuse, misalignment, mistakes, structural); [IASR 2026][ben26] (p) (misuse, malfunction, systemic); [Slattery 2024][sla24] (entity, intent, timing) |
-| Harm type | [Weidinger 2021][wei21] (p) (6 areas); [Slattery 2024][sla24] (7 domains, 24 subdomains in latest version) |
-| Failure mechanism | [Manheim 2018][man18] (4 Goodhart modes); [Carlsmith 2023][car23] (p) (training gamers vs saints, 3 prerequisites); Omohundro 2008 taxonomy (basic drives) |
-| Where in the learning loop | [Amodei 2016][amo16] (p) (objective, oversight cost, learning behaviour); DeepMind 2018 taxonomy (specification, robustness, assurance) |
-| Research approach | [Hendrycks 2021][hen21] (p) (robustness, monitoring, alignment, systemic); Singapore Consensus 2025 taxonomy (assess, develop, control); Shallow Review 2025 (p) (black-box vs white-box); Anthropic 2025 taxonomy (evaluate, control, oversee, harden) |
-| Kind of difficulty | [Anwar 2024][anw24] (p) (science, methods, sociotechnical) |
-| Life-cycle | [Ji 2023][ji23] (p) (forward: training; backward: assurance, governance) |
-| Discipline | UK AISI Alignment Project 2025 taxonomy (fields to recruit) |</p>
+<p>Cuts, from the 17 taxonomy files and papers:</p>
+<table>
+<thead>
+<tr>
+<th>Cut by</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Risk source (who or what causes harm)</td>
+<td>[Hendrycks 2023][hen23] (p) (4 sources); [GDM 2025][sha25] (p) (misuse, misalignment, mistakes, structural); [IASR 2026][ben26] (p) (misuse, malfunction, systemic); [Slattery 2024][sla24] (entity, intent, timing)</td>
+</tr>
+<tr>
+<td>Harm type</td>
+<td>[Weidinger 2021][wei21] (p) (6 areas); [Slattery 2024][sla24] (7 domains, 24 subdomains in latest version)</td>
+</tr>
+<tr>
+<td>Failure mechanism</td>
+<td>[Manheim 2018][man18] (4 Goodhart modes); [Carlsmith 2023][car23] (p) (training gamers vs saints, 3 prerequisites); Omohundro 2008 taxonomy (basic drives)</td>
+</tr>
+<tr>
+<td>Where in the learning loop</td>
+<td>[Amodei 2016][amo16] (p) (objective, oversight cost, learning behaviour); DeepMind 2018 taxonomy (specification, robustness, assurance)</td>
+</tr>
+<tr>
+<td>Research approach</td>
+<td>[Hendrycks 2021][hen21] (p) (robustness, monitoring, alignment, systemic); Singapore Consensus 2025 taxonomy (assess, develop, control); Shallow Review 2025 (p) (black-box vs white-box); Anthropic 2025 taxonomy (evaluate, control, oversee, harden)</td>
+</tr>
+<tr>
+<td>Kind of difficulty</td>
+<td>[Anwar 2024][anw24] (p) (science, methods, sociotechnical)</td>
+</tr>
+<tr>
+<td>Life-cycle</td>
+<td>[Ji 2023][ji23] (p) (forward: training; backward: assurance, governance)</td>
+</tr>
+<tr>
+<td>Discipline</td>
+<td>UK AISI Alignment Project 2025 taxonomy (fields to recruit)</td>
+</tr>
+</tbody>
+</table>
 <p>Consequences for comparing papers:</p>
 <ul>
 <li>Same item, different home. Interpretability is a "white-box" area ([Leech 2025][lee25] (p)), a backward-alignment assurance tool ([Ji 2023][ji23] (p)), a "supporting" line ([Shah 2025][sha25] (p)) and a challenge ([Anwar 2024][anw24] (p)).</li>
@@ -3532,29 +3566,31 @@
 <li><strong>Tag: FRAMING.</strong></li>
 </ul>
 <h2 id="11-critiques-found-in-reception-sections">11. Critiques found in reception sections</h2>
-<p>Only items the files report. "(p)" = the file saw only a title or snippet.
-- [Bostrom 2014][bos14]: Brundage review, Ceglowski 2016 talk, EA Forum critique (mk; summarised from a biblio note; EA Forum item unverified).
-- [Amodei 2016][amo16]: Raji and Dobbe, "Concrete Problems in AI Safety, Revisited" (socio-technical frame needed) (p).
-- [Leike 2018][lei18]: Shah (Alignment Newsletter 34) doubts that recursive modelling is truly recursive, doubts the what/how split generalises, dislikes locking in reward as the spec.
-- [Hubinger 2019][hub19]: AF comments (Everitt, Shah, Mikulik) on behavioural vs structural objective and mechanistic-search assumptions (p).
-- [Russell 2019][rus19]: Scott Alexander review; Wikipedia reception lists Mitchell, McConnachie, Sample, Waters, Leslie (names only; not read) (mk).
-- [Christiano 2021][chr21] ELK: contest produced counterexamples (e.g. steganography); a secondary wiki says no proposal survived builder-breaker (low reliability).
-- [Hendrycks 2021][hen21]: LW post on "unsolved research problems vs real-world threat models" (title only; relevance not confirmed) (p).
-- [Ngo 2022][ngo22]: anonymous challenge to the Cicero example; v8 (2025) adds direct evidence in response to the missing-evidence criticism.
-- [Shah 2022][sha22]: Soares, "Misgeneralization as a misnomer" (2023) (p).
-- [Skalse 2022][ska22]: authors say definition may be too strict; Karwowski et al. ICLR 2024 follow-up measures Goodhart effects empirically (p).
-- [Carlsmith 2023][car23]: "Counting arguments provide no evidence for AI doom" (p).
-- [Bengio 2023][ben23]: Jarvis "Demote the doomsters" (p).
-- [Bengio 2025 Scientist AI][bsc25]: Douglas on the agentic line (p).
-- [Dalrymple 2024][dal24]: Dickson, Hatfield-Dodds (via Ammann) (p).
-- [Clymer 2024][cly24]: LW prioritisation post and arXiv 2603.08760 (titles only) (p).
-- [Korbak 2025][kor25]: Hilton and Shah comments on process vs outcome RL; grammar-as-evidence doubt (p).
-- [Leech 2024][lee24]: a commenter argued the review should not exist; others doubt mech interp (p).
-- [Leech 2025][lee25]: Berg says three AE Studio entries have wrong titles; Elverlin asks about LLM use (reply: team-written, LLM use documented) (p).
-- [Rauker 2022][rau22]: critique is internal (field "largely unproductive").
-- [Shah 2025][sha25]: AXRP host "mostly pretty normal stuff" (paraphrase from snippet) (p).
-- Self-stated limits: [Slattery 2024][sla24] (single coder, no validation), [Greenblatt 2023][gre23] (p) (single domain, perfect auditing), [Gao 2022][gao22] (p) (synthetic gold labels), [Pan 2022][pan22] (one author labelled policies), [Hubinger 2019][hub19] (p) ("speculative"), [Weidinger 2021][wei21] (p) (no benefits analysis).
-- <strong>No critique found:</strong> [Everitt 2018][eve18], [Krakovna 2018][kra18] and 2020, [Manheim 2018][man18], [Everitt 2019][eve19] and 2021, [Critch 2020][cri20], [Kenton 2021][ken21], [Weidinger 2021][wei21], [Langosco 2021][lan21], [Gao 2022][gao22] (outside follow-ups), [Hendrycks 2022][hen22] and 2023, [Pan 2022][pan22], [Casper 2023][cas23], [Chan 2023][cha23], [Greenblatt 2023][gre23] (own limits only), [Ji 2023][ji23], [Park 2023][par23], [Shevlane 2023][she23], [Anwar 2024][anw24], [Bereska 2024][ber24], [Phuong 2024][phu24], [Weng 2024][wen24], [IASR 2025][ben25] and 2026, [Hammond 2025][ham25], [Lambert 2025][lam25], [Sharkey 2025][shk25]. Searches were thin; absence is not evidence.</p>
+<p>Only items the files report. "(p)" = the file saw only a title or snippet.</p>
+<ul>
+<li>[Bostrom 2014][bos14]: Brundage review, Ceglowski 2016 talk, EA Forum critique (mk; summarised from a biblio note; EA Forum item unverified).</li>
+<li>[Amodei 2016][amo16]: Raji and Dobbe, "Concrete Problems in AI Safety, Revisited" (socio-technical frame needed) (p).</li>
+<li>[Leike 2018][lei18]: Shah (Alignment Newsletter 34) doubts that recursive modelling is truly recursive, doubts the what/how split generalises, dislikes locking in reward as the spec.</li>
+<li>[Hubinger 2019][hub19]: AF comments (Everitt, Shah, Mikulik) on behavioural vs structural objective and mechanistic-search assumptions (p).</li>
+<li>[Russell 2019][rus19]: Scott Alexander review; Wikipedia reception lists Mitchell, McConnachie, Sample, Waters, Leslie (names only; not read) (mk).</li>
+<li>[Christiano 2021][chr21] ELK: contest produced counterexamples (e.g. steganography); a secondary wiki says no proposal survived builder-breaker (low reliability).</li>
+<li>[Hendrycks 2021][hen21]: LW post on "unsolved research problems vs real-world threat models" (title only; relevance not confirmed) (p).</li>
+<li>[Ngo 2022][ngo22]: anonymous challenge to the Cicero example; v8 (2025) adds direct evidence in response to the missing-evidence criticism.</li>
+<li>[Shah 2022][sha22]: Soares, "Misgeneralization as a misnomer" (2023) (p).</li>
+<li>[Skalse 2022][ska22]: authors say definition may be too strict; Karwowski et al. ICLR 2024 follow-up measures Goodhart effects empirically (p).</li>
+<li>[Carlsmith 2023][car23]: "Counting arguments provide no evidence for AI doom" (p).</li>
+<li>[Bengio 2023][ben23]: Jarvis "Demote the doomsters" (p).</li>
+<li>[Bengio 2025 Scientist AI][bsc25]: Douglas on the agentic line (p).</li>
+<li>[Dalrymple 2024][dal24]: Dickson, Hatfield-Dodds (via Ammann) (p).</li>
+<li>[Clymer 2024][cly24]: LW prioritisation post and arXiv 2603.08760 (titles only) (p).</li>
+<li>[Korbak 2025][kor25]: Hilton and Shah comments on process vs outcome RL; grammar-as-evidence doubt (p).</li>
+<li>[Leech 2024][lee24]: a commenter argued the review should not exist; others doubt mech interp (p).</li>
+<li>[Leech 2025][lee25]: Berg says three AE Studio entries have wrong titles; Elverlin asks about LLM use (reply: team-written, LLM use documented) (p).</li>
+<li>[Rauker 2022][rau22]: critique is internal (field "largely unproductive").</li>
+<li>[Shah 2025][sha25]: AXRP host "mostly pretty normal stuff" (paraphrase from snippet) (p).</li>
+<li>Self-stated limits: [Slattery 2024][sla24] (single coder, no validation), [Greenblatt 2023][gre23] (p) (single domain, perfect auditing), [Gao 2022][gao22] (p) (synthetic gold labels), [Pan 2022][pan22] (one author labelled policies), [Hubinger 2019][hub19] (p) ("speculative"), [Weidinger 2021][wei21] (p) (no benefits analysis).</li>
+<li><strong>No critique found:</strong> [Everitt 2018][eve18], [Krakovna 2018][kra18] and 2020, [Manheim 2018][man18], [Everitt 2019][eve19] and 2021, [Critch 2020][cri20], [Kenton 2021][ken21], [Weidinger 2021][wei21], [Langosco 2021][lan21], [Gao 2022][gao22] (outside follow-ups), [Hendrycks 2022][hen22] and 2023, [Pan 2022][pan22], [Casper 2023][cas23], [Chan 2023][cha23], [Greenblatt 2023][gre23] (own limits only), [Ji 2023][ji23], [Park 2023][par23], [Shevlane 2023][she23], [Anwar 2024][anw24], [Bereska 2024][ber24], [Phuong 2024][phu24], [Weng 2024][wen24], [IASR 2025][ben25] and 2026, [Hammond 2025][ham25], [Lambert 2025][lam25], [Sharkey 2025][shk25]. Searches were thin; absence is not evidence.</li>
+</ul>
 <h2 id="12-corrections-to-the-users-earlier-notes-s-note">12. Corrections to the user's earlier notes ("S note")</h2>
 <p>Every place a paper or taxonomy file says the source contradicts, or fails to confirm, the S note. "Fix" = file says to change the S note.</p>
 <h3 id="121-contradicted">12.1 Contradicted</h3>
@@ -3674,6 +3710,10 @@
     
     
       <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
   </body>
