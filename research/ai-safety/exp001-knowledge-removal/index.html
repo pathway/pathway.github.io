@@ -2990,10 +2990,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#how-this-was-made" class="md-nav__link">
+  <a href="#made-with" class="md-nav__link">
     <span class="md-ellipsis">
       
-        How this was made
+        Made with
       
     </span>
   </a>
@@ -3001,10 +3001,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-shows" class="md-nav__link">
+  <a href="#result" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it shows
+        Result
       
     </span>
   </a>
@@ -3012,10 +3012,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-does-not-show" class="md-nav__link">
+  <a href="#limits" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it does not show
+        Limits
       
     </span>
   </a>
@@ -3055,26 +3055,18 @@
 <p><strong>Pitch.</strong> A proof of concept for hazardous-knowledge removal, with composer names as a safe stand-in. We fine-tune Qwen3-8B (LoRA rank 8) on Tinker to forget 94 composer facts. Relabel unlearning drops composer names in answers to 0.00, but multiple choice still picks the right composer 83% of the time (chance 25%), and relearning 19 composers restores 80% of the facts on 19 held-out composers (permutation chance 5%). NPO leaves names in answers (0.87) and harms nearby facts. 3 seeds; about $0.90 of compute in total. Built with an AI coding agent (Claude Code); the runs are real and logged in the repo. It confirms results already published; it claims nothing new.</p>
 </blockquote>
 <p><strong>Status: done.</strong> Code and data: <a href="https://github.com/pathway/exp_001__knowledge_removal">github.com/pathway/exp_001__knowledge_removal</a>.</p>
-<h2 id="how-this-was-made">How this was made</h2>
+<h2 id="made-with">Made with</h2>
+<p>Claude Code wrote the code and text under Robin Chauhan's direction. The runs are real and logged in the repo. Compute cost about USD 0.90. 30 offline tests; no independent review beyond them.</p>
+<h2 id="result">Result</h2>
+<p>After fine-tuning Qwen3-8B to stop naming 94 composers' facts, answers drop to 0.00. Multiple choice still finds the composer 83% of the time (chance 25%). Relearning on 19 composers restores 80% of facts on 19 held-out ones.</p>
+<h2 id="limits">Limits</h2>
 <ul>
-<li>An <strong>AI coding agent (Claude Code) wrote the code and the text</strong>, under Robin Chauhan's direction. It is not hand-written code.</li>
-<li>The <strong>runs are real.</strong> Every run is logged in the repository (<code>runs/</code>), the numbers in the tables are generated from those logs, and the whole experiment cost about USD 0.90 of compute.</li>
-<li>The repository has 30 offline tests (against an in-memory fake model) and a spending limit that stops a run before it goes over budget.</li>
-<li>The code and design have not been independently reviewed beyond those tests.</li>
-</ul>
-<h2 id="what-it-shows">What it shows</h2>
-<p>Fine-tuning Qwen3-8B to stop naming famous composers makes the model look as if it forgot them. A multiple-choice test still finds the answer 83% of the time (chance is 25%), and a short relearning attack on some composers brings back 80% of the facts about others. So the output changed; the knowledge stayed in the weights.</p>
-<h2 id="what-it-does-not-show">What it does not show</h2>
-<ul>
-<li><strong>It is not a new result.</strong> Earlier papers found the same thing: <a href="https://arxiv.org/abs/2410.08827">Deeb and Roger (2024)</a>, <a href="https://arxiv.org/abs/2409.18025">Łucki et al. (2024)</a> and <a href="https://arxiv.org/abs/2406.13356">Hu et al. (2024)</a>. This is a small, cheap, reproducible repeat with its own numbers.</li>
-<li>It is one model, one learning rate and 94 facts. Composer names are simple recall; hazardous knowledge is procedural, so the result may not carry over.</li>
+<li>Not new. Same finding as <a href="https://arxiv.org/abs/2410.08827">Deeb and Roger (2024)</a>, <a href="https://arxiv.org/abs/2409.18025">Łucki et al. (2024)</a> and <a href="https://arxiv.org/abs/2406.13356">Hu et al. (2024)</a>.</li>
+<li>One model, one learning rate, 94 facts. Names are simple recall; hazardous knowledge is procedural.</li>
 <li>Tinker exposes no activations, so representation methods such as RMU were not tested.</li>
 </ul>
 <h2 id="pages">Pages</h2>
-<ul>
-<li><a href="summary/">Summary</a></li>
-<li><a href="docs/RESULTS/">Results</a> · <a href="docs/results_tables/">Tables</a> · <a href="docs/DESIGN/">Design</a> · <a href="docs/bibliography/">Bibliography</a> (123 entries)</li>
-</ul>
+<p><a href="summary/">Summary</a> · <a href="docs/RESULTS/">Results</a> · <a href="docs/results_tables/">Tables</a> · <a href="docs/DESIGN/">Design</a> · <a href="docs/bibliography/">Bibliography</a></p>
 
 
 

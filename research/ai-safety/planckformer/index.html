@@ -2990,10 +2990,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#how-this-was-made" class="md-nav__link">
+  <a href="#made-with" class="md-nav__link">
     <span class="md-ellipsis">
       
-        How this was made
+        Made with
       
     </span>
   </a>
@@ -3001,10 +3001,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-is" class="md-nav__link">
+  <a href="#contents" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it is
+        Contents
       
     </span>
   </a>
@@ -3012,10 +3012,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-does-not-claim" class="md-nav__link">
+  <a href="#limits" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it does not claim
+        Limits
       
     </span>
   </a>
@@ -3055,24 +3055,17 @@
 <p><strong>Pitch.</strong> One tiny transformer (vocab 5 letters A to E) written three times, once per library, all reading the same params dict. Sizes are settings: context, residual width, heads, blocks, MLP width, and LayerNorm on or off; the default is the smallest (context 2, width 3, one single-head block, no LayerNorm). The caller picks the head (pool none, last or mean, then a linear layer). One shared Adam trains every backend; NumPy uses hand-written backprop, PyTorch and JAX use autograd. Six tasks, every input listed, each with a suggested model size: next letter at the same step mod 5, pair comparison, copy, reverse, parity, and induction (held-out sequences). Written by Claude as a study tool; it makes no new research claim.</p>
 </blockquote>
 <p><strong>Status: started.</strong> Code: <a href="https://github.com/pathway/planckformer">github.com/pathway/planckformer</a>.</p>
-<h2 id="how-this-was-made">How this was made</h2>
+<h2 id="made-with">Made with</h2>
+<p>Claude wrote all the code under Robin Chauhan's direction. It is a study tool, not original research. It is kept small so a person can memorise it and rebuild it by hand. 117 tests check NumPy gradients against finite differences and PyTorch and JAX against NumPy.</p>
+<h2 id="contents">Contents</h2>
+<p>One transformer written three times, plus the standard interpretability methods written once over a shared port: attention patterns, direct logit attribution, activation and path patching, logit lens, steering, probes, sparse autoencoders, induction scores.</p>
+<h2 id="limits">Limits</h2>
 <ul>
-<li><strong>Claude (an AI coding agent) wrote all of the code</strong>, under Robin Chauhan's direction. It is a study tool, not Robin's own code and not original research.</li>
-<li>The model is kept very small on purpose, so that a person can read it, memorise it and rebuild it by hand in NumPy, PyTorch and JAX.</li>
-<li>It has 117 automated tests. They check the NumPy gradients against finite differences, and the PyTorch and JAX outputs against NumPy.</li>
-</ul>
-<h2 id="what-it-is">What it is</h2>
-<p>One tiny transformer written three times, once per library, all reading the same weights, plus the standard mechanistic interpretability methods (attention patterns, direct logit attribution, activation and path patching, logit lens, steering, probes, sparse autoencoders, induction scores) written once over a common port, so each runs in all three libraries.</p>
-<h2 id="what-it-does-not-claim">What it does not claim</h2>
-<ul>
-<li>Every method is a published one. The findings are illustrations on toy models with one random seed per task (three for the induction task), not results about large language models.</li>
-<li>It is not a replacement for TransformerLens. It checks its hooked model against TransformerLens at every shared hook.</li>
+<li>Every method is published. The findings are toy-model illustrations, one seed per task (three for induction).</li>
+<li>It does not replace TransformerLens. It matches TransformerLens at every shared hook.</li>
 </ul>
 <h2 id="pages">Pages</h2>
-<ul>
-<li><a href="summary/">Summary</a></li>
-<li><a href="interp/">Interpretability findings</a></li>
-</ul>
+<p><a href="summary/">Summary</a> · <a href="interp/">Interpretability findings</a></p>
 
 
 

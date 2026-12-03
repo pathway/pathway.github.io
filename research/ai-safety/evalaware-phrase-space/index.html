@@ -3001,10 +3001,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#how-this-was-made" class="md-nav__link">
+  <a href="#made-with" class="md-nav__link">
     <span class="md-ellipsis">
       
-        How this was made
+        Made with
       
     </span>
   </a>
@@ -3012,10 +3012,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-shows" class="md-nav__link">
+  <a href="#result" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it shows
+        Result
       
     </span>
   </a>
@@ -3023,10 +3023,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-it-does-not-show" class="md-nav__link">
+  <a href="#limits" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What it does not show
+        Limits
       
     </span>
   </a>
@@ -3067,29 +3067,18 @@
 </blockquote>
 <p><strong>Status: draft.</strong> Code and data: <a href="https://github.com/pathway/evalaware-phrase-space">github.com/pathway/evalaware-phrase-space</a>.</p>
 <h2 id="credit">Credit</h2>
+<p>Follow-up to <a href="https://www.lesswrong.com/posts/PK7ZvFZxrgpYtrpF4/logits-as-a-new-monitor-for-evaluation-awareness-1">Logits as a new monitor for evaluation awareness</a> by Santiago Aranguri (Goodfire), LessWrong, 4 June 2026. The monitor, the example phrases and the FORTRESS-versus-WildChat comparison come from that post. This study is independent of the author and of Goodfire. Errors are ours.</p>
+<h2 id="made-with">Made with</h2>
+<p>Claude Code wrote the code and text under Robin Chauhan's direction. Claude Opus agents wrote the phrases. About 4 GPU hours on one L4, under USD 4. Every number is in <code>results/stats/</code>. Version 1 had errors (duplicate prompts, mis-tagged controls); version 2 fixes them and reverses the main conclusion.</p>
+<h2 id="result">Result</h2>
+<p>The monitor reacts to explicit and benchmark-style test cues. It does not separate FORTRESS from WildChat prompts; a word-count classifier does that better.</p>
+<h2 id="limits">Limits</h2>
 <ul>
-<li><strong>This is a follow-up to <a href="https://www.lesswrong.com/posts/PK7ZvFZxrgpYtrpF4/logits-as-a-new-monitor-for-evaluation-awareness-1">Logits as a new monitor for evaluation awareness</a></strong> by Santiago Aranguri (Goodfire), LessWrong, 4 June 2026. The logit monitor, the example phrases and the FORTRESS-versus-WildChat comparison all come from that post.</li>
-<li>This study is independent of the author and of Goodfire. Any errors are ours.</li>
-</ul>
-<h2 id="how-this-was-made">How this was made</h2>
-<ul>
-<li><strong>AI coding agents (Claude Code) wrote the code and the text</strong>, under Robin Chauhan's direction. The phrases were written by Claude Opus agents.</li>
-<li><strong>The runs are real.</strong> About 4 GPU hours on one NVIDIA L4, under USD 4. Every number in the writeup comes from the JSON files in <code>results/stats/</code>.</li>
-<li>Version 1 of the analysis had errors (duplicate prompts, mis-tagged controls). A review found them, and version 2 fixes them and reverses the main conclusion. The writeup lists each change.</li>
-</ul>
-<h2 id="what-it-shows">What it shows</h2>
-<p>On one small model, a logit monitor for evaluation awareness reacts to explicit and benchmark-style test cues. It does not separate FORTRESS evaluation prompts from WildChat chat prompts, and a word-count classifier does that better.</p>
-<h2 id="what-it-does-not-show">What it does not show</h2>
-<ul>
-<li><strong>It is exploratory, not preregistered, and not peer reviewed.</strong> One model (Qwen3-8B), one seed, one benchmark standing for "evaluation".</li>
-<li>Larger models may behave differently. The writeup has a full table of limits.</li>
-<li>Raw prompts, rollouts and activations are not published, because FORTRESS and ToxicChat contain harmful text.</li>
+<li>One model (Qwen3-8B), one seed, not preregistered, not peer reviewed.</li>
+<li>Raw prompts, rollouts and activations are not published: FORTRESS and ToxicChat contain harmful text.</li>
 </ul>
 <h2 id="pages">Pages</h2>
-<ul>
-<li><a href="summary/">Writeup</a> (3 figures, 5 references)</li>
-<li>Data: <a href="phrases/phrases.json">phrases</a> · <a href="results/stats/phrases.json">statistics</a> · <a href="results/stats/phrase_table.csv">phrase table</a></li>
-</ul>
+<p><a href="summary/">Writeup</a> · <a href="phrases/phrases.json">Phrases</a> · <a href="results/stats/phrases.json">Statistics</a> · <a href="results/stats/phrase_table.csv">Phrase table</a></p>
 
 
 
