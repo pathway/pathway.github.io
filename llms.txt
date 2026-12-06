@@ -26,6 +26,13 @@ Pommitron is a single-author entry in the NeurIPS 2018 Pommerman competition. It
 Page: https://pathway.github.io/research/rl/pommitron/
 Repository: https://github.com/pathway/pommitron
 
+### AlphaXos: self-play deep Q-learning for board games (done; 2018)
+
+AlphaXos is a compact working example of self-play deep reinforcement learning for piece-placement board games such as tic-tac-toe, written in April 2018 as a model-free contrast to AlphaZero. Games run in an OpenAI Gym-style environment; the board is a single two-dimensional matrix, adjusted to the side to move, and the rewards are +1 for a win, -1 for a loss, 0 for a tie and -2 for an invalid move. The agents are a double DQN agent trained with keras-rl, a "chaos" agent that stays epsilon-greedy during play, a random agent and a human agent; a Flask web interface lets a person play a trained agent and shows its Q-values. Agents learn from self-play and from play against a random opponent, under training regimes that set the distribution of opponents, and are evaluated in round-robin tournaments. Unlike AlphaZero, it uses one-step Q-learning with no tree search, a shallow feed-forward network and no board symmetries. The author presented it in his 2020 talk on self-play at the Vancouver Kaggle Meetup.
+
+Page: https://pathway.github.io/research/rl/alphaxos/
+Repository: https://github.com/pathway/alphaxos
+
 ### TalkRL (since 2019)
 
 TalkRL is a podcast in which reinforcement learning (RL) researchers explain their own work, aimed at practitioners and researchers in the field. Its host, Robin Chauhan, has produced it since August 2019. Each episode is a long-form interview, and every episode has a transcript. The archive holds 73 numbered episodes and a trailer, about 61.6 hours of audio, with 159 distinct guests named, spread from 2019 to 2026. Guests include David Silver, John Schulman, Satinder Singh, Marc Bellemare and Finale Doshi-Velez. Themes include RL from human feedback, offline RL, multi-agent RL, world models, exploration, meta-learning, neuroscience, real-world deployment and tools and benchmarks. In episode 38, dated 18 October 2022, before the launch of ChatGPT, John Schulman explains RL from human feedback, reward model exploitation and rater bias.
