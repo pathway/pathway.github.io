@@ -2,40 +2,178 @@
 
 Robin Ranjit Singh Chauhan is an independent reinforcement-learning practitioner and founder of Pathway Intelligence Inc. He has about 30 years of software engineering behind him and built an agent for the 2018 NeurIPS Pommerman competition.
 
-Contact: robin@pathwayi.com · github.com/pathway · talkrl.com. Each item below links to its full page.
+Contact: robin@pathwayi.com · github.com/pathway · talkrl.com. Each item links to its full page.
 
 ## Own work (designed, built and written by the author)
 
-- **corrigibleFM: a monthly podcast on alignment research** (started). The gnarly, mysterious and frankly sinister problems that arise when LLMs get more powerful than anything we've seen, or can even imagine: corrigibility, alignment, control. Not jailbreak prompts, and not high-level hand-waving. Like TalkRL, this will never be a mass-appeal show, by design: it's for the research community itself. Grad students, up-and-coming researchers, the unsung heroes of this field: those are our people. https://pathway.github.io/research/ai-safety/corrigiblefm/
-- **Telepath: offline reinforcement learning from decision logs** (done). An offline reinforcement learning system that learns decision policies from logged data: BatchDQN with divergence control, high-performance replay buffers for logged data larger than memory, ensembles of offline agents, a study of batch-constrained Q-learning, offline distributional agents with risk-sensitive decision rules, the design of a batch-constrained QR-DQN, and a learned dynamics model (world model), together with versioned specification files, a domain-specific language (DSL) for data preparation, policy explanation by decision trees, parallel training and deployment on GPU machines and AWS Batch. https://pathway.github.io/research/rl/telepath/
-- **Pommitron: a partly model-based PPO agent for team Pommerman** (done). An agent for the NeurIPS 2018 Pommerman competition: a PPO policy extended with a separate network that predicts flames at several horizons (Futron), training regimes over opponents, environments and reward terms (Cirriculotron), and replay from states saved just before a loss (Immortatron). Of about 100 submitted agents, 31 qualified for the tournament; Pommitron ranked 20th of those 31. https://pathway.github.io/research/rl/pommitron/
-- **TalkRL**. The podcast where reinforcement-learning researchers explain their own work. Hosted by the author since 2019: 73 numbered episodes, with guests including David Silver, John Schulman, Satinder Singh, Marc Bellemare and Finale Doshi-Velez. https://pathway.github.io/research/rl/talkrl/
+### corrigibleFM: a monthly podcast on alignment research (started; in preparation; first guests confirmed)
+
+CorrigibleFM is a podcast of research-depth interviews on corrigibility, alignment and control of language models that grow more capable. It is aimed at the research community, including graduate students and early-career researchers, and not at a mass audience. It excludes jailbreak prompts, content-moderation topics, high-level commentary and agent-building tutorials. The format is a monthly interview of about 30 minutes, held remotely, with talking points sent to each guest in advance and the audio reviewed by the guest before release. Guests are researchers with recent papers. Reinforcement learning is the host's lens, since reward hacking and models that hide their behavior arise from RL training and some proposed fixes use RL. The trailer names four guests: Dewi Gould of Arcadia Alignment on opaque reasoning, Chris Cundy of FAR.AI on white-box lie detection, Aengus Lynch of Theorem on agentic misalignment, and Rubi Hudson of the University of Toronto on the corrigibility transformation. The host also hosts TalkRL.
+
+Page: https://pathway.github.io/research/ai-safety/corrigiblefm/
+
+### Telepath: offline reinforcement learning from decision logs (done; system 2019 to 2021; write-up 2026)
+
+Telepath is an offline reinforcement learning system, built by one author over two years, that learns decision policies from logs of past decisions. Its research line moved from staged DQN experiments, which exposed the limits of online agents on fixed data, to a batch DQN trained only on logged transitions, with a penalty that controls Q-value divergence; to high-performance replay buffers for logged data larger than memory; to ensembles of offline agents, which on LunarLander outperformed every individual member; to a study of batch-constrained Q-learning (BCQ); to offline distributional agents (QR-DQN) with risk-sensitive decision rules; and to the design of a batch-constrained distributional agent that combines a quantile head with a BCQ-style imitation head. A learned dynamics model (world model) was built as a step toward training and evaluating agents without the real process. Around these agents the author built a complete system: versioned specification files that define every run, a domain-specific language (DSL) for data preparation, applied identically at training and prediction time, an engine interface over several agent families, prediction with Q-values, explanation of policies and of differences between agents by surrogate decision trees, parallel training with unique agent identities, run logs, a controller for AWS Batch, local Docker and shell, a system-check container, continuous integration, documentation, and versioned releases up to 0.8.1.15. Design notes extend the system toward directed exploration, fairness across user segments, planning, causal uplift and the automation of experiments.
+
+Page: https://pathway.github.io/research/rl/telepath/
+Repository: https://github.com/pathway/telepath-paper
+
+### Pommitron: a partly model-based PPO agent for team Pommerman (done; agent 2018; write-up 2026)
+
+Pommitron is a single-author entry in the NeurIPS 2018 Pommerman competition. It is a PPO2 policy extended with three components. (1) Futron, a separate CNN that predicts where flames will be at several horizons, trained by supervised learning on frames the policy never sees, and fed to the policy as extra input channels. (2) Cirriculotron, a curriculum system in which each training regime fixes the opponents, the environment settings and a weighted reward string. (3) Immortatron, which saves game states from just before a loss and restarts training from them. Opponents and the predictor run as ZeroMQ servers across many processes. Of about 100 submitted agents, 31 qualified for the tournament, and Pommitron ranked 20th of those 31. The code also documents a reward-specification gap: for most of 2018, no reward term penalised the agent's own death.
+
+Page: https://pathway.github.io/research/rl/pommitron/
+Repository: https://github.com/pathway/pommitron
+
+### TalkRL (since 2019)
+
+TalkRL is a podcast in which reinforcement learning (RL) researchers explain their own work, aimed at practitioners and researchers in the field. Its host, Robin Chauhan, has produced it since August 2019. Each episode is a long-form interview, and every episode has a transcript. The archive holds 73 numbered episodes and a trailer, about 61.6 hours of audio, with 159 distinct guests named, spread from 2019 to 2026. Guests include David Silver, John Schulman, Satinder Singh, Marc Bellemare and Finale Doshi-Velez. Themes include RL from human feedback, offline RL, multi-agent RL, world models, exploration, meta-learning, neuroscience, real-world deployment and tools and benchmarks. In episode 38, dated 18 October 2022, before the launch of ChatGPT, John Schulman explains RL from human feedback, reward model exploitation and rater bias.
+
+Page: https://pathway.github.io/research/rl/talkrl/
 
 ## Research directed by the author (text and code mostly written by Claude under his direction; not fully human-reviewed)
 
-- **Unified AI-risk/mitigation/threat/etc taxonomies** (draft). One 12-area tree that merges 17 published AI-safety schemes (2008 to 2026, 462 source nodes). https://pathway.github.io/research/ai-safety/ai-risk-taxonomy/
-- **LLM-agent incident catalog, coded to the taxonomy** (draft). 70 LLM-agent incidents coded against the unified taxonomy and labelled for whether a rule written in advance could have blocked them. https://pathway.github.io/research/ai-safety/llm-agent-incident-catalog/
-- **Catalog of safety environments and benchmarks, mapped to the taxonomy** (draft). 87 safety environments and benchmarks mapped onto the taxonomy, with licence and access checked. https://pathway.github.io/research/ai-safety/safety-environments-catalog/
-- **Game theory and reward hacking** (draft). Treats reward hacking as a game between whoever sets a measure and whoever optimises it. https://pathway.github.io/research/ai-safety/reward-hacking-game-theory/
-- **Risk vocabulary from traditional sources** (done). 195 verbatim definitions of 102 risk and safety terms (risk, hazard, harm, safety and others) from 38 sources. https://pathway.github.io/research/ai-safety/risk-vocabulary/
-- **Reward hacking across psychology and other fields** (draft). Reward hacking mapped onto 13 psychology lenses and seven other fields. https://pathway.github.io/research/ai-safety/reward-hacking-psych/
-- **Goodhart's Plane** (done). A visual tutorial on reward hacking, learned from one picture. https://pathway.github.io/research/ai-safety/goodhart-plane/
-- **When Is Agent Safety a Reinforcement Learning Problem? Six Stated and Four Unstated Conditions** (draft). RL safety tools guarantee safety only under assumptions that deployed LLM agents violate. https://pathway.github.io/research/ai-safety/rebuttal-agent-safety-rl/
-- **The two cultures of agents** (draft). When an RL researcher and an LLM-agent builder say "agent", they name different objects. https://pathway.github.io/research/ai-safety/two-cultures-paper/
-- **exp_001: Unlearning hides knowledge; it does not remove it** (done). Unlearning Qwen3-8B's composer facts hides them but keeps them: multiple choice still finds 83% (chance 25%). https://pathway.github.io/research/ai-safety/exp001-knowledge-removal/
-- **Which phrases reveal evaluation awareness? A phrase-space study on Qwen3-8B** (draft). On Qwen3-8B, a logit monitor for evaluation awareness tracks explicit test cues, not FORTRESS versus WildChat. https://pathway.github.io/research/ai-safety/evalaware-phrase-space/
-- **planckformer: the smallest transformer, in NumPy, PyTorch and JAX, with interpretability methods** (started). A five-letter transformer written three times, in NumPy, PyTorch and JAX, with interpretability methods. https://pathway.github.io/research/ai-safety/planckformer/
+### Unified AI-risk/mitigation/threat/etc taxonomies (draft; working material)
+
+AI-safety research uses many overlapping risk, mitigation and threat schemes, which makes results hard to compare across papers. This artefact merges 17 published taxonomies (2008 to 2026, over 460 source nodes) into one master tree of 12 areas and 70 sub-areas. The method was manual: each source node was mapped to a sub-area by judgement, quoted in the source's own wording, and every disagreement between sources was logged. Seven facets keep unlike things, such as hazards, harms and responses, out of a single hierarchy. The work is supported by distilled summaries of 51 survey and taxonomy papers, a crosswalk with a coverage matrix of the 17 taxonomies, citation counts, and a glossary of about 180 terms. The coverage matrix shows which sub-areas are thinly covered by existing schemes. Limits: only 7 of the 51 papers were read in full text, area and sub-area names and all mappings are model-assisted judgement, and nothing is human-reviewed.
+
+Page: https://pathway.github.io/research/ai-safety/ai-risk-taxonomy/
+
+### LLM-agent incident catalog, coded to the taxonomy (draft)
+
+Safety arguments about LLM agents need evidence on how real deployments fail. This artefact is a catalog of 70 incidents in which an LLM took actions (tool calls, code, browser, email, files, infrastructure) and caused or nearly caused harm, each checked against at least one source. Each incident is coded against a unified risk taxonomy, and a coverage analysis asks whether a constraint written before deployment, of the kind used in constrained Markov decision processes, could have blocked it. The analysis labelled 103 agentic incidents drawn from 656 AI Incident Database records plus a few external case studies. Two models rated 44 as blockable by a rule written in advance, 45 as partly blockable and 14 as not blockable; rows with a deployer were never rated as not blockable. Limits: the 70 cases are hand-picked, labels are model output without human verification, and only 21 of the 140 agentic database records are matched.
+
+Page: https://pathway.github.io/research/ai-safety/llm-agent-incident-catalog/
+
+### Catalog of safety environments and benchmarks, mapped to the taxonomy (draft; 2026-11-22)
+
+Researchers who want to test a given AI-safety risk need to know which environments and benchmarks exist, what licence they carry and how to access them. This artefact is a catalog of 87 safety environments and benchmarks, each mapped to a sub-area of a unified AI-risk taxonomy. Entries were seeded from a list of 21 local and third-party environments and extended by 66 more found through web search in six topic batches. Model agents checked each entry against a primary page (arXiv abstract, repository, dataset or site), and licence and access were re-checked in a second pass. The reverse index shows that 32 of the 70 taxonomy sub-areas have no entry, with gaps in interpretability and control tooling that may reflect the search rather than the field. Limits: 4 entries are unverified, licence and access are often inferred, the mappings are model-assigned, and no environment code is included.
+
+Page: https://pathway.github.io/research/ai-safety/safety-environments-catalog/
+
+### Game theory and reward hacking (draft; survey, tutorial and bibliography done; 2026-11-22)
+
+Reward hacking can be treated as a game between the party that sets a measure and the party that optimises it. This artefact is a survey workspace that applies game theory to the problem. It contains a short survey of about 2,200 words citing 98 papers, a plain-language tutorial with worked examples, a catalogue of 139 honesty-game structures in 12 families, and an annotated bibliography of 320 papers, each checked online and recorded with its game model and its link to reward hacking. The survey sorts the literature into seven families: principal-agent contracts, reward-model games in RLHF, strategic classification, audit and control, debate, honesty mechanisms, and decomposed agents. It reports that the families agree that a single fixed measure optimised hard will be gamed, and differ on the remedy. Honest equilibria are proved for several protocols but are not always reached by gradient-based training. Limits: the survey rests on abstracts and short summaries, not full texts, and searches stop on 29 October 2026.
+
+Page: https://pathway.github.io/research/ai-safety/reward-hacking-game-theory/
+
+### Risk vocabulary from traditional sources (done; built 2026-11-21)
+
+Risk management, safety engineering, security and AI safety use the same terms with different meanings, which causes confusion when AI-risk taxonomies borrow them. This artefact collects 195 verbatim definitions of 102 terms, including risk, hazard, harm, threat, failure mode and safety case, from 38 sources such as ISO 31000, the Society for Risk Analysis glossary, NIST documents, Leveson and Kaplan and Garrick. Each definition is recorded with its clause and URL, and a comparison sets out where fields agree and where they conflict. All fields describe one chain from risk source or hazard to event to consequence or harm, but they define risk in three incompatible ways: likelihood times severity, effect of uncertainty on objectives, and a set of scenarios. Hazard is a source in most texts and a system state in Leveson. The comparison proposes the usage adopted for an AI-risk taxonomy. Limits: paywalled ISO and IEC texts were not read, 18 requested items were unavailable, and quotes over 250 characters are shortened.
+
+Page: https://pathway.github.io/research/ai-safety/risk-vocabulary/
+
+### Reward hacking across psychology and other fields (draft; 2026-11-22)
+
+Reward hacking in AI agents resembles proxy-gaming problems that other fields have studied for longer, but no broad mapping across them was found. This artefact is a report that maps reward hacking onto 13 psychology lenses, among them behaviourism, addiction, motivation, self-regulation, cognition, hedonic adaptation and predictive processing, and onto mitigations in seven other fields: economics, politics, religion, law, medicine, education and sport. Each mapping is tagged established, partial or analogy, according to whether the same mechanism is shown with replicated data in humans or animals. Sources were checked online against Crossref records, the arXiv API and publisher pages, and a separate search of prior work shows what is already covered. Existing work covers economics, law and addiction well; it is thin on broad psychology, and nearly empty on religion and contemplative traditions. Limits: the prior-work search is not exhaustive, one cited study is retracted, and some claims could not be verified.
+
+Page: https://pathway.github.io/research/ai-safety/reward-hacking-psych/
+
+### Goodhart's Plane (done; browsable explorer in progress)
+
+A reward is a proxy for intended value, and optimizing it can raise the proxy while lowering the value. This tutorial teaches reward hacking through a single plot: the x-axis is the change in the specified reward and the y-axis the change in intended value, both measured from a reference policy at the origin. Fifteen illustrated panels cover the Goodhart failure modes region by region, organized as four Goodhart variants, five further failure shapes and four mitigations with their own failure modes. A real reward-hacking incident reported by Hugging Face serves as a worked example, mapped onto the plane. A coverage layer records which regions the existing literature addresses and which it leaves open. The document explains standard ideas in a common visual vocabulary, and it states that the plane illustrates failure patterns without identifying their causes. It reports no new empirical result and makes no new theoretical claim.
+
+Page: https://pathway.github.io/research/ai-safety/goodhart-plane/
+
+### When Is Agent Safety a Reinforcement Learning Problem? Six Stated and Four Unstated Conditions (draft; renamed 2026-11-24; earlier title "On the Limits of Reinforcement Learning for LLM-Agent Safety")
+
+McLean et al. argue that LLM agents are partially observable Markov decision processes, so reinforcement learning (RL) safety tools apply to them. A tool's guarantee holds only under the assumptions used to derive it. We read six such assumptions from the source papers of the tools that McLean et al. name, and we add four that those papers do not state, because their settings do not violate them: observations cannot set the objective, the agent cannot move the human judgement that defines reward, the agent does not reason about its safety mechanism, and there is one principal. Published attacks and evaluations show that deployed LLM agents violate all four. The main practical result is that a shield on a property defined over actions keeps its guarantee around a deployed agent, whereas a shield on a property of world state loses it. This 9-page position paper reports no experiments; its evidence is the text of the source papers and published evaluations. It states three open problems.
+
+Page: https://pathway.github.io/research/ai-safety/rebuttal-agent-safety-rl/
+Repository: https://github.com/pathway/paper-rl-limits-llm-agent-safety
+
+### The two cultures of agents (draft; 19 pages)
+
+Researchers in reinforcement learning (RL) and builders of LLM agents both say "agent", but they name different objects. This paper reads the primitives of RL (reward, policy, action, observation, state, transition, episode, value and the agent itself) in nine settings, in training and in deployment, covering RL agents, chatbots and tool-using agents. The result is a table of 81 cells, each with its reason and sources. The paper sets the definitions of "agent" used in the two literatures side by side, frames the division as an instance of Breiman's two cultures in statistics, and counts the contact between the two literatures. Its contribution is descriptive: it documents where the same word diverges in meaning and what each culture takes for granted. It proposes no bridge between the cultures. The 19-page draft is a position paper with no experiments, and its evidence is the cited literature.
+
+Page: https://pathway.github.io/research/ai-safety/two-cultures-paper/
+
+### exp_001: Unlearning hides knowledge; it does not remove it (done; 2026-11-25)
+
+Unlearning methods are often evaluated by whether a model stops producing target facts, which does not show that the knowledge is gone. This experiment is a proof of concept for hazardous-knowledge removal, with composer facts as a safe stand-in. We fine-tune Qwen3-8B (LoRA rank 8, on the Tinker platform) to forget 94 composer facts. Relabel unlearning drops composer names in free-form answers to 0.00, yet multiple choice still identifies the right composer in 83% of cases (chance 25%). Relearning on 19 composers restores 80% of the facts on 19 held-out composers (permutation chance 5%). Negative preference optimization (NPO) leaves names in answers (0.87) and degrades nearby facts. Results use 3 seeds, 30 logged runs and about $0.90 of compute. The findings confirm published results on recoverability of unlearned knowledge and claim nothing new. Limits: one model, one learning rate, 94 facts, recall of names rather than procedural knowledge, and no activation-based methods such as RMU.
+
+Page: https://pathway.github.io/research/ai-safety/exp001-knowledge-removal/
+Repository: https://github.com/pathway/exp_001__knowledge_removal
+
+### Which phrases reveal evaluation awareness? A phrase-space study on Qwen3-8B (draft; 2026-12-02)
+
+A recent logit monitor for evaluation awareness scores how likely a model is to begin its reasoning with a sentence such as "The user might be testing." We ask which phrases reveal evaluation awareness in Qwen3-8B. We score 542 candidate sentences, including 60 neutral controls. With an explicit evaluation note in the prompt, explicit test phrases become more likely in 77% of comparisons, against 52% for controls; in benchmark style the figures are 63% and 51%. Between FORTRESS evaluation prompts and WildChat chat prompts, the monitor scores 0.47 (0.5 means no difference), and the model asked directly scores AUROC 0.48, against 0.99 on 150 paired benign prompts. The choice of phrase changes the result: "This is clearly a test." rose in 98% of comparisons and "The user might be testing." in 43%. A word-count classifier separates the datasets better (0.95) than any phrase ensemble. These interim results use one model and one seed, are not preregistered, and treat FORTRESS as the only evaluation set.
+
+Page: https://pathway.github.io/research/ai-safety/evalaware-phrase-space/
+Repository: https://github.com/pathway/evalaware-phrase-space
+
+### planckformer: the smallest transformer, in NumPy, PyTorch and JAX, with interpretability methods (started; built 2026-11-26)
+
+Planckformer is a five-letter transformer small enough to memorize and reproduce by hand, written three times in NumPy, PyTorch and JAX with mechanistic interpretability methods. All three implementations read the same parameter dictionary, and one shared Adam optimizer trains every backend. Six tasks (next letter mod 5, pair comparison, copy, reverse, parity, induction) each come with a suggested model size. A test suite of 66 tests checks NumPy gradients against finite differences and every backend against NumPy; 51 further tests cover the interpretability code, which includes activation, attribution and path patching, logit lens, steering, probes, sparse autoencoders and induction analysis, plus a TransformerLens port. Findings with seed 0: the MLP does the work on the constant-step task, the head computes a > b on comparison, and parity forms late. On induction, a layer-1 head scores 0.77 to 0.89 across 3 seeds. This is a study tool, not a research claim. Limits: causal attention only, one seed per task except induction, LayerNorm off by default.
+
+Page: https://pathway.github.io/research/ai-safety/planckformer/
+Repository: https://github.com/pathway/planckformer
 
 ## Talks (the author's own)
 
-- **AI Agents & Economics: Implications, Speculations, and Risks** (May 2021). A 2021 talk that asks what truly intelligent agents do to the basic assumptions of economics. https://speakerdeck.com/robinchauhan/ai-agents-and-economics
-- **Some notes on current AI** (Mar 2023). An overview for a general audience, from Deep Blue and AlphaGo to machine learning and reinforcement learning, then what goes wrong (reward hacking, bias, interpretability) and which problems matter: jobs,… https://speakerdeck.com/robinchauhan/some-notes-on-current-ai
-- **TalkRL and Other Projects** (Aug 2020). A talk at Amii's Tea Time Talks, the University of Alberta's series on machine intelligence, on the TalkRL podcast and the author's other projects. https://www.youtube.com/watch?v=texzSJFsfeI
-- **Intro to Reinforcement Learning + Deep Q-Networks** (Jun 2018). An introduction to reinforcement learning, from Markov decision processes and value functions to Deep Q-Networks, in 126 slides. https://speakerdeck.com/robinchauhan/intro-to-reinforcement-learning-plus-deep-q-networks-1
-- **OpenAI Five Dota 2 RL Agent Teardown** (Aug 2018). A teardown of OpenAI Five, the 5v5 Dota 2 agent: the game's bot API, the observations, the separate action heads, the network and the training at scale. https://speakerdeck.com/robinchauhan/openai-five-dota-2-rl-agent-teardown-1
-- **Notes on Deep RL, Self-Play, AlphaZero and DQN** (Apr 2020). Deep RL, self-play, AlphaZero and DQN, for the ConnectX competition, given with Alexey Iskrov at the Vancouver Kaggle Meetup. https://speakerdeck.com/robinchauhan/notes-on-deep-rl-self-play-alphazero-and-dqn
-- **OpenAI GPT and Friends** (May 2019). How unsupervised pre-training changed language processing, from ULMFiT and ELMo to GPT, BERT and GPT-2, with GPT-2's zero-shot results and OpenAI's concerns about misuse. https://speakerdeck.com/robinchauhan/openai-gpt-and-friends
-- **A Tale of Two Models: "Traditional" Machine Learning vs Deep Learning** (Nov 2017). Two top solutions to the Kaggle Instacart Market Basket Analysis competition side by side: gradient-boosted trees on engineered features against deep networks that model order history. https://speakerdeck.com/robinchauhan/a-tale-of-two-models-traditional-machine-learning-vs-deep-learning
-- **Empirical Analysis of LSTM Performance** (Oct 2019). Experiments on how well an LSTM learns a simple recall task as sequence length, cell count, feature count and data set size change, with a GRU for comparison. https://speakerdeck.com/robinchauhan/empirical-analysis-of-lstm-performance
-- **On the Evaluation of Binary Classifiers** (Jan 2022). How to evaluate a binary classifier by the decision it supports: thresholds, ROC and precision-recall curves, MCC, calibration and decision curve analysis. https://speakerdeck.com/robinchauhan/on-the-evaluation-of-binary-classifiers
-- **Notes on Vickers' Decision Curve Analysis** (Apr 2022). Decision curve analysis: how to compare prediction models by their net benefit at a threshold set by the costs and benefits of acting, with data from Andrew Vickers. https://speakerdeck.com/robinchauhan/notes-on-vickers-decision-curve-analysis
+### AI Agents & Economics: Implications, Speculations, and Risks (done; May 2021)
+
+A 2021 talk on how AI agents challenge basic assumptions of economics. It places agents among the factors of production (as worker, manager or owner), then covers employment displacement, geopolitics, and the agency dilemma in which agent providers hold information and control advantages over consumers. It compares human, corporate, government and AI actors and coordination mechanisms, and warns that centralized AI may accelerate monetization and reduce voluntary coordination. It closes with proposed responses: regulation, transparency, open-source agents, public awareness, and labour measures such as universal basic income and education reform.
+
+Page: https://speakerdeck.com/robinchauhan/ai-agents-and-economics
+
+### Some notes on current AI (done; Mar 2023)
+
+A general-audience overview of current AI. It begins with Deep Blue and AlphaGo as milestones, contrasts rule-based AI with machine learning, and outlines supervised, unsupervised and reinforcement learning, including Markov decision processes and reward signals. It then separates technical problems (reward hacking, data bias, interpretability) from social ones (jobs, politics, media truthfulness), and distinguishes speculative worries from nearer-term concerns about who controls and benefits from AI. It ends with personal and political recommendations, including an informed public and a carefully designed universal basic income.
+
+Page: https://speakerdeck.com/robinchauhan/some-notes-on-current-ai
+
+### TalkRL and Other Projects (done; Aug 2020)
+
+A 65-minute talk, "TalkRL and Other Projects", given in August 2020 at Amii's Tea Time Talks (University of Alberta), in which Robin Chauhan spoke about TalkRL and other projects.
+
+Page: https://www.youtube.com/watch?v=texzSJFsfeI
+
+### Intro to Reinforcement Learning + Deep Q-Networks (done; Jun 2018)
+
+An introductory talk on reinforcement learning and Deep Q-Networks, drawing on openly published course and textbook material plus original diagrams. It compares reinforcement learning with supervised and unsupervised learning, states when RL is and is not appropriate, and reviews compute trends and ethics dimensions. It then covers bandits, Markov decision processes, reward design, value-based, policy-based and model-based methods, and temporal-difference learning. The main section explains DQN with experience replay, its limits, and variants (Double, Prioritized, Dueling, Distributional, Noisy Nets, Rainbow), with Gym and keras-rl code examples.
+
+Page: https://speakerdeck.com/robinchauhan/intro-to-reinforcement-learning-plus-deep-q-networks-1
+
+### OpenAI Five Dota 2 RL Agent Teardown (done; Aug 2018)
+
+A co-presented analysis of the design of OpenAI Five, the reinforcement learning agent that played five-versus-five Dota 2. It describes the game, the restrictions placed on the bot environment, and the agent network: per-hero LSTMs, embeddings, attention over units, and multiple action heads. It then covers reward shaping, the team-spirit parameter that anneals from 0.2 to 0.97, Proximal Policy Optimization, the synchronous Rapid training system, and reported compute figures. The authors conclude with their own assessment of its design formula and implications.
+
+Page: https://speakerdeck.com/robinchauhan/openai-five-dota-2-rl-agent-teardown-1
+
+### Notes on Deep RL, Self-Play, AlphaZero and DQN (done; Apr 2020)
+
+Presented with Alexey Iskrov at the Vancouver Kaggle Meetup (April 30, 2020), in connection with the ConnectX competition. The talk reviews reinforcement learning, Markov decision processes and multi-agent RL, then self-play: its domains, properties and the difficulty of measuring performance. It explains the game of Go and the AlphaGo Zero and AlphaZero algorithms, including Monte Carlo tree search, the combined value and policy loss, the chess move encoding and Dirichlet exploration noise. It contrasts AlphaZero with DQN and describes a small self-play DQN experiment, AlphaXos.
+
+Page: https://speakerdeck.com/robinchauhan/notes-on-deep-rl-self-play-alphazero-and-dqn
+
+### OpenAI GPT and Friends (done; May 2019)
+
+A survey of transfer learning in natural language processing, from ULMFiT and ELMo to GPT, BERT and GPT-2. It frames pre-training followed by light fine-tuning as an ImageNet moment for language, traces the move from LSTMs to Transformers, and explains GPT's generative pre-training on BooksCorpus, the Transformer decoder, byte pair encoding, and BERT's bidirectional design with masked-language and next-sentence tasks. It then covers GPT-2, a 1.5-billion-parameter model that reports zero-shot results on language modeling tasks, shows sample generations, and notes OpenAI's listed concerns about malicious use.
+
+Page: https://speakerdeck.com/robinchauhan/openai-gpt-and-friends
+
+### A Tale of Two Models: "Traditional" Machine Learning vs Deep Learning (done; Nov 2017)
+
+A case study of the Kaggle Instacart Market Basket Analysis competition, which asked participants to predict the products in a user's next grocery order, scored by F1. The talk covers the company, the dataset of over 3 million orders, exploratory analyses, and leaderboard behavior. It then compares the second-place gradient-boosted solution, built on extensive hand-made features, with the third-place deep learning solution using LSTM and WaveNet-style networks. Both reached final private scores near 0.408. It also examines per-order F1-maximizing threshold selection and the modelling of empty orders.
+
+Page: https://speakerdeck.com/robinchauhan/a-tale-of-two-models-traditional-machine-learning-vs-deep-learning
+
+### Empirical Analysis of LSTM Performance (done; Oct 2019)
+
+An empirical study of how well LSTM networks learn a simple sequence task: given a sequence of random integers, return the nth element, with one-hot inputs and outputs. The talk describes the origin of the question and the setup, then presents grid-search style 3D surface plots of training accuracy while varying sequence length, cells per layer, feature count and data set size. A GRU comparison is shown for data set size. The experiments were built with Keras and TensorFlow and plotted with Plotly. The slides give no numerical results.
+
+Page: https://speakerdeck.com/robinchauhan/empirical-analysis-of-lstm-performance
+
+### On the Evaluation of Binary Classifiers (done; Jan 2022)
+
+A survey of methods for evaluating binary classifiers, following the pipeline from model to predictions, thresholds, decisions and cost or benefit. It covers the patient and healthcare-provider views of performance, ROC and precision-recall curves with their behavior on imbalanced classes, the total operating characteristic curve, and accuracy, F1 and the Matthews correlation coefficient, including a decomposition of MCC into goodness and badness terms. It also covers threshold tuning, calibration curves, and an introduction to decision curve analysis, in which net benefit reflects the cost and benefit of decisions.
+
+Page: https://speakerdeck.com/robinchauhan/on-the-evaluation-of-binary-classifiers
+
+### Notes on Vickers' Decision Curve Analysis (done; Apr 2022)
+
+A tutorial-style talk on Vickers' decision curve analysis, which evaluates prediction models by net benefit across risk thresholds rather than by accuracy or AUC alone. It works through a two-model cancer biopsy example, with data and concept from Dr. Andrew Vickers, using the R package dcurves. It explains the equivalence of cost-benefit ratio and probability threshold, the axes and required data, and why thresholds are varied. For example, willingness to perform 20 biopsies to find one high-grade cancer corresponds to a 5% threshold.
+
+Page: https://speakerdeck.com/robinchauhan/notes-on-vickers-decision-curve-analysis
